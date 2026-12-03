@@ -1,0 +1,15 @@
+{
+  "fetchedAt": "2026-12-03T01:36:24.992Z",
+  "request": {
+    "endpoint": "/simple/price",
+    "params": {
+      "vs_currencies": "usd",
+      "ids": "bitcoin"
+    }
+  },
+  "response": {
+    "bitcoin": {
+      "usd": 59336
+    }
+  }
+}

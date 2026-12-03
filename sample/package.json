@@ -1,0 +1,21 @@
+{
+  "name": "sample",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "format": "biome format --write .",
+    "dev": "bun run ./src/index.ts",
+    "api": "bun run ./src/cli.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@coingecko/coingecko-typescript": "^9.1.0"
+  }
+}
