@@ -1,121 +1,125 @@
 import { useState } from "react";
-import heroImg from "./assets/hero.png";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "./assets/vite.svg";
+import { Box, Flex, Heading } from "lism-css/react";
+import {
+  BarChart3,
+  ChevronLeft,
+  ChevronRight,
+  CircleDollarSign,
+  Code2,
+  Layers3,
+  WalletCards,
+} from "lucide-react";
+import { apiEndpoints, type ApiCallResult } from "./api";
+import { useTranslation } from "./i18n";
+import { ApiExplorer } from "./components/ApiExplorer";
+import { MarketAgent } from "./components/MarketAgent";
+import {
+  RwaAnalytics,
+  TradingScreener,
+  WalletAnalysis,
+} from "./components/Workflows";
 import "./App.css";
 
+type SectionId = "explorer" | "wallet" | "rwa" | "screener" | "agent";
+
+const sections = [
+  { id: "explorer", labelKey: "app.apiExplorer", icon: Code2 },
+  { id: "wallet", labelKey: "app.wallet", icon: WalletCards },
+  { id: "rwa", labelKey: "app.rwaAnalytics", icon: CircleDollarSign },
+  { id: "screener", labelKey: "app.tradingScreener", icon: BarChart3 },
+  { id: "agent", labelKey: "app.marketAgent", icon: Layers3 },
+] as const;
+
 function App() {
-  const [count, setCount] = useState(0);
+  const { t } = useTranslation();
+  const [activeSection, setActiveSection] = useState<SectionId>("explorer");
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [, setLastResult] = useState<ApiCallResult | null>(null);
+  const section = sections.find(({ id }) => id === activeSection)!;
+  const descriptions: Record<SectionId, string> = {
+    explorer: t("app.apiExplorerDescription", { count: apiEndpoints.length }),
+    wallet: t("app.walletDescription"),
+    rwa: t("app.rwaDescription"),
+    screener: t("app.screenerDescription"),
+    agent: t("app.agentDescription"),
+  };
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+    <Flex className={`app-shell${sidebarCollapsed ? " is-collapsed" : ""}`}>
+      <aside className="sidebar">
+        <div className="brand">
+          <span className="brand-mark" aria-hidden="true">
+            cg
+          </span>
+          {!sidebarCollapsed && <span>CoinGecko Lab</span>}
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
+        <nav className="primary-nav" aria-label={t("app.navigation")}>
+          {sections.map(({ id, labelKey, icon: Icon }) => {
+            const label = t(labelKey);
+            return (
+              <button
+                className={`nav-item${activeSection === id ? " is-active" : ""}`}
+                key={id}
+                onClick={() => setActiveSection(id)}
+                type="button"
+                aria-label={label}
+                title={sidebarCollapsed ? label : undefined}
+                aria-current={activeSection === id ? "page" : undefined}
+              >
+                <Icon size={18} strokeWidth={1.7} aria-hidden="true" />
+                {!sidebarCollapsed && <span>{label}</span>}
+              </button>
+            );
+          })}
+        </nav>
+        <div className="sidebar-footer">
+          {!sidebarCollapsed && <p>{t("app.savedResponses")}</p>}
+          <button
+            className="collapse-button"
+            type="button"
+            onClick={() => setSidebarCollapsed((current) => !current)}
+            aria-label={
+              sidebarCollapsed
+                ? t("app.expandSidebar")
+                : t("app.collapseSidebar")
+            }
+          >
+            {sidebarCollapsed ? (
+              <ChevronRight size={17} aria-hidden="true" />
+            ) : (
+              <ChevronLeft size={17} aria-hidden="true" />
+            )}
+            {!sidebarCollapsed && <span>{t("app.collapseMenu")}</span>}
+          </button>
         </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+      </aside>
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+      <Box className="main-column">
+        <header className="page-header">
+          <div>
+            <p className="eyebrow">CoinGecko Pro</p>
+            <Heading level="1">{t(section.labelKey)}</Heading>
+            <p className="page-description">{descriptions[activeSection]}</p>
+          </div>
+          <span className="api-count">
+            {t("app.apiCount", { count: apiEndpoints.length })}
+          </span>
+        </header>
+        <main className="page-content">
+          {activeSection === "explorer" && (
+            <ApiExplorer onResult={setLastResult} />
+          )}
+          {activeSection === "wallet" && (
+            <WalletAnalysis onResult={setLastResult} />
+          )}
+          {activeSection === "rwa" && <RwaAnalytics onResult={setLastResult} />}
+          {activeSection === "screener" && (
+            <TradingScreener onResult={setLastResult} />
+          )}
+          {activeSection === "agent" && <MarketAgent />}
+        </main>
+      </Box>
+    </Flex>
   );
 }
 

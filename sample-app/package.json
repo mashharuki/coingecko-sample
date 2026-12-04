@@ -8,12 +8,17 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
+    "test": "bun test test",
     "preview": "vite preview"
   },
   "dependencies": {
+    "i18next": "^27.2.10",
     "lism-css": "^1.1.0",
+    "lucide-react": "^1.86.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
