@@ -6,6 +6,7 @@
   "scripts": {
     "format": "biome format --write .",
     "dev": "bun run ./src/index.ts",
+    "bot": "bun run ./src/sol-bot.ts",
     "api": "bun run ./src/cli.ts"
   },
   "devDependencies": {
