@@ -25,7 +25,7 @@ API responses are shown as readable, paginated tables where possible, with the o
 
 - **API Explorer** — search and manually run the 101 catalogued Pro and Onchain GET endpoints. Some endpoints are restricted to Analyst+ plans; each endpoint shows its access level.
 - **Wallet** — retrieve balances and PnL for a public wallet. Networks in one request must belong to the same VM family.
-- **RWA Analytics** — load tokenized RWA markets and a selected asset's 30-day chart.
+- **RWA Analytics** — load tokenized RWA markets and a selected asset's 30-day chart. Under **Solana の RWA プール比較**, try `apple`, `nvidia`, `tesla`, or `gold` to discover CoinGecko-listed Solana mints and compare prices, reserves, and 24-hour volume across pools for each mint. See the [comparison method](../sample/README.md#solana-の-rwa-プール比較).
 - **Trading Screener** — rank pools by 24-hour volume or query pools using the `rwa_stock` quote-token preset.
 - **Market Agent** — use a supported OpenAI, OpenRouter, Anthropic, or Gemini model with market, news, wallet, RWA, pool, and price tools. Each turn is limited to four tools and eight CoinGecko requests per question. Enter the model-provider key in the page; it is held in page memory and sent to the local server for that request, not stored in local storage. Tool calls and their result-file paths are shown in the conversation.
 

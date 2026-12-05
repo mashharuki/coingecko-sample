@@ -11,6 +11,7 @@ import {
   TokenTradesResult,
 } from "./DataVisualizations";
 import { JsonResult } from "./JsonResult";
+import { SolanaRwaComparison } from "./SolanaRwaComparison";
 
 type WalletAnalysisProps = {
   onResult: (result: ApiCallResult) => void;
@@ -178,6 +179,7 @@ export function RwaAnalytics({ onResult }: RwaAnalyticsProps) {
 
   return (
     <div className="recipe-page">
+      <SolanaRwaComparison />
       <section className="form-panel">
         <div className="panel-title">
           <div>

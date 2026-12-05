@@ -1,5 +1,6 @@
 import { type ApiEndpoint, apiEndpoints } from "./utils/api-endpoints";
 import { type ApiParams, executeApiEndpoint } from "./utils/execute-api";
+import { compareSolanaRwa } from "./utils/solana-rwa";
 
 function printUsage(): void {
   console.log(`CoinGecko Pro API tester
@@ -8,6 +9,7 @@ Commands:
   bun run api list [keyword]            List available Pro endpoints
   bun run api show <endpoint-id>        Show endpoint details and docs
   bun run api run <endpoint-id> [JSON]  Call one endpoint and save its response
+  bun run api rwa-compare <rwa-id>      Compare Solana pools per RWA token
 
 Examples:
   bun run api run ping
@@ -123,6 +125,17 @@ async function main(): Promise<void> {
     const { response, resultPath } = await executeApiEndpoint(endpoint, params);
     console.log(JSON.stringify(response, null, 2));
     console.log(`結果を保存しました: ${resultPath}`);
+    return;
+  }
+
+  if (command === "rwa-compare") {
+    const comparison = await compareSolanaRwa(args[0] ?? "", (id, params) =>
+      executeApiEndpoint(findEndpoint(id), params),
+    );
+    console.log(JSON.stringify(comparison, null, 2));
+    if (comparison.tokens.some((token) => token.status === "error")) {
+      process.exitCode = 1;
+    }
     return;
   }
 
