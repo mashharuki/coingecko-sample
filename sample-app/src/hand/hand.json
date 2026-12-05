@@ -1,0 +1,2397 @@
+{
+ "id": "aaplx-20261205-v1",
+ "asset": "AAPLx",
+ "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+ "pools": [
+  "CKwJZwm7oj3nu4653N1EpDrqXbXAYXoPFiPeEnLouF8y",
+  "ApniVWuZbZoruTAJdyJcLBA4AVw4DKGdV5fHxo6qrAZT"
+ ],
+ "source": "CoinGecko Onchain",
+ "capturedAt": "2026-12-05T15:07:41.941294+00:00",
+ "fromUtc": "2026-12-05T10:00:00Z",
+ "toUtc": "2026-12-05T12:00:00Z",
+ "cuts": [
+  "2026-12-05T10:40:00Z",
+  "2026-12-05T10:50:00Z",
+  "2026-12-05T11:10:00Z",
+  "2026-12-05T11:50:00Z"
+ ],
+ "trades": [
+  {
+   "time": "2026-12-05T10:30:12Z",
+   "pool": 1,
+   "price": 348.107860517052,
+   "volume": 9.314976466632533,
+   "signature": "5yzkvG8yiAtQoAnBzaiMLPYR3DNciPB3RPXpCYMYFwKx5hMMac85PC979oMVDMnCYKuyLZeP39s8ZcHDqr25tvoF",
+   "id": "solana_477743848_5yzkvG8yiAtQoAnBzaiMLPYR3DNciPB3RPXpCYMYFwKx5hMMac85PC979oMVDMnCYKuyLZeP39s8ZcHDqr25tvoF_30_1796466626"
+  },
+  {
+   "time": "2026-12-05T10:30:15Z",
+   "pool": 1,
+   "price": 348.107860517052,
+   "volume": 85.82471545463109,
+   "signature": "2LLRZxre4n2VPatrpjjrVSHMT3nJ8k5vEy4Nz9mZkuk4xvREu2onW2p5ddwoQF1V6tLyK3FGVuWX1PxUEUERPVWs",
+   "id": "solana_477743864_2LLRZxre4n2VPatrpjjrVSHMT3nJ8k5vEy4Nz9mZkuk4xvREu2onW2p5ddwoQF1V6tLyK3FGVuWX1PxUEUERPVWs_30_1796466630"
+  },
+  {
+   "time": "2026-12-05T10:30:16Z",
+   "pool": 1,
+   "price": 348.107860517052,
+   "volume": 117.08872450465039,
+   "signature": "4gWBLYAJTPrDR34BQ8NgKVfE8ou2PnrSD4tNPqSQoASUA6cJZ7Z6SAADbtpsrJhuXNcYvRiqn4eRZdUNRjZcFz68",
+   "id": "solana_477743868_4gWBLYAJTPrDR34BQ8NgKVfE8ou2PnrSD4tNPqSQoASUA6cJZ7Z6SAADbtpsrJhuXNcYvRiqn4eRZdUNRjZcFz68_24_1796466625"
+  },
+  {
+   "time": "2026-12-05T10:30:43Z",
+   "pool": 0,
+   "price": 348.70891184698496,
+   "volume": 192.157280302829,
+   "signature": "29v55BpPUHKKQnWfeyYF5myB29X3uw54JDptnzEDL4KPAGWi8gNyAna4N21Fx83xNHKPt9C7XFzQennceY3KHXji",
+   "id": "solana_477744001_29v55BpPUHKKQnWfeyYF5myB29X3uw54JDptnzEDL4KPAGWi8gNyAna4N21Fx83xNHKPt9C7XFzQennceY3KHXji_24_1796466690"
+  },
+  {
+   "time": "2026-12-05T10:30:45Z",
+   "pool": 0,
+   "price": 349.00343072965444,
+   "volume": 210.96961781701782,
+   "signature": "5RCq8cNbqRJLNLhTpyCEyAev46iWCP7gyPcy654cwnti6U1JJqAoZyFX35S3R8SV9WWCXQRCki61mFEUhoWofesP",
+   "id": "solana_477744008_5RCq8cNbqRJLNLhTpyCEyAev46iWCP7gyPcy654cwnti6U1JJqAoZyFX35S3R8SV9WWCXQRCki61mFEUhoWofesP_21_1796466684"
+  },
+  {
+   "time": "2026-12-05T10:30:54Z",
+   "pool": 1,
+   "price": 347.01766913282574,
+   "volume": 28.31276561387437,
+   "signature": "SzvYWtrxPBumSQ134a5SnoLrzwnhFDnqcuwhtrbua4DZxNwrTxoc3FD9z2iduJD1Qkh1DWQRskcb35snUKdfBkj",
+   "id": "solana_477744051_SzvYWtrxPBumSQ134a5SnoLrzwnhFDnqcuwhtrbua4DZxNwrTxoc3FD9z2iduJD1Qkh1DWQRskcb35snUKdfBkj_30_1796466691"
+  },
+  {
+   "time": "2026-12-05T10:30:59Z",
+   "pool": 1,
+   "price": 348.06643603710825,
+   "volume": 30.1701654711844,
+   "signature": "TfeJ48q5dbthB7HJVQbZrcrQysujFfFMNoeRDtcigcT5X8LRC4zrvxSBDBXjtXvZ7EZ8zVG8ifsPYE52qhP7yBG",
+   "id": "solana_477744074_TfeJ48q5dbthB7HJVQbZrcrQysujFfFMNoeRDtcigcT5X8LRC4zrvxSBDBXjtXvZ7EZ8zVG8ifsPYE52qhP7yBG_30_1796466716"
+  },
+  {
+   "time": "2026-12-05T10:31:02Z",
+   "pool": 1,
+   "price": 348.0688159876105,
+   "volume": 30.17298576050743,
+   "signature": "zsk9YnRH2CfggtCriHuuVdv3xNBJBjUzgHhiD5ArrTA18vbPTZtJhBSHVt8NNJGsdNnHCdZEEtMezCNWV5f6c9i",
+   "id": "solana_477744091_zsk9YnRH2CfggtCriHuuVdv3xNBJBjUzgHhiD5ArrTA18vbPTZtJhBSHVt8NNJGsdNnHCdZEEtMezCNWV5f6c9i_30_1796466708"
+  },
+  {
+   "time": "2026-12-05T10:31:03Z",
+   "pool": 1,
+   "price": 347.37434217254133,
+   "volume": 15.057371605653099,
+   "signature": "Hi2iYfsPSxnjCqPJAUqMRrJRw6bb2yRUA4ns5KXhrzE8mJEDJNxFZn8UA7T5ozUNbw7MQWNTPVDXWY8wnizZ5YA",
+   "id": "solana_477744095_Hi2iYfsPSxnjCqPJAUqMRrJRw6bb2yRUA4ns5KXhrzE8mJEDJNxFZn8UA7T5ozUNbw7MQWNTPVDXWY8wnizZ5YA_30_1796466704"
+  },
+  {
+   "time": "2026-12-05T10:31:03Z",
+   "pool": 1,
+   "price": 348.4453228253146,
+   "volume": 28.306450592072842,
+   "signature": "RAwEqr9zdUy5ASqbC2Q4BupSWEnu3U4jfY4rbf2FQhGGLE89iLZ2CViQXMAYVteaC1cLe2revqJYTTgrDJL1o6P",
+   "id": "solana_477744098_RAwEqr9zdUy5ASqbC2Q4BupSWEnu3U4jfY4rbf2FQhGGLE89iLZ2CViQXMAYVteaC1cLe2revqJYTTgrDJL1o6P_30_1796466716"
+  },
+  {
+   "time": "2026-12-05T10:31:04Z",
+   "pool": 1,
+   "price": 348.0688159876105,
+   "volume": 12.324907932831694,
+   "signature": "3PWCAAZJe1VWY5GKkv53JNxKZJZCjq8Ykgu6wup9XwZNHJijajFhMNdsZaphytmUBZX49iJG16L3QtnjpGXyqrAa",
+   "id": "solana_477744100_3PWCAAZJe1VWY5GKkv53JNxKZJZCjq8Ykgu6wup9XwZNHJijajFhMNdsZaphytmUBZX49iJG16L3QtnjpGXyqrAa_30_1796466708"
+  },
+  {
+   "time": "2026-12-05T10:31:04Z",
+   "pool": 0,
+   "price": 348.4429403004145,
+   "volume": 218.687535125387,
+   "signature": "3gjjJBz1DykaGxtCjK2WUWVmayCuefwmxA1qfCVrs9kLLVjPCueWQEJkC2ZSNmSaXGQWFVCuDCHsYmZK3NhVdMCV",
+   "id": "solana_477744103_3gjjJBz1DykaGxtCjK2WUWVmayCuefwmxA1qfCVrs9kLLVjPCueWQEJkC2ZSNmSaXGQWFVCuDCHsYmZK3NhVdMCV_30_1796466716"
+  },
+  {
+   "time": "2026-12-05T10:31:04Z",
+   "pool": 1,
+   "price": 348.4429403004145,
+   "volume": 64.22083886303581,
+   "signature": "YCURQia11jxdNoZrdH8QrrwveXfnoB295en3biQtwFDi35VsKh5KJXkhG7mHCpv9g4U4W2HQmt5jDNVDso6vFYs",
+   "id": "solana_477744103_YCURQia11jxdNoZrdH8QrrwveXfnoB295en3biQtwFDi35VsKh5KJXkhG7mHCpv9g4U4W2HQmt5jDNVDso6vFYs_30_1796466716"
+  },
+  {
+   "time": "2026-12-05T10:31:05Z",
+   "pool": 1,
+   "price": 348.4616524556199,
+   "volume": 12.84653014870639,
+   "signature": "4xzJ35GFxM4nk3whiDYbVpFghqUxwy2s8q7TV6dbQjVTAf5zijDq6KxJc7hBR1hGEKuBRxzoFueprCXqnEB3RUnh",
+   "id": "solana_477744107_4xzJ35GFxM4nk3whiDYbVpFghqUxwy2s8q7TV6dbQjVTAf5zijDq6KxJc7hBR1hGEKuBRxzoFueprCXqnEB3RUnh_30_1796466715"
+  },
+  {
+   "time": "2026-12-05T10:31:06Z",
+   "pool": 0,
+   "price": 348.46033942502225,
+   "volume": 218.69845505296695,
+   "signature": "Pj4HwLPuP4Pht7FqUozaicaZoxLfwMcxCzHFzLQVSipvXLDytzaFRhi31ZdTxaykS1rXxwfdF8UCwoQM8PkDr5m",
+   "id": "solana_477744113_Pj4HwLPuP4Pht7FqUozaicaZoxLfwMcxCzHFzLQVSipvXLDytzaFRhi31ZdTxaykS1rXxwfdF8UCwoQM8PkDr5m_30_1796466719"
+  },
+  {
+   "time": "2026-12-05T10:31:07Z",
+   "pool": 0,
+   "price": 348.46144478072716,
+   "volume": 152.00942665667228,
+   "signature": "5fVxGZXS9WLTHPFQdduHtQrKjZjegKkMRodYinErGBUCbraorJxMvCMFcNieKrVUUNYgzaETU7y27hP2pkLbkotD",
+   "id": "solana_477744114_5fVxGZXS9WLTHPFQdduHtQrKjZjegKkMRodYinErGBUCbraorJxMvCMFcNieKrVUUNYgzaETU7y27hP2pkLbkotD_24_1796466724"
+  },
+  {
+   "time": "2026-12-05T10:31:08Z",
+   "pool": 1,
+   "price": 348.46144478072716,
+   "volume": 12.847080030790298,
+   "signature": "hqfTZN3Pg9BuCn73jUR1X3PtbV8rJjjd3oE3fY6ZhQqVVBaRbfU17sW1Z69wAbSvSoFUPL9wHR27Wx5LUpgphqU",
+   "id": "solana_477744122_hqfTZN3Pg9BuCn73jUR1X3PtbV8rJjjd3oE3fY6ZhQqVVBaRbfU17sW1Z69wAbSvSoFUPL9wHR27Wx5LUpgphqU_30_1796466716"
+  },
+  {
+   "time": "2026-12-05T10:31:11Z",
+   "pool": 0,
+   "price": 348.4453228253146,
+   "volume": 116.21883967331075,
+   "signature": "LpqebjDag9kPoDnzbXSFAkpNHR7tpvNwsV7GRwWM8jwnZ2j4qdnXB5M2JeXcn4YkNPqRBKTkkCrEkG3KAbKV1Jo",
+   "id": "solana_477744134_LpqebjDag9kPoDnzbXSFAkpNHR7tpvNwsV7GRwWM8jwnZ2j4qdnXB5M2JeXcn4YkNPqRBKTkkCrEkG3KAbKV1Jo_24_1796466712"
+  },
+  {
+   "time": "2026-12-05T10:31:15Z",
+   "pool": 0,
+   "price": 347.53559192691483,
+   "volume": 162.4632972434955,
+   "signature": "3pg1fUzH732p4XDJ9C5zxosFQyLb2FT7anb1zh1UQ7kreTCFoFUfzeSXaGsFQbsr8vTEUHVCpX2LhCL8mEQeK6Rc",
+   "id": "solana_477744155_3pg1fUzH732p4XDJ9C5zxosFQyLb2FT7anb1zh1UQ7kreTCFoFUfzeSXaGsFQbsr8vTEUHVCpX2LhCL8mEQeK6Rc_24_1796466730"
+  },
+  {
+   "time": "2026-12-05T10:31:17Z",
+   "pool": 1,
+   "price": 345.82110633557994,
+   "volume": 12.750285862150298,
+   "signature": "5zZJc6pPkLzaDbZ8w7rzA2TvgCmdcUmfWximPNEnTV7otU9dQvSRtLX5PsJ7wGhSKp1UFeSNPVewEd4AxTmys6iv",
+   "id": "solana_477744160_5zZJc6pPkLzaDbZ8w7rzA2TvgCmdcUmfWximPNEnTV7otU9dQvSRtLX5PsJ7wGhSKp1UFeSNPVewEd4AxTmys6iv_30_1796466732"
+  },
+  {
+   "time": "2026-12-05T10:31:20Z",
+   "pool": 0,
+   "price": 345.5537990506165,
+   "volume": 199.4479857297114,
+   "signature": "5rLCHFSzjBCx9BJsJEVUbSATMP3phLxX9VmFUd88Gk3KmJP9gQnLY2EZiz3W9z5xXcYAFt8fLSepsJi3SVS8tXKr",
+   "id": "solana_477744179_5rLCHFSzjBCx9BJsJEVUbSATMP3phLxX9VmFUd88Gk3KmJP9gQnLY2EZiz3W9z5xXcYAFt8fLSepsJi3SVS8tXKr_24_1796466725"
+  },
+  {
+   "time": "2026-12-05T10:31:21Z",
+   "pool": 1,
+   "price": 345.5537990506165,
+   "volume": 8.33796091681807,
+   "signature": "7H8VF4XLL3PQeCK6oqWozogDJZUyyj1G9UrmmuaFGRXnNLtnmwUmyRRNfxPXZiitJqkXtJfNrd85dCSzizCGDDv",
+   "id": "solana_477744182_7H8VF4XLL3PQeCK6oqWozogDJZUyyj1G9UrmmuaFGRXnNLtnmwUmyRRNfxPXZiitJqkXtJfNrd85dCSzizCGDDv_30_1796466729"
+  },
+  {
+   "time": "2026-12-05T10:31:23Z",
+   "pool": 1,
+   "price": 345.12477549658456,
+   "volume": 25.783208993041306,
+   "signature": "2M3tMwGtnHJAbakK3X9cjtEpouh6f3b4KHZir8ufpmyME9wFWUbmpyEZPgnqetJ5SaDPFYDyRoViTUHbqUMuWnMe",
+   "id": "solana_477744190_2M3tMwGtnHJAbakK3X9cjtEpouh6f3b4KHZir8ufpmyME9wFWUbmpyEZPgnqetJ5SaDPFYDyRoViTUHbqUMuWnMe_30_1796466728"
+  },
+  {
+   "time": "2026-12-05T10:31:24Z",
+   "pool": 1,
+   "price": 346.8536469822951,
+   "volume": 49.136165171238794,
+   "signature": "52bkEoY8eHe9jds9axZFn8YSmRL4J6aqFgekLp1yNdnSMsLYfC1MMkhfrLeAxxQE25EaLuVo5DWGEMQ9hBKcdRcr",
+   "id": "solana_477744196_52bkEoY8eHe9jds9axZFn8YSmRL4J6aqFgekLp1yNdnSMsLYfC1MMkhfrLeAxxQE25EaLuVo5DWGEMQ9hBKcdRcr_20_1796466731"
+  },
+  {
+   "time": "2026-12-05T10:31:25Z",
+   "pool": 0,
+   "price": 346.7489503273287,
+   "volume": 193.96441396414315,
+   "signature": "9NzMcBu7uXFbDeTTZsmxbWGr6BhFn7ypGXTfKJmTzEwXnkHTBKpgiBZq2MSDTPygxeQk2yp4QePpgFicC7ScvxS",
+   "id": "solana_477744201_9NzMcBu7uXFbDeTTZsmxbWGr6BhFn7ypGXTfKJmTzEwXnkHTBKpgiBZq2MSDTPygxeQk2yp4QePpgFicC7ScvxS_24_1796466744"
+  },
+  {
+   "time": "2026-12-05T10:31:25Z",
+   "pool": 1,
+   "price": 347.04552028391294,
+   "volume": 12.799781465484116,
+   "signature": "2pAVuqRaxwwKy8hjz1mynR6kUrGq2ZAAdNviLBi1xwp5iRdEE43GpK6veuXfazhaNDKZeFpgjVbRotMahwhFQ3DD",
+   "id": "solana_477744202_2pAVuqRaxwwKy8hjz1mynR6kUrGq2ZAAdNviLBi1xwp5iRdEE43GpK6veuXfazhaNDKZeFpgjVbRotMahwhFQ3DD_30_1796466736"
+  },
+  {
+   "time": "2026-12-05T10:31:26Z",
+   "pool": 1,
+   "price": 348.3200124170733,
+   "volume": 12.59241980730042,
+   "signature": "4muRrSqTzLMJ6sobBDqDSGux5qUaRMKbBVZzfeobWputVzrtDUKeiAn8Sn1b3AMnN6uWk9AgFtgkTwEDcirVvUkM",
+   "id": "solana_477744205_4muRrSqTzLMJ6sobBDqDSGux5qUaRMKbBVZzfeobWputVzrtDUKeiAn8Sn1b3AMnN6uWk9AgFtgkTwEDcirVvUkM_30_1796466740"
+  },
+  {
+   "time": "2026-12-05T10:31:30Z",
+   "pool": 1,
+   "price": 345.6417279636585,
+   "volume": 12.749112654127053,
+   "signature": "5oo3tqNGQT1FiSLUdPaS1kEAuzyMTqoUJgdGiYcW4581PUkoiPg1FCp774o26wvG5VcwCpj64Ashh4DosxfRmbnm",
+   "id": "solana_477744222_5oo3tqNGQT1FiSLUdPaS1kEAuzyMTqoUJgdGiYcW4581PUkoiPg1FCp774o26wvG5VcwCpj64Ashh4DosxfRmbnm_30_1796466733"
+  },
+  {
+   "time": "2026-12-05T10:31:30Z",
+   "pool": 1,
+   "price": 345.6417279636585,
+   "volume": 0.1963659784907137,
+   "signature": "qWz38pCfGjgNdPcepUZer174PHgf9m3zUgUCWseZvAvHqKsgozoaP1eNHVA3TQGhfgU8sMSxtALysxRs2MKF7AN",
+   "id": "solana_477744222_qWz38pCfGjgNdPcepUZer174PHgf9m3zUgUCWseZvAvHqKsgozoaP1eNHVA3TQGhfgU8sMSxtALysxRs2MKF7AN_27_1796466733"
+  },
+  {
+   "time": "2026-12-05T10:31:30Z",
+   "pool": 0,
+   "price": 345.7697861841222,
+   "volume": 217.00982719364293,
+   "signature": "5Z1YwZYGYL1haJiUoZjXy9YyGx4eNii1GtJcorgCdXqCb8W7eHfH8Vg58qPtDFVzPa5a7dNHnfaAAbYCcxQHvfWp",
+   "id": "solana_477744223_5Z1YwZYGYL1haJiUoZjXy9YyGx4eNii1GtJcorgCdXqCb8W7eHfH8Vg58qPtDFVzPa5a7dNHnfaAAbYCcxQHvfWp_30_1796466737"
+  },
+  {
+   "time": "2026-12-05T10:31:30Z",
+   "pool": 1,
+   "price": 345.6417279636585,
+   "volume": 21.021224785624668,
+   "signature": "65pJbfsgmc1SoUAk7UMYNVC26eQJaUa7uQymTE7S15tBnBmdfSwbGoA3xj9DGzRbxqgNVpGw5v9PZa2QGZfNjZ2o",
+   "id": "solana_477744225_65pJbfsgmc1SoUAk7UMYNVC26eQJaUa7uQymTE7S15tBnBmdfSwbGoA3xj9DGzRbxqgNVpGw5v9PZa2QGZfNjZ2o_30_1796466734"
+  },
+  {
+   "time": "2026-12-05T10:31:31Z",
+   "pool": 0,
+   "price": 346.132861337879,
+   "volume": 155.45960387805025,
+   "signature": "XoGgXEn1zZfssYh5pFvAtAkuwA4Z7sE1NzxLn1fFYqa9YxZdCSuP854oLuNY1c6fpk2MuUmL1Nki2NVNxdBXyPQ",
+   "id": "solana_477744231_XoGgXEn1zZfssYh5pFvAtAkuwA4Z7sE1NzxLn1fFYqa9YxZdCSuP854oLuNY1c6fpk2MuUmL1Nki2NVNxdBXyPQ_24_1796466744"
+  },
+  {
+   "time": "2026-12-05T10:31:39Z",
+   "pool": 0,
+   "price": 345.9596152147278,
+   "volume": 198.45248887358602,
+   "signature": "g2WftZUrcJQHpvCfQ1tLj7S9NHnZPfgPFqpR2PPSz2V8cbyx1rxGcLov8SZQ2tT6n8pBVP4yZkoMXPx3mguwKZj",
+   "id": "solana_477744269_g2WftZUrcJQHpvCfQ1tLj7S9NHnZPfgPFqpR2PPSz2V8cbyx1rxGcLov8SZQ2tT6n8pBVP4yZkoMXPx3mguwKZj_24_1796466753"
+  },
+  {
+   "time": "2026-12-05T10:31:43Z",
+   "pool": 1,
+   "price": 347.6981231153022,
+   "volume": 17.207698330338168,
+   "signature": "3QBzXt6MnaSUtYLMo8YKbmPuBFMiQhLuEFNoq7pYvXymN9XvDkKc6M18bhTGGyf7WiMFaSAvMMfVaii1qzc4fjJ2",
+   "id": "solana_477744285_3QBzXt6MnaSUtYLMo8YKbmPuBFMiQhLuEFNoq7pYvXymN9XvDkKc6M18bhTGGyf7WiMFaSAvMMfVaii1qzc4fjJ2_20_1796466753"
+  },
+  {
+   "time": "2026-12-05T10:31:47Z",
+   "pool": 0,
+   "price": 346.5177928430961,
+   "volume": 217.47928636066567,
+   "signature": "3wDcHKtKJQzxP6w9BbN6GsJc8YbjRwQUjqz1euWJUo2ozH3cHaDaTHCwTW4oL4hkKRhWsp1wgKmDjrUQHvGtCK9h",
+   "id": "solana_477744304_3wDcHKtKJQzxP6w9BbN6GsJc8YbjRwQUjqz1euWJUo2ozH3cHaDaTHCwTW4oL4hkKRhWsp1wgKmDjrUQHvGtCK9h_30_1796466757"
+  },
+  {
+   "time": "2026-12-05T10:31:47Z",
+   "pool": 1,
+   "price": 346.5177928430961,
+   "volume": 59.84654050381844,
+   "signature": "4NWNzo6zomihBmswGFJa7GeuJ1XYokL9dZPo9twffYF8YHKrZihvTYxsZLtDpmH1KFX9as2A1VbyAM66nyvYPcma",
+   "id": "solana_477744307_4NWNzo6zomihBmswGFJa7GeuJ1XYokL9dZPo9twffYF8YHKrZihvTYxsZLtDpmH1KFX9as2A1VbyAM66nyvYPcma_20_1796466758"
+  },
+  {
+   "time": "2026-12-05T10:31:53Z",
+   "pool": 0,
+   "price": 345.8692397367759,
+   "volume": 217.07224559784575,
+   "signature": "5wjZeeb2F658DDSRPVuboeYdYrPRq7yVHoX7UMVVxPEQnnN1VUNZENqckFe8nceVBowmL4eAPuG1FYXwAKXCyMzZ",
+   "id": "solana_477744335_5wjZeeb2F658DDSRPVuboeYdYrPRq7yVHoX7UMVVxPEQnnN1VUNZENqckFe8nceVBowmL4eAPuG1FYXwAKXCyMzZ_30_1796466763"
+  },
+  {
+   "time": "2026-12-05T10:31:54Z",
+   "pool": 1,
+   "price": 347.60922476140087,
+   "volume": 13.975496790026712,
+   "signature": "3DhB7c6EXK1FkZdNrTuMG1JXQ5L1Q3yZxukny2bgucSRAG8aomEYxh2QmPwqK2VHMVfcF9TuvSSkyj5bvWUxW1nw",
+   "id": "solana_477744337_3DhB7c6EXK1FkZdNrTuMG1JXQ5L1Q3yZxukny2bgucSRAG8aomEYxh2QmPwqK2VHMVfcF9TuvSSkyj5bvWUxW1nw_30_1796466765"
+  },
+  {
+   "time": "2026-12-05T10:31:55Z",
+   "pool": 0,
+   "price": 347.60922476140087,
+   "volume": 0.4448181444659266,
+   "signature": "3HJ2utFS5EBLjHHKaUay3cw8t9AGz1WenNDixjUqVzeTZ3aA4BkVGRBLrYNfw6hQbZfqFQcmeNMKGEmganSpAQEX",
+   "id": "solana_477744341_3HJ2utFS5EBLjHHKaUay3cw8t9AGz1WenNDixjUqVzeTZ3aA4BkVGRBLrYNfw6hQbZfqFQcmeNMKGEmganSpAQEX_33_1796466766"
+  },
+  {
+   "time": "2026-12-05T10:32:15Z",
+   "pool": 0,
+   "price": 346.7431727154863,
+   "volume": 148.60760505421038,
+   "signature": "4bNQb9Kf2aFqZSnT1eGRw2pYXSWX83xmCuK9iLvnjibWJYLYo2KS51ehQhoPUwVtBQtAs1tK86eddajonB6k3VEA",
+   "id": "solana_477744436_4bNQb9Kf2aFqZSnT1eGRw2pYXSWX83xmCuK9iLvnjibWJYLYo2KS51ehQhoPUwVtBQtAs1tK86eddajonB6k3VEA_24_1796466785"
+  },
+  {
+   "time": "2026-12-05T10:32:15Z",
+   "pool": 0,
+   "price": 346.7431727154863,
+   "volume": 160.07130882681088,
+   "signature": "5aHT4za4y5mMBH6iurhkJuysV5R2RDMZbJ9cpqqA3AmrG1H7r3kuBmTHYEKmD9yMqtLd2ZS2mNLtjs7aXnKrbJk6",
+   "id": "solana_477744436_5aHT4za4y5mMBH6iurhkJuysV5R2RDMZbJ9cpqqA3AmrG1H7r3kuBmTHYEKmD9yMqtLd2ZS2mNLtjs7aXnKrbJk6_24_1796466785"
+  },
+  {
+   "time": "2026-12-05T10:32:24Z",
+   "pool": 1,
+   "price": 347.57169368348923,
+   "volume": 13.65573037026286,
+   "signature": "3E7jWPPYVwFaBMtXYnqxBBQudYbGGEovA7bTiwAQK9R4AB4meLURgq3hjZBEZoke7uifAtbjouRiDVc2HafjZ7oc",
+   "id": "solana_477744475_3E7jWPPYVwFaBMtXYnqxBBQudYbGGEovA7bTiwAQK9R4AB4meLURgq3hjZBEZoke7uifAtbjouRiDVc2HafjZ7oc_30_1796466792"
+  },
+  {
+   "time": "2026-12-05T10:32:29Z",
+   "pool": 1,
+   "price": 345.6418450284821,
+   "volume": 38.53654944804395,
+   "signature": "4uZULUZ3azdX2iouBGiRgCySXuu35ZzFayaY9cTT4apKn8M9to8iCBVAhDfG8JHkZZodYwfBypHhFJvZyFKGucZC",
+   "id": "solana_477744499_4uZULUZ3azdX2iouBGiRgCySXuu35ZzFayaY9cTT4apKn8M9to8iCBVAhDfG8JHkZZodYwfBypHhFJvZyFKGucZC_30_1796466809"
+  },
+  {
+   "time": "2026-12-05T10:32:30Z",
+   "pool": 1,
+   "price": 345.6418450284821,
+   "volume": 36.026532933631614,
+   "signature": "4wgiBEyuqSY5L6q4LsgnRfHULzp8BjTcfUsuNjZC94oEnEGg1TmJqaPVV2jqDhAxt8NQpzdzSjdE9k3MXQJ79AN3",
+   "id": "solana_477744506_4wgiBEyuqSY5L6q4LsgnRfHULzp8BjTcfUsuNjZC94oEnEGg1TmJqaPVV2jqDhAxt8NQpzdzSjdE9k3MXQJ79AN3_20_1796466807"
+  },
+  {
+   "time": "2026-12-05T10:32:31Z",
+   "pool": 1,
+   "price": 345.6418450284821,
+   "volume": 51.03714993357134,
+   "signature": "4VrtcDCeFmM5L9pioJYNhM78nwBTKXarpsWPXCjMKA6Bi37TdSDJv6Q9YHGhRurxKqGMirdZwfmDjD1BPDRv846B",
+   "id": "solana_477744510_4VrtcDCeFmM5L9pioJYNhM78nwBTKXarpsWPXCjMKA6Bi37TdSDJv6Q9YHGhRurxKqGMirdZwfmDjD1BPDRv846B_20_1796466808"
+  },
+  {
+   "time": "2026-12-05T10:32:31Z",
+   "pool": 0,
+   "price": 345.63016965079703,
+   "volume": 216.92220195575084,
+   "signature": "4GSjUzditPdDapT79LqvdELPszCnCpT9MFpYT9TEh76eWXXHNo91Tq9jMi7ZSBPj1SLqu9oTJTcfUfiHgPdExsPU",
+   "id": "solana_477744511_4GSjUzditPdDapT79LqvdELPszCnCpT9MFpYT9TEh76eWXXHNo91Tq9jMi7ZSBPj1SLqu9oTJTcfUfiHgPdExsPU_30_1796466796"
+  },
+  {
+   "time": "2026-12-05T10:32:33Z",
+   "pool": 1,
+   "price": 347.64017868792786,
+   "volume": 12.83444779973851,
+   "signature": "4kpyoEA1QNeFK9mvPRwAbPVijYSs1zHMffNPBMM82SBReL4MNngCEpVgRba9gahy8aGCaR1rUwWnKqt5d6DpZxMK",
+   "id": "solana_477744520_4kpyoEA1QNeFK9mvPRwAbPVijYSs1zHMffNPBMM82SBReL4MNngCEpVgRba9gahy8aGCaR1rUwWnKqt5d6DpZxMK_30_1796466802"
+  },
+  {
+   "time": "2026-12-05T10:32:35Z",
+   "pool": 0,
+   "price": 348.0867396274202,
+   "volume": 218.46397873156263,
+   "signature": "4s8tBddzqWb6v2PC1AhWKfrnWBxJvhyD6WhaVKNZisEF3LDy6ZMQi3F3mi3hyqXsyEPJGwNt6mKdHekbitHWjerU",
+   "id": "solana_477744531_4s8tBddzqWb6v2PC1AhWKfrnWBxJvhyD6WhaVKNZisEF3LDy6ZMQi3F3mi3hyqXsyEPJGwNt6mKdHekbitHWjerU_30_1796466807"
+  },
+  {
+   "time": "2026-12-05T10:32:37Z",
+   "pool": 1,
+   "price": 346.3626312132445,
+   "volume": 17.2031599488573,
+   "signature": "HjwPBRek7s9jneHhFkjh5WCzB4UJJ5dCLpm1UN6xVthoA3xvLnbh4XV5E79eb3DUPA6e9cpz8MEpkVGgwwsgbQK",
+   "id": "solana_477744537_HjwPBRek7s9jneHhFkjh5WCzB4UJJ5dCLpm1UN6xVthoA3xvLnbh4XV5E79eb3DUPA6e9cpz8MEpkVGgwwsgbQK_30_1796466811"
+  },
+  {
+   "time": "2026-12-05T10:32:39Z",
+   "pool": 0,
+   "price": 346.3626312132445,
+   "volume": 217.38190480846941,
+   "signature": "3TMJ2pFRCd7qK5yHY16sdiEezAisSb5fEULgEkUkZ7uDFCTpqkffVYoQa4YSUjEtfwHoxjAF11Em16Ur8qB2yZTJ",
+   "id": "solana_477744547_3TMJ2pFRCd7qK5yHY16sdiEezAisSb5fEULgEkUkZ7uDFCTpqkffVYoQa4YSUjEtfwHoxjAF11Em16Ur8qB2yZTJ_30_1796466814"
+  },
+  {
+   "time": "2026-12-05T10:32:39Z",
+   "pool": 1,
+   "price": 348.09902276034114,
+   "volume": 21.268108839738364,
+   "signature": "cjDqLX9GZxKmh5EnbMnr4fwWdkTXqhVZETAZrMj9WTWigfXco6AdJGjhvgts11VarJJfkJ67nzDQsMP1JuijoS5",
+   "id": "solana_477744550_cjDqLX9GZxKmh5EnbMnr4fwWdkTXqhVZETAZrMj9WTWigfXco6AdJGjhvgts11VarJJfkJ67nzDQsMP1JuijoS5_20_1796466832"
+  },
+  {
+   "time": "2026-12-05T10:32:40Z",
+   "pool": 1,
+   "price": 348.09902276034114,
+   "volume": 26.127386704990663,
+   "signature": "3RsmPVUEz7P6r6A9tbsm2QexE2Wye9duzxGC87mxtpsia9WfhcZF8ZLeTHuRrvxvP2a6SDCUxyAB1HDxNcwn9Z2z",
+   "id": "solana_477744553_3RsmPVUEz7P6r6A9tbsm2QexE2Wye9duzxGC87mxtpsia9WfhcZF8ZLeTHuRrvxvP2a6SDCUxyAB1HDxNcwn9Z2z_30_1796466829"
+  },
+  {
+   "time": "2026-12-05T10:32:40Z",
+   "pool": 0,
+   "price": 348.09902276034114,
+   "volume": 218.4716877930801,
+   "signature": "3uac4oWHn94CaeRvzDc9YR182qD9zn1JqBfSNqaSzETBbJwziUM1AxrgQ3vBs3D5gSaP4v3ESuGKWzFk3FrgXrbs",
+   "id": "solana_477744553_3uac4oWHn94CaeRvzDc9YR182qD9zn1JqBfSNqaSzETBbJwziUM1AxrgQ3vBs3D5gSaP4v3ESuGKWzFk3FrgXrbs_30_1796466827"
+  },
+  {
+   "time": "2026-12-05T10:32:41Z",
+   "pool": 1,
+   "price": 348.13272898495364,
+   "volume": 4.438145726173652,
+   "signature": "5GWKhVRRbuDHtmezs2SibZ7ZG9EeRdY5hGmmThZok7kLGHPPejAWKjcLdR3yNCEoCmGrAKneVtZJ91puZnzmCkMW",
+   "id": "solana_477744556_5GWKhVRRbuDHtmezs2SibZ7ZG9EeRdY5hGmmThZok7kLGHPPejAWKjcLdR3yNCEoCmGrAKneVtZJ91puZnzmCkMW_30_1796466826"
+  },
+  {
+   "time": "2026-12-05T10:32:42Z",
+   "pool": 1,
+   "price": 348.13247042919375,
+   "volume": 25.801354141725795,
+   "signature": "2Uno6Yjc2XEve2M9eXHAkc9MNpQm84aoC2X2FW5Msxpju9W8eenesXXqoudLzyxzxcNJ9AdxmYdaEBf6xKNyqJ3G",
+   "id": "solana_477744560_2Uno6Yjc2XEve2M9eXHAkc9MNpQm84aoC2X2FW5Msxpju9W8eenesXXqoudLzyxzxcNJ9AdxmYdaEBf6xKNyqJ3G_30_1796466822"
+  },
+  {
+   "time": "2026-12-05T10:33:04Z",
+   "pool": 1,
+   "price": 346.2489744790951,
+   "volume": 389.4962435267473,
+   "signature": "2ePSpu3bzaX5vBPjzEFAFMNM3uYWgj1k2F3vKNU1BvsQrdc6AZTjjpW5eDXndzTmAD9ag4NkveQJBNkkwVWCLEG5",
+   "id": "solana_477744663_2ePSpu3bzaX5vBPjzEFAFMNM3uYWgj1k2F3vKNU1BvsQrdc6AZTjjpW5eDXndzTmAD9ag4NkveQJBNkkwVWCLEG5_30_1796466816"
+  },
+  {
+   "time": "2026-12-05T10:36:47Z",
+   "pool": 1,
+   "price": 348.12288599164157,
+   "volume": 218.58555943151384,
+   "signature": "5FntiLkMSV7GVTZ2HmcfLknKazY4HnkjHx7ZYJAGYBNsoYgfKK6HYK6yQf9R2MFRLJacFCc3ms9EpS4BjRqoQPeP",
+   "id": "solana_477745709_5FntiLkMSV7GVTZ2HmcfLknKazY4HnkjHx7ZYJAGYBNsoYgfKK6HYK6yQf9R2MFRLJacFCc3ms9EpS4BjRqoQPeP_30_1796467050"
+  },
+  {
+   "time": "2026-12-05T10:36:50Z",
+   "pool": 1,
+   "price": 347.29028297676257,
+   "volume": 1.7795466660983996,
+   "signature": "2UGbb1tcLJMjh2yQtBrNR1x6WqGNhaSzzbJK7rEhsbEJ8FZbcZ8ZD6bgLe8MqrAutPde2UhjMFa42UbeACMDnrae",
+   "id": "solana_477745721_2UGbb1tcLJMjh2yQtBrNR1x6WqGNhaSzzbJK7rEhsbEJ8FZbcZ8ZD6bgLe8MqrAutPde2UhjMFa42UbeACMDnrae_10_1796467056"
+  },
+  {
+   "time": "2026-12-05T10:37:04Z",
+   "pool": 1,
+   "price": 347.920967695281,
+   "volume": 218.47207989544583,
+   "signature": "22AeopGTQ5fP9CpQTonFZPwG4hXgHE3xusTGqhUSzGboNPZfzCaEDn2vFc5VLQzuve3MBod7w8MKQrLaifmUU7tu",
+   "id": "solana_477745789_22AeopGTQ5fP9CpQTonFZPwG4hXgHE3xusTGqhUSzGboNPZfzCaEDn2vFc5VLQzuve3MBod7w8MKQrLaifmUU7tu_30_1796467071"
+  },
+  {
+   "time": "2026-12-05T10:37:11Z",
+   "pool": 1,
+   "price": 347.6137371943527,
+   "volume": 149.64698734945813,
+   "signature": "5rMzg6pow2YpzAmDBZeh5VvEGGFD1rWSLzXuuMPXqH2yz8CDbwaAhMbBrHchemBcUnc3KvwaiMGVDqFuNcWEHrZx",
+   "id": "solana_477745820_5rMzg6pow2YpzAmDBZeh5VvEGGFD1rWSLzXuuMPXqH2yz8CDbwaAhMbBrHchemBcUnc3KvwaiMGVDqFuNcWEHrZx_30_1796467077"
+  },
+  {
+   "time": "2026-12-05T10:37:11Z",
+   "pool": 1,
+   "price": 347.6137371943527,
+   "volume": 149.50692334633044,
+   "signature": "ZEfk7xyAteireJSZ81AZHubB6eWYAUjtYTgMavgtLbEC4NnjpU5vHa35rG4w2LgMWQU6nsWb8ufErY47xeNMEDs",
+   "id": "solana_477745820_ZEfk7xyAteireJSZ81AZHubB6eWYAUjtYTgMavgtLbEC4NnjpU5vHa35rG4w2LgMWQU6nsWb8ufErY47xeNMEDs_30_1796467077"
+  },
+  {
+   "time": "2026-12-05T10:37:12Z",
+   "pool": 1,
+   "price": 347.46949161371737,
+   "volume": 149.31250511929693,
+   "signature": "5LQ4zme1n77FqRFFNWZpYQx57rDqSWM2xdMabee5qJobtMjX8aoB2QUAHfooD7t4pXPxt39QQDQGKRyD6xh13r3Z",
+   "id": "solana_477745824_5LQ4zme1n77FqRFFNWZpYQx57rDqSWM2xdMabee5qJobtMjX8aoB2QUAHfooD7t4pXPxt39QQDQGKRyD6xh13r3Z_30_1796467080"
+  },
+  {
+   "time": "2026-12-05T10:39:58Z",
+   "pool": 1,
+   "price": 346.90775487633994,
+   "volume": 0.1324771334321767,
+   "signature": "5nF4VU36x39EiCqaF5PVi6ZrA9XqDcu8rPsk8DQ3QPHm8A8DJSxaptwfkXJUeiMcAvLwzowP1wNaAanVM9cuiJN",
+   "id": "solana_477746606_5nF4VU36x39EiCqaF5PVi6ZrA9XqDcu8rPsk8DQ3QPHm8A8DJSxaptwfkXJUeiMcAvLwzowP1wNaAanVM9cuiJN_45_1796467201"
+  },
+  {
+   "time": "2026-12-05T10:42:17Z",
+   "pool": 1,
+   "price": 348.3265019693626,
+   "volume": 218.7223405271188,
+   "signature": "3RqD4bxgi9evQZ5MfpGmEAtx3tajCb7tVBncWRieEgaJyWY3vgFWepcaVxpyeEDAKSF5Lo6drnxoPwixmCRwK9gT",
+   "id": "solana_477747255_3RqD4bxgi9evQZ5MfpGmEAtx3tajCb7tVBncWRieEgaJyWY3vgFWepcaVxpyeEDAKSF5Lo6drnxoPwixmCRwK9gT_30_1796467346"
+  },
+  {
+   "time": "2026-12-05T10:42:18Z",
+   "pool": 1,
+   "price": 348.3265019693626,
+   "volume": 218.73025450524352,
+   "signature": "5WjmJZm8ewA4oJAB7gjN4bH1jSDy5Zxn5uWQKSx3zVraxvhtD69FYjHaPPB1voVxWa1rAqX5UdNgrKRi9xEUurir",
+   "id": "solana_477747259_5WjmJZm8ewA4oJAB7gjN4bH1jSDy5Zxn5uWQKSx3zVraxvhtD69FYjHaPPB1voVxWa1rAqX5UdNgrKRi9xEUurir_30_1796467344"
+  },
+  {
+   "time": "2026-12-05T10:42:31Z",
+   "pool": 0,
+   "price": 348.32412720674614,
+   "volume": 22.053650977075765,
+   "signature": "2smisA7zRVMghGGFeiKUhr21oeQU4NeTz3bAj9RbUADZGvwd8HKdg7wHETkLVN4x3c4D28CD3fVRTRdwvtHQxXaL",
+   "id": "solana_477747321_2smisA7zRVMghGGFeiKUhr21oeQU4NeTz3bAj9RbUADZGvwd8HKdg7wHETkLVN4x3c4D28CD3fVRTRdwvtHQxXaL_30_1796467353"
+  },
+  {
+   "time": "2026-12-05T10:42:31Z",
+   "pool": 0,
+   "price": 348.32412720674614,
+   "volume": 218.72902452551037,
+   "signature": "2xpHB9vRVNKeFa8QnqGPkbHZBtmjs1rZ3k8kccHm4ta1jotHKdGAQNCZy5tzpzL9kDRjozm7aMb619X58qEJhKxK",
+   "id": "solana_477747321_2xpHB9vRVNKeFa8QnqGPkbHZBtmjs1rZ3k8kccHm4ta1jotHKdGAQNCZy5tzpzL9kDRjozm7aMb619X58qEJhKxK_30_1796467353"
+  },
+  {
+   "time": "2026-12-05T10:42:31Z",
+   "pool": 1,
+   "price": 348.32412720674614,
+   "volume": 622.9080053346526,
+   "signature": "5Syc2Yj6bbqYXahrn6d4p2BLurfdJowxpttAwumBbs2ynzTVYPcpKdG55DxJK8KhihzjTGNPQPc2kxEn7zEjmB8g",
+   "id": "solana_477747321_5Syc2Yj6bbqYXahrn6d4p2BLurfdJowxpttAwumBbs2ynzTVYPcpKdG55DxJK8KhihzjTGNPQPc2kxEn7zEjmB8g_30_1796467353"
+  },
+  {
+   "time": "2026-12-05T10:42:31Z",
+   "pool": 0,
+   "price": 348.32412720674614,
+   "volume": 218.74200656573143,
+   "signature": "5icmkXv4ZTX4zZ3w4jWs1cL37CY3NxzaswntFPNkHaZPbknUj4pi1YWdAEZG8gNdemdoR6c7R1PP2us55aF22vV5",
+   "id": "solana_477747321_5icmkXv4ZTX4zZ3w4jWs1cL37CY3NxzaswntFPNkHaZPbknUj4pi1YWdAEZG8gNdemdoR6c7R1PP2us55aF22vV5_30_1796467353"
+  },
+  {
+   "time": "2026-12-05T10:42:31Z",
+   "pool": 0,
+   "price": 348.32412720674614,
+   "volume": 31.244280604181384,
+   "signature": "o28Ttd9njpC1V2Trzh9PgDaFtzDTmS1p7i8HxLVQxNzTCJYXM9Y41mSTqHGoBFZipPCpdyAAs4BeZnCECQmoYEb",
+   "id": "solana_477747321_o28Ttd9njpC1V2Trzh9PgDaFtzDTmS1p7i8HxLVQxNzTCJYXM9Y41mSTqHGoBFZipPCpdyAAs4BeZnCECQmoYEb_40_1796467353"
+  },
+  {
+   "time": "2026-12-05T10:42:32Z",
+   "pool": 0,
+   "price": 348.5061533008439,
+   "volume": 219.0626770035234,
+   "signature": "51sPgRVyP7MyT4afxB9jgLyaXgYyYeSTNYauUpgmGgf5i7QA7FyKDjGD8cvq9LZ5E8KcZNiFjUxJajVy1LN7quJa",
+   "id": "solana_477747326_51sPgRVyP7MyT4afxB9jgLyaXgYyYeSTNYauUpgmGgf5i7QA7FyKDjGD8cvq9LZ5E8KcZNiFjUxJajVy1LN7quJa_30_1796467355"
+  },
+  {
+   "time": "2026-12-05T10:42:32Z",
+   "pool": 0,
+   "price": 348.5061533008439,
+   "volume": 219.03955362025192,
+   "signature": "926J9ueXxgBAg3JqUYAciCoV3FakuTRFtv5jMjVvTeUVwmiHBbfvi82rezYM6JHrbxus3wnEY7jYXMF8E8G7yvh",
+   "id": "solana_477747326_926J9ueXxgBAg3JqUYAciCoV3FakuTRFtv5jMjVvTeUVwmiHBbfvi82rezYM6JHrbxus3wnEY7jYXMF8E8G7yvh_30_1796467355"
+  },
+  {
+   "time": "2026-12-05T10:42:37Z",
+   "pool": 0,
+   "price": 348.6438078632311,
+   "volume": 469.08296469285966,
+   "signature": "2ZqLjngc8Yw2uDkthPntw7Ji3L5y36TnbhFHC8bhd2crHPMbxiKC2R3BoAtC48vT1hsvGYXo1rJTR1mqoUdNPSLs",
+   "id": "solana_477747349_2ZqLjngc8Yw2uDkthPntw7Ji3L5y36TnbhFHC8bhd2crHPMbxiKC2R3BoAtC48vT1hsvGYXo1rJTR1mqoUdNPSLs_40_1796467363"
+  },
+  {
+   "time": "2026-12-05T10:42:37Z",
+   "pool": 0,
+   "price": 348.6438078632311,
+   "volume": 219.03782214933992,
+   "signature": "35UNVZ2PSMq1VwbmoMoRKJywq5Vw4uvyHGJMBGeT8TkJuTBTBc543Avhtu3a9YtDMSCHZ6jcEUHRanC3PR7V5y5a",
+   "id": "solana_477747349_35UNVZ2PSMq1VwbmoMoRKJywq5Vw4uvyHGJMBGeT8TkJuTBTBc543Avhtu3a9YtDMSCHZ6jcEUHRanC3PR7V5y5a_30_1796467363"
+  },
+  {
+   "time": "2026-12-05T10:42:37Z",
+   "pool": 0,
+   "price": 348.6438078632311,
+   "volume": 219.01470357844053,
+   "signature": "4AeQYFUP6V191Ri67KDjBVBaxpdj9hrpmPJhzMAFQPaZrfwiLAVHzP1LjPAo93Hn2kqCSoUQwYjBB5SuHPguMkSH",
+   "id": "solana_477747349_4AeQYFUP6V191Ri67KDjBVBaxpdj9hrpmPJhzMAFQPaZrfwiLAVHzP1LjPAo93Hn2kqCSoUQwYjBB5SuHPguMkSH_30_1796467363"
+  },
+  {
+   "time": "2026-12-05T10:42:37Z",
+   "pool": 0,
+   "price": 348.6438078632311,
+   "volume": 649.8394038780183,
+   "signature": "NoGZsrZjHG5kePyj1i5CDbKCqiLBFyVP1UQXwXKgj1v8j7WKKWvc756ECuK34sMucDSAmtwQEiKgs2uHgrHW6G9",
+   "id": "solana_477747349_NoGZsrZjHG5kePyj1i5CDbKCqiLBFyVP1UQXwXKgj1v8j7WKKWvc756ECuK34sMucDSAmtwQEiKgs2uHgrHW6G9_40_1796467363"
+  },
+  {
+   "time": "2026-12-05T10:42:37Z",
+   "pool": 0,
+   "price": 348.6438078632311,
+   "volume": 360.99589887270326,
+   "signature": "Zr89jdmDTs81KLmufi5utaoj4W3h6BP9nfNkcpFN7SFriPs9w6PDAr8sztzRydYtBP9bT36aUasCaWXrp8oamF5",
+   "id": "solana_477747349_Zr89jdmDTs81KLmufi5utaoj4W3h6BP9nfNkcpFN7SFriPs9w6PDAr8sztzRydYtBP9bT36aUasCaWXrp8oamF5_40_1796467363"
+  },
+  {
+   "time": "2026-12-05T10:42:37Z",
+   "pool": 1,
+   "price": 348.6438078632311,
+   "volume": 218.89996141483465,
+   "signature": "wVbDRvPdM9pD2ZqVwSfUo4DphUwfzH1Ct7m55y7nUr8GEMAg8g41NXwma5SRork9LxDnjpXoTYVy4ABceNQ98Zx",
+   "id": "solana_477747349_wVbDRvPdM9pD2ZqVwSfUo4DphUwfzH1Ct7m55y7nUr8GEMAg8g41NXwma5SRork9LxDnjpXoTYVy4ABceNQ98Zx_30_1796467363"
+  },
+  {
+   "time": "2026-12-05T10:42:37Z",
+   "pool": 0,
+   "price": 348.6438078632311,
+   "volume": 180.18112460561298,
+   "signature": "5RG6aQz6ZeT4RGGyi8v3SKJdxy2zpvLqVKAcJvHHZPMwNP2vvAzjtavQGuJSLjECKsD83GLovGjwVFN3BEsy4XwM",
+   "id": "solana_477747350_5RG6aQz6ZeT4RGGyi8v3SKJdxy2zpvLqVKAcJvHHZPMwNP2vvAzjtavQGuJSLjECKsD83GLovGjwVFN3BEsy4XwM_20_1796467363"
+  },
+  {
+   "time": "2026-12-05T10:42:39Z",
+   "pool": 0,
+   "price": 348.6438078632311,
+   "volume": 360.5518417139421,
+   "signature": "3soyjcH2djipmGNLUaX1ranXTQiwQPNeah8UctQBSa7c9Q9uGiBrLJWHEj29XdrtARtZCyQxU8WbGSBk1B1hyj2k",
+   "id": "solana_477747361_3soyjcH2djipmGNLUaX1ranXTQiwQPNeah8UctQBSa7c9Q9uGiBrLJWHEj29XdrtARtZCyQxU8WbGSBk1B1hyj2k_20_1796467363"
+  },
+  {
+   "time": "2026-12-05T10:42:39Z",
+   "pool": 0,
+   "price": 348.6438078632311,
+   "volume": 149.5159527851559,
+   "signature": "4GR5aM3qyoddn3YMZMtzo1MrLwxsr5tahTMux4ceG53qU5oWu7QCiwbTN2aQh5Csx8MiYifZ8RA7VXdpk1pSxvsx",
+   "id": "solana_477747361_4GR5aM3qyoddn3YMZMtzo1MrLwxsr5tahTMux4ceG53qU5oWu7QCiwbTN2aQh5Csx8MiYifZ8RA7VXdpk1pSxvsx_30_1796467364"
+  },
+  {
+   "time": "2026-12-05T10:42:39Z",
+   "pool": 0,
+   "price": 348.74900604106784,
+   "volume": 460.90022057730323,
+   "signature": "3PjXBwH83vxHd6XWEJuqg6iKkENUreSbCaEitWuWyyuLvVqDkKdr5ACc9B4LnrfyqMZyb3E1gZUcuDWLzFkP779h",
+   "id": "solana_477747363_3PjXBwH83vxHd6XWEJuqg6iKkENUreSbCaEitWuWyyuLvVqDkKdr5ACc9B4LnrfyqMZyb3E1gZUcuDWLzFkP779h_30_1796467365"
+  },
+  {
+   "time": "2026-12-05T10:42:40Z",
+   "pool": 0,
+   "price": 348.74900604106784,
+   "volume": 76.4488441404751,
+   "signature": "2pzcT7ZfoNWVAVKJqhPghyhCPDXkdXt8t9WhTQ7zFkFFgfoHEJzkC9DQP5qsTyt741xaGM7VM4gdxGe78TgzLaGS",
+   "id": "solana_477747366_2pzcT7ZfoNWVAVKJqhPghyhCPDXkdXt8t9WhTQ7zFkFFgfoHEJzkC9DQP5qsTyt741xaGM7VM4gdxGe78TgzLaGS_40_1796467367"
+  },
+  {
+   "time": "2026-12-05T10:42:40Z",
+   "pool": 0,
+   "price": 348.74900604106784,
+   "volume": 1746.8588810431477,
+   "signature": "5oxmuJBYD3DvFjwcZHdQuJGr1rVQWoeGu77Ae5Svfch41119C4kYkkcc4yVLRxKAdfx34DjG98JHuG9z4FNwgdQc",
+   "id": "solana_477747366_5oxmuJBYD3DvFjwcZHdQuJGr1rVQWoeGu77Ae5Svfch41119C4kYkkcc4yVLRxKAdfx34DjG98JHuG9z4FNwgdQc_30_1796467366"
+  },
+  {
+   "time": "2026-12-05T10:42:40Z",
+   "pool": 0,
+   "price": 348.74900604106784,
+   "volume": 1043.4575352484237,
+   "signature": "3LVzajF8eWdwXiCRyjaKDs22Kzy1NWDrTCt7FVLbtzoP66Dv7K3fPQbGzpgc5KhEqcti6gYLxxNkr4S9KgErNVDg",
+   "id": "solana_477747367_3LVzajF8eWdwXiCRyjaKDs22Kzy1NWDrTCt7FVLbtzoP66Dv7K3fPQbGzpgc5KhEqcti6gYLxxNkr4S9KgErNVDg_30_1796467366"
+  },
+  {
+   "time": "2026-12-05T10:42:40Z",
+   "pool": 0,
+   "price": 348.74900604106784,
+   "volume": 743.008362374471,
+   "signature": "4S62n4pdk8vcoXEEoKVLRjBH4ZLPtshCJ59Gx7LfNXUzzEXi9V2fc3bWER6fwMp9CrUH2yXs6inFu2pfWjxuAMvu",
+   "id": "solana_477747367_4S62n4pdk8vcoXEEoKVLRjBH4ZLPtshCJ59Gx7LfNXUzzEXi9V2fc3bWER6fwMp9CrUH2yXs6inFu2pfWjxuAMvu_0_1796467366"
+  },
+  {
+   "time": "2026-12-05T10:42:40Z",
+   "pool": 1,
+   "price": 348.74900604106784,
+   "volume": 255.9753987898034,
+   "signature": "4sVhtooygLb8BrvkeNVnQyZER9UDJKt4spTJ6sta1UC4Yc8tHxUoeTPiX9g9L2Mak7ho5skeYsRgM2irfut3UBwn",
+   "id": "solana_477747367_4sVhtooygLb8BrvkeNVnQyZER9UDJKt4spTJ6sta1UC4Yc8tHxUoeTPiX9g9L2Mak7ho5skeYsRgM2irfut3UBwn_30_1796467366"
+  },
+  {
+   "time": "2026-12-05T10:42:40Z",
+   "pool": 0,
+   "price": 348.74900604106784,
+   "volume": 400.8767048109996,
+   "signature": "58mSAVeX11SeBtBTdT1VX5RwkoBY6VbM8Yte6kHemfXpaXPtTMrD21kFpX8JRHRdWVims47ezCyp3deL8AowyNGB",
+   "id": "solana_477747368_58mSAVeX11SeBtBTdT1VX5RwkoBY6VbM8Yte6kHemfXpaXPtTMrD21kFpX8JRHRdWVims47ezCyp3deL8AowyNGB_30_1796467365"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 0,
+   "price": 349.2788217800961,
+   "volume": 3709.3276086348874,
+   "signature": "22hpeRnT58r6Zr5akC7aabqh5NVnb8Mhvcx3ftQVtzQc6fq1nYjR3jCaU29ZTupgdeneugXvxLsmiWU4xwdrWt4P",
+   "id": "solana_477747380_22hpeRnT58r6Zr5akC7aabqh5NVnb8Mhvcx3ftQVtzQc6fq1nYjR3jCaU29ZTupgdeneugXvxLsmiWU4xwdrWt4P_30_1796467372"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.2788217800961,
+   "volume": 200.98907855369114,
+   "signature": "3cAtUAUukQNATNX5PqHkUepb7SiHU38FTahUMbGkL34QpummZJL9VmDPyZLVbiiQC93LFWoZEDTq566YsodUax7V",
+   "id": "solana_477747380_3cAtUAUukQNATNX5PqHkUepb7SiHU38FTahUMbGkL34QpummZJL9VmDPyZLVbiiQC93LFWoZEDTq566YsodUax7V_30_1796467371"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 0,
+   "price": 349.2788217800961,
+   "volume": 361.6534106785785,
+   "signature": "4GfNFw1ADqJuaueJy49eYMZ73RjZU1MS3Kv3yNruv7AsEKkNmuKTUrx9SZ7TdpG6nPCKLZY8DVEGE9LAGgRCscwa",
+   "id": "solana_477747380_4GfNFw1ADqJuaueJy49eYMZ73RjZU1MS3Kv3yNruv7AsEKkNmuKTUrx9SZ7TdpG6nPCKLZY8DVEGE9LAGgRCscwa_40_1796467372"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 0,
+   "price": 349.2788217800961,
+   "volume": 197.3520905743182,
+   "signature": "4rhnvwuK9YXyaLvKJ6EgZLon74m3LMz5xzvXrsqKdcM1AR3gvDJe5fw5RHjtMKyJjTHKHFykgkD2fmpoUtWTqcxk",
+   "id": "solana_477747380_4rhnvwuK9YXyaLvKJ6EgZLon74m3LMz5xzvXrsqKdcM1AR3gvDJe5fw5RHjtMKyJjTHKHFykgkD2fmpoUtWTqcxk_30_1796467372"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.2788217800961,
+   "volume": 292.2696652151012,
+   "signature": "51AGjzaDBT335hWdwrQWvc4udDigM2rdP5hGMvSKdhjze44hhPCQYCqyQ3WvHcwsz3VDAcTkX258UTiqSoBg3tSm",
+   "id": "solana_477747380_51AGjzaDBT335hWdwrQWvc4udDigM2rdP5hGMvSKdhjze44hhPCQYCqyQ3WvHcwsz3VDAcTkX258UTiqSoBg3tSm_30_1796467372"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 0,
+   "price": 349.2788217800961,
+   "volume": 3154.616902644788,
+   "signature": "27CgXikinkZyzUtknnqWiCFcTCZLmxU7CJHp5HWqPtyLuFWJ8nfzuKY5HfcDv4S4TzkYnideWUcY8aMkivqA73st",
+   "id": "solana_477747381_27CgXikinkZyzUtknnqWiCFcTCZLmxU7CJHp5HWqPtyLuFWJ8nfzuKY5HfcDv4S4TzkYnideWUcY8aMkivqA73st_30_1796467372"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.27799517555934,
+   "volume": 15.964557601667794,
+   "signature": "36rZaCAH8E7zkF6m7c7MTA81CJjHNoHSMz9zmZpRHtcHmhR47RucHLaht3VwSPQaDTLzfBaDALo48NJouEBNVu7o",
+   "id": "solana_477747381_36rZaCAH8E7zkF6m7c7MTA81CJjHNoHSMz9zmZpRHtcHmhR47RucHLaht3VwSPQaDTLzfBaDALo48NJouEBNVu7o_13_1796467371"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 0,
+   "price": 349.27799517555934,
+   "volume": 824.1164698692006,
+   "signature": "3gQPtyjN1T2RAJsDdww1XWDM2gH689mf2tHpiAohRkug4B6ZWicmtz6tyVoCGctGdnmjvvu2ocdaUt5NnYaJhNDd",
+   "id": "solana_477747381_3gQPtyjN1T2RAJsDdww1XWDM2gH689mf2tHpiAohRkug4B6ZWicmtz6tyVoCGctGdnmjvvu2ocdaUt5NnYaJhNDd_30_1796467371"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.27799517555934,
+   "volume": 1.6286204214645015,
+   "signature": "3s1GBrSHo4fjhjt5opFGEbj8n9GSBa986h9MWMRfvVEQgMkbuyHVkmrgwMTpTJjhnHDn94tT6WZAp4vVLAQoEbrT",
+   "id": "solana_477747381_3s1GBrSHo4fjhjt5opFGEbj8n9GSBa986h9MWMRfvVEQgMkbuyHVkmrgwMTpTJjhnHDn94tT6WZAp4vVLAQoEbrT_15_1796467371"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.27799517555934,
+   "volume": 504.9831530690847,
+   "signature": "572ReNMeYUHQ6uMWtBD5HFoamuQxYtYuweTgiPVXHQsLkpvnivbAeBFZoEX88NypEVqdZwEwcmXGu6NxkAoQazc2",
+   "id": "solana_477747381_572ReNMeYUHQ6uMWtBD5HFoamuQxYtYuweTgiPVXHQsLkpvnivbAeBFZoEX88NypEVqdZwEwcmXGu6NxkAoQazc2_30_1796467371"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 0,
+   "price": 349.27799517555934,
+   "volume": 214.09984917402232,
+   "signature": "5k5PQPKkzX7g6tx9BzPJrGRQd8Vbv4QQmeqG16hHKBmGzdi3hsXZhXshXFD6AUwuSrc5yHuHTCRXFMATCMzAaGvD",
+   "id": "solana_477747381_5k5PQPKkzX7g6tx9BzPJrGRQd8Vbv4QQmeqG16hHKBmGzdi3hsXZhXshXFD6AUwuSrc5yHuHTCRXFMATCMzAaGvD_30_1796467370"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.27799517555934,
+   "volume": 125.76253334551119,
+   "signature": "KmBJkE3GyNiFQcN4EChr5J3opUkQZCZoCxf8mnPZUVQNMSE4nKyHhNhYzcMbeF1ka724MScXs5GxsUxBj6ps8p3",
+   "id": "solana_477747381_KmBJkE3GyNiFQcN4EChr5J3opUkQZCZoCxf8mnPZUVQNMSE4nKyHhNhYzcMbeF1ka724MScXs5GxsUxBj6ps8p3_30_1796467371"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.27799517555934,
+   "volume": 1.6252149610115398,
+   "signature": "2Hnms8Ao5sYnyCV5By3ivJDk2oGs6tPviL9feAwy2BrAjhREnEVjE3H2wBpv4nTXV9ifdiYbey1NzFePcdxQtZYu",
+   "id": "solana_477747382_2Hnms8Ao5sYnyCV5By3ivJDk2oGs6tPviL9feAwy2BrAjhREnEVjE3H2wBpv4nTXV9ifdiYbey1NzFePcdxQtZYu_16_1796467370"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.27799517555934,
+   "volume": 2.2932754896038805,
+   "signature": "49ySSFkf1WKLivMgg9xB9Ff87TRBRU7PrQdpfYBh5Wz3yKFHewS3mpFqGuFSScKM1zeFXJaAZkqVJR7fMbnMbV4x",
+   "id": "solana_477747382_49ySSFkf1WKLivMgg9xB9Ff87TRBRU7PrQdpfYBh5Wz3yKFHewS3mpFqGuFSScKM1zeFXJaAZkqVJR7fMbnMbV4x_3_1796467370"
+  },
+  {
+   "time": "2026-12-05T10:42:43Z",
+   "pool": 1,
+   "price": 349.27799517555934,
+   "volume": 6.547069322807886,
+   "signature": "HQY3u1EbMxYJrCXdXPFJqjTLEky11CnwdTFKjRgxQ3azrLWZi2KKYkL1ipJQHu1wk6SQk3qxWNeXxs54qBxYfjh",
+   "id": "solana_477747382_HQY3u1EbMxYJrCXdXPFJqjTLEky11CnwdTFKjRgxQ3azrLWZi2KKYkL1ipJQHu1wk6SQk3qxWNeXxs54qBxYfjh_28_1796467370"
+  },
+  {
+   "time": "2026-12-05T10:42:44Z",
+   "pool": 1,
+   "price": 349.27799517555934,
+   "volume": 0.8108453730201092,
+   "signature": "UN3AfJiokGdF29CLqm3G146ZmMu1ikUWhfh5nrZsGxa5zVv5wrTv5ZEZkuv4w4t1TehALUamceLh7735GWSbQTf",
+   "id": "solana_477747383_UN3AfJiokGdF29CLqm3G146ZmMu1ikUWhfh5nrZsGxa5zVv5wrTv5ZEZkuv4w4t1TehALUamceLh7735GWSbQTf_15_1796467370"
+  },
+  {
+   "time": "2026-12-05T10:42:48Z",
+   "pool": 1,
+   "price": 349.2788217800961,
+   "volume": 6.532970459974621,
+   "signature": "67b8BoAi3zBkhXEqM3s5uWcXHdtR3A3Wmtvz63Nm3bjRLP33RobJ6keWYcPcnGUoEubfEvMBGPM2ZswenpXGTsqa",
+   "id": "solana_477747405_67b8BoAi3zBkhXEqM3s5uWcXHdtR3A3Wmtvz63Nm3bjRLP33RobJ6keWYcPcnGUoEubfEvMBGPM2ZswenpXGTsqa_56_1796467380"
+  },
+  {
+   "time": "2026-12-05T10:42:53Z",
+   "pool": 1,
+   "price": 349.2788217800961,
+   "volume": 2.2133938647733404,
+   "signature": "2XvpbHbLtoFw1UjUnqdPWWnUCyuYaEoPUHSPiv8CXvEoogMKH88F9BjYJiMMkypUBh6Rmhm2yR1puip1jQjojBPt",
+   "id": "solana_477747429_2XvpbHbLtoFw1UjUnqdPWWnUCyuYaEoPUHSPiv8CXvEoogMKH88F9BjYJiMMkypUBh6Rmhm2yR1puip1jQjojBPt_3_1796467376"
+  },
+  {
+   "time": "2026-12-05T10:42:54Z",
+   "pool": 1,
+   "price": 349.7929331246,
+   "volume": 0.31101838648773805,
+   "signature": "RuauAPauAJ9V3Eu8CSJeT5Rzt57yX4hLPVZq927ETqnMYtM5sxtJhPRKvMyiu9EYyCUiHZErRRPiSpdGcbEz8XG",
+   "id": "solana_477747435_RuauAPauAJ9V3Eu8CSJeT5Rzt57yX4hLPVZq927ETqnMYtM5sxtJhPRKvMyiu9EYyCUiHZErRRPiSpdGcbEz8XG_3_1796467379"
+  },
+  {
+   "time": "2026-12-05T10:43:00Z",
+   "pool": 1,
+   "price": 349.7929331246,
+   "volume": 4.81246166771624,
+   "signature": "5hQ5WDtTrPsxwqbzcpXN1aXkbzsQ4hrg1ak4pZaDVZDsXFpDuPRJVywdEEvXCTmoLzob25epzGF8v1doLRBGGGSy",
+   "id": "solana_477747460_5hQ5WDtTrPsxwqbzcpXN1aXkbzsQ4hrg1ak4pZaDVZDsXFpDuPRJVywdEEvXCTmoLzob25epzGF8v1doLRBGGGSy_3_1796467382"
+  },
+  {
+   "time": "2026-12-05T10:43:01Z",
+   "pool": 1,
+   "price": 349.81708310804436,
+   "volume": 5.188270090066987,
+   "signature": "2UVn8RxHeXhJut9to8pCHZL7nreYASAHH6szPohbcJCYnxQJiymJXBvteR8jivTyg4W3oF5MLhhvHrsNEauWY7nP",
+   "id": "solana_477747465_2UVn8RxHeXhJut9to8pCHZL7nreYASAHH6szPohbcJCYnxQJiymJXBvteR8jivTyg4W3oF5MLhhvHrsNEauWY7nP_16_1796467385"
+  },
+  {
+   "time": "2026-12-05T10:43:01Z",
+   "pool": 1,
+   "price": 349.81708310804436,
+   "volume": 0.128718693900436,
+   "signature": "bJo22cVTgzXLnGXKJ84vhMnk55JN14jsHv98Z8GWV7mshwjD67Cwt7NF1zejkyrVwNiNDWQSJxG7QWU2uFLSqkz",
+   "id": "solana_477747465_bJo22cVTgzXLnGXKJ84vhMnk55JN14jsHv98Z8GWV7mshwjD67Cwt7NF1zejkyrVwNiNDWQSJxG7QWU2uFLSqkz_27_1796467385"
+  },
+  {
+   "time": "2026-12-05T10:43:01Z",
+   "pool": 1,
+   "price": 349.7929331246,
+   "volume": 3.0189473741304913,
+   "signature": "59JM77CBSGeGFJzvy3J7zSPbTp9Dr58uQdQ9J76c1KmYpLStMayFDufHrAAEhbjWVzgp9qiUvZaiDRvTLs4s7mbr",
+   "id": "solana_477747467_59JM77CBSGeGFJzvy3J7zSPbTp9Dr58uQdQ9J76c1KmYpLStMayFDufHrAAEhbjWVzgp9qiUvZaiDRvTLs4s7mbr_18_1796467383"
+  },
+  {
+   "time": "2026-12-05T10:43:03Z",
+   "pool": 1,
+   "price": 350.54186474145706,
+   "volume": 113.23268515665387,
+   "signature": "49HK3Nbw6KzgSamjTjicyrzpNHV1aa2LAN8jtcBkaW8ZgCMcxRXjbSERC5DHhf2dFGYHEy9PtjLdTV1QVnUgP8zT",
+   "id": "solana_477747477_49HK3Nbw6KzgSamjTjicyrzpNHV1aa2LAN8jtcBkaW8ZgCMcxRXjbSERC5DHhf2dFGYHEy9PtjLdTV1QVnUgP8zT_10_1796467408"
+  },
+  {
+   "time": "2026-12-05T10:43:12Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 4.971865975000947,
+   "signature": "511yk1oSXcBc8cKeXwqrYG8Dqxe89dsJ2yrDT4RHfH9tCZq9x1eaGERgJq2sVUoJgDDnaN8WCRBsZVmkbgBRz7bK",
+   "id": "solana_477747521_511yk1oSXcBc8cKeXwqrYG8Dqxe89dsJ2yrDT4RHfH9tCZq9x1eaGERgJq2sVUoJgDDnaN8WCRBsZVmkbgBRz7bK_30_1796467408"
+  },
+  {
+   "time": "2026-12-05T10:43:13Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 19.776146709196034,
+   "signature": "CYqT3stGsg8ED4Jcf9FKQyCJAVfAzxj9QirVZQjgELp7f6ur1QkfozoeSKQDyKH1EcvukfBMMZUhrGpgc87Wxtq",
+   "id": "solana_477747523_CYqT3stGsg8ED4Jcf9FKQyCJAVfAzxj9QirVZQjgELp7f6ur1QkfozoeSKQDyKH1EcvukfBMMZUhrGpgc87Wxtq_30_1796467406"
+  },
+  {
+   "time": "2026-12-05T10:43:13Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 9.699848170913835,
+   "signature": "Viq5CATXWpH1KW83s1ea5MgYmA1TYC2qg9qwJNLrL7mX3NGcgeGfLcs3j6cT2FMZYaxAyEE4MRqB8r1B7Rb4Gu5",
+   "id": "solana_477747527_Viq5CATXWpH1KW83s1ea5MgYmA1TYC2qg9qwJNLrL7mX3NGcgeGfLcs3j6cT2FMZYaxAyEE4MRqB8r1B7Rb4Gu5_30_1796467409"
+  },
+  {
+   "time": "2026-12-05T10:43:14Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 19.587758929332413,
+   "signature": "28sdutXVxSt4uJGPudQ4HaZZAzsrwzmcmMw5jZ6FXdZE22ekEFBVGJtpsVHLa7k5ABYE1ijj8Py9Uw4RDw1UiN7Z",
+   "id": "solana_477747529_28sdutXVxSt4uJGPudQ4HaZZAzsrwzmcmMw5jZ6FXdZE22ekEFBVGJtpsVHLa7k5ABYE1ijj8Py9Uw4RDw1UiN7Z_30_1796467406"
+  },
+  {
+   "time": "2026-12-05T10:43:14Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 28.905442338874227,
+   "signature": "2xPEHzW22fV5RCV1HAaCezobFWcgn1wJKe7fntgXgTCnW7iZSNV9hyRjJwfyYoBXGYC4DkSbgzQ8Z4JFZJQFPWTc",
+   "id": "solana_477747531_2xPEHzW22fV5RCV1HAaCezobFWcgn1wJKe7fntgXgTCnW7iZSNV9hyRjJwfyYoBXGYC4DkSbgzQ8Z4JFZJQFPWTc_30_1796467412"
+  },
+  {
+   "time": "2026-12-05T10:43:15Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 9.332947269482208,
+   "signature": "5voxsEbEwPdk8bn2GE4jwZaRqRQNUWRfyFGJPad6bs7dUb5WxWH6TB9CTBtv6SaXz4Y19X22QUTCLxsktH7hTrwL",
+   "id": "solana_477747533_5voxsEbEwPdk8bn2GE4jwZaRqRQNUWRfyFGJPad6bs7dUb5WxWH6TB9CTBtv6SaXz4Y19X22QUTCLxsktH7hTrwL_30_1796467405"
+  },
+  {
+   "time": "2026-12-05T10:43:15Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 19.41636856943161,
+   "signature": "EvxnTkZoS6erLZVgdGLUueC6X74ohVDGMqXtqL3WxABYoZ6FNPd1thyznCi1VqZBcdCJmQYKZx7kDkU6kw2X4g5",
+   "id": "solana_477747535_EvxnTkZoS6erLZVgdGLUueC6X74ohVDGMqXtqL3WxABYoZ6FNPd1thyznCi1VqZBcdCJmQYKZx7kDkU6kw2X4g5_30_1796467407"
+  },
+  {
+   "time": "2026-12-05T10:43:15Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 28.544965659928554,
+   "signature": "3bUyLzhibgweqnfoA9aFenC3sdS6st4dAWzu96Ax1BkwNpAWZMrD12NDwJ2EQZo1dMvaUqQh8wbXb4pMwiLEpxv4",
+   "id": "solana_477747536_3bUyLzhibgweqnfoA9aFenC3sdS6st4dAWzu96Ax1BkwNpAWZMrD12NDwJ2EQZo1dMvaUqQh8wbXb4pMwiLEpxv4_30_1796467406"
+  },
+  {
+   "time": "2026-12-05T10:43:16Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 19.78796552826091,
+   "signature": "4Pn8KyV2pKoYKag31qafq4rFcxf5N48fxZigNN5MUtSJ66zJwamaQhWiMHY8jxi6PnPwHZ9PoAnnWLZ2nGtw8ArQ",
+   "id": "solana_477747541_4Pn8KyV2pKoYKag31qafq4rFcxf5N48fxZigNN5MUtSJ66zJwamaQhWiMHY8jxi6PnPwHZ9PoAnnWLZ2nGtw8ArQ_30_1796467406"
+  },
+  {
+   "time": "2026-12-05T10:43:17Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 9.894624407118148,
+   "signature": "5nHZBzRYQZhn3FbFcJkR5eHohLhMmMtTBWSVtacA41EFLUZSY6ieSErpZpFYfoxztipCthDaTr2RaU339oThcFwU",
+   "id": "solana_477747543_5nHZBzRYQZhn3FbFcJkR5eHohLhMmMtTBWSVtacA41EFLUZSY6ieSErpZpFYfoxztipCthDaTr2RaU339oThcFwU_30_1796467407"
+  },
+  {
+   "time": "2026-12-05T10:43:18Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 19.412364857056083,
+   "signature": "3XZGg47zv8YfmzQRxD5kxpUUjqRxbxVHt52wXUSpzekTVt3TsMoA1UAAPcdd8ParH9mGur8fdhDSqEoJKvnRdfUK",
+   "id": "solana_477747547_3XZGg47zv8YfmzQRxD5kxpUUjqRxbxVHt52wXUSpzekTVt3TsMoA1UAAPcdd8ParH9mGur8fdhDSqEoJKvnRdfUK_30_1796467408"
+  },
+  {
+   "time": "2026-12-05T10:43:18Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 29.688953914875526,
+   "signature": "5iKoQZp5AXigPRduiZHkL8S7LS4wPMVLakk1xQ9cHisnVY4nKBkAmJFhCGe1SNLHKTzn799imnVy3QFkJWNH7J4a",
+   "id": "solana_477747550_5iKoQZp5AXigPRduiZHkL8S7LS4wPMVLakk1xQ9cHisnVY4nKBkAmJFhCGe1SNLHKTzn799imnVy3QFkJWNH7J4a_30_1796467411"
+  },
+  {
+   "time": "2026-12-05T10:43:19Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 18.078195019233572,
+   "signature": "615ZgZDMqNnmQk5Gc7Dheqszqf9WGVtVc5Rnox4wkyS4Fa4PF2sSW9FoM35CeHLr8w2BHWwEcWzaBhnH2M1jywj5",
+   "id": "solana_477747553_615ZgZDMqNnmQk5Gc7Dheqszqf9WGVtVc5Rnox4wkyS4Fa4PF2sSW9FoM35CeHLr8w2BHWwEcWzaBhnH2M1jywj5_30_1796467407"
+  },
+  {
+   "time": "2026-12-05T10:43:19Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 19.79642052959193,
+   "signature": "3GEFRhXrNyxiLDTmdt4ptpwR2pzKtY3PLKs5C7yrx9sxsADWniWjn1i4EsU2JG4cSBHz2S5R6L4CxJKfoNjfpKn",
+   "id": "solana_477747556_3GEFRhXrNyxiLDTmdt4ptpwR2pzKtY3PLKs5C7yrx9sxsADWniWjn1i4EsU2JG4cSBHz2S5R6L4CxJKfoNjfpKn_30_1796467406"
+  },
+  {
+   "time": "2026-12-05T10:43:20Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 10.670337560665297,
+   "signature": "5eq88tFdtqBUqqQ95ht22pBuLeWAGRpWScnh5UJuDoCtanmLvSVkhZcLWZQ8eTSnXAwAy7SjDkhKzVjxsH9317AC",
+   "id": "solana_477747558_5eq88tFdtqBUqqQ95ht22pBuLeWAGRpWScnh5UJuDoCtanmLvSVkhZcLWZQ8eTSnXAwAy7SjDkhKzVjxsH9317AC_30_1796467409"
+  },
+  {
+   "time": "2026-12-05T10:43:20Z",
+   "pool": 1,
+   "price": 349.669203102726,
+   "volume": 58.564867488772684,
+   "signature": "zVZPNvZdMXPwzHsNfezPkusf6M1VgKqSF1TmBpmquACDsFxeAKfhiVwMhLxmZDp9Zh5efCNjmJquneXcdQhS4wX",
+   "id": "solana_477747560_zVZPNvZdMXPwzHsNfezPkusf6M1VgKqSF1TmBpmquACDsFxeAKfhiVwMhLxmZDp9Zh5efCNjmJquneXcdQhS4wX_30_1796467410"
+  },
+  {
+   "time": "2026-12-05T10:43:24Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 29.704037929473692,
+   "signature": "5nD7M4RPw9XfQffnx3qM7xyirgFafoMMqjdkmeDpj1PrRagL7JaTKM8s7VQ28kmVbtHpvXgequSStaqZMNRz6fcn",
+   "id": "solana_477747578_5nD7M4RPw9XfQffnx3qM7xyirgFafoMMqjdkmeDpj1PrRagL7JaTKM8s7VQ28kmVbtHpvXgequSStaqZMNRz6fcn_30_1796467413"
+  },
+  {
+   "time": "2026-12-05T10:43:25Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 9.328520379251202,
+   "signature": "5s4zqNHGMbUUakynm4dmJxUfNjd4LExgdk1rCecJjZLTcb44Hkf3sZuebGh8o9LDAo9VeQAup5kLQgAwCfLy2wuV",
+   "id": "solana_477747580_5s4zqNHGMbUUakynm4dmJxUfNjd4LExgdk1rCecJjZLTcb44Hkf3sZuebGh8o9LDAo9VeQAup5kLQgAwCfLy2wuV_30_1796467413"
+  },
+  {
+   "time": "2026-12-05T10:43:26Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 19.805661537342612,
+   "signature": "4BWun2RFGzgWFAyf17Mh12oan2xVrHA1p7xoxj4SvWXuA4iHfUNL9FSm82m9dAHyRRfvDkvnxs1oFz77dRVu7U3V",
+   "id": "solana_477747588_4BWun2RFGzgWFAyf17Mh12oan2xVrHA1p7xoxj4SvWXuA4iHfUNL9FSm82m9dAHyRRfvDkvnxs1oFz77dRVu7U3V_30_1796467412"
+  },
+  {
+   "time": "2026-12-05T10:43:28Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 49.52160810613814,
+   "signature": "3WsYBtjomg7ZdufnqhbS96gCWdYfzzbJphm8AUvWJKEi2i7Jc6b4tbo5wyua6jMzDchWbGR3Kp84Gy1SCirauJqr",
+   "id": "solana_477747598_3WsYBtjomg7ZdufnqhbS96gCWdYfzzbJphm8AUvWJKEi2i7Jc6b4tbo5wyua6jMzDchWbGR3Kp84Gy1SCirauJqr_30_1796467414"
+  },
+  {
+   "time": "2026-12-05T10:43:29Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 10.8436237642088,
+   "signature": "3sWT578Rsu1XLHqvD6BK4RMTa1LkBow4fQLVgZW7dpykvPZ1QFbHXFfXQYakuGM6TpN52SmMukpE1bVu1RoKvx5w",
+   "id": "solana_477747600_3sWT578Rsu1XLHqvD6BK4RMTa1LkBow4fQLVgZW7dpykvPZ1QFbHXFfXQYakuGM6TpN52SmMukpE1bVu1RoKvx5w_30_1796467413"
+  },
+  {
+   "time": "2026-12-05T10:43:30Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 9.906043933538237,
+   "signature": "3hW95sTAjf3DetxieZRFGP3LmoWAwfMj1nkRDXpTFhy7NJoviQggmfWm96kKJQckDRYrTRCoJHowbLnKzMsWy5Pn",
+   "id": "solana_477747609_3hW95sTAjf3DetxieZRFGP3LmoWAwfMj1nkRDXpTFhy7NJoviQggmfWm96kKJQckDRYrTRCoJHowbLnKzMsWy5Pn_30_1796467414"
+  },
+  {
+   "time": "2026-12-05T10:43:31Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 20.397869849454572,
+   "signature": "5qzSCuKYWcvvCSH831uvq9r4KHYa6w3QEbgysvx7ophfqfZRxjYomGjx9GMwWwn2ELNQ8Ceha3KtBmN2JpgEDET2",
+   "id": "solana_477747611_5qzSCuKYWcvvCSH831uvq9r4KHYa6w3QEbgysvx7ophfqfZRxjYomGjx9GMwWwn2ELNQ8Ceha3KtBmN2JpgEDET2_30_1796467414"
+  },
+  {
+   "time": "2026-12-05T10:43:34Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 21.400747903253304,
+   "signature": "3Er377Bhx9gSukZwwtYiEPVPijJ1eUhAFiT5ajeNyqRKoCXJxVARChY5ugaciKNG1QwyVc7uPhNfvUuNg2o9Lyvk",
+   "id": "solana_477747627_3Er377Bhx9gSukZwwtYiEPVPijJ1eUhAFiT5ajeNyqRKoCXJxVARChY5ugaciKNG1QwyVc7uPhNfvUuNg2o9Lyvk_30_1796467416"
+  },
+  {
+   "time": "2026-12-05T10:43:36Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 20.233750198906478,
+   "signature": "5hx76p3Uwt1oc6WHtMq5DnkdR1noyJqJ6XDPzeMYwpmRMBsnEjX4zAyGg3cPX4FNuKvwYCXRBnnJaqi1AzySnKEo",
+   "id": "solana_477747637_5hx76p3Uwt1oc6WHtMq5DnkdR1noyJqJ6XDPzeMYwpmRMBsnEjX4zAyGg3cPX4FNuKvwYCXRBnnJaqi1AzySnKEo_30_1796467422"
+  },
+  {
+   "time": "2026-12-05T10:43:37Z",
+   "pool": 1,
+   "price": 349.6370910696545,
+   "volume": 9.514401442347474,
+   "signature": "5kFv3YBXKMZ5nXnKiMy5cH9f7LBb6TnVM65bsEi3JkhDaKKBX8T2hQzAJH2KhDkDYbxQ6aJd2hE7nsdqymom6k41",
+   "id": "solana_477747639_5kFv3YBXKMZ5nXnKiMy5cH9f7LBb6TnVM65bsEi3JkhDaKKBX8T2hQzAJH2KhDkDYbxQ6aJd2hE7nsdqymom6k41_30_1796467421"
+  },
+  {
+   "time": "2026-12-05T10:44:02Z",
+   "pool": 1,
+   "price": 350.0384542861481,
+   "volume": 56.400800040684075,
+   "signature": "3263QHNUdHmhPPW9dVGoJHHGEc23Hpa8NuJiKjEtnbCTdBCvWLT11o61wH9pHcvo47daJSieiZ6pz1kFy9YLymek",
+   "id": "solana_477747759_3263QHNUdHmhPPW9dVGoJHHGEc23Hpa8NuJiKjEtnbCTdBCvWLT11o61wH9pHcvo47daJSieiZ6pz1kFy9YLymek_10_1796467446"
+  },
+  {
+   "time": "2026-12-05T10:48:02Z",
+   "pool": 1,
+   "price": 350.0637643623286,
+   "volume": 180.77341100470136,
+   "signature": "5PcF1rdDQCEb2SuZw69KzmZWGN1HSrwTqYHbZSgcKdGfiMTKSJ4W2NV68i2CPMgjpye1abtcjHVK74JEHLqnpQDk",
+   "id": "solana_477748888_5PcF1rdDQCEb2SuZw69KzmZWGN1HSrwTqYHbZSgcKdGfiMTKSJ4W2NV68i2CPMgjpye1abtcjHVK74JEHLqnpQDk_20_1796467690"
+  },
+  {
+   "time": "2026-12-05T10:48:02Z",
+   "pool": 1,
+   "price": 350.0637643623286,
+   "volume": 126.23552789070966,
+   "signature": "59R61VHUq6pfWhRtKYdmrZupQe8emJyZJexxa4UEKF8i972RuYwbT56QWCbzpekCEZeWYm7s7pQTdqmmcGZfcpwR",
+   "id": "solana_477748889_59R61VHUq6pfWhRtKYdmrZupQe8emJyZJexxa4UEKF8i972RuYwbT56QWCbzpekCEZeWYm7s7pQTdqmmcGZfcpwR_30_1796467689"
+  },
+  {
+   "time": "2026-12-05T10:48:02Z",
+   "pool": 1,
+   "price": 350.0637643623286,
+   "volume": 4.231941851202052,
+   "signature": "WRSzdJYULQmRonEb4Sr4JC8B51fSNQVAccCSy9j7f3o36cid9pRR5hUSW6zKGZzUr8YxDGdB54fFMMzC7D9bn7F",
+   "id": "solana_477748890_WRSzdJYULQmRonEb4Sr4JC8B51fSNQVAccCSy9j7f3o36cid9pRR5hUSW6zKGZzUr8YxDGdB54fFMMzC7D9bn7F_3_1796467690"
+  },
+  {
+   "time": "2026-12-05T10:48:02Z",
+   "pool": 1,
+   "price": 350.0637643623286,
+   "volume": 303.62706038384766,
+   "signature": "YFKrYdm823vek7Y8cWCUDTt8dWZzpivTsRMt8LCL8afHbF92VdMGQGqho7WJRLHH2CygZSjNUkydJ8AS1mKFGxa",
+   "id": "solana_477748890_YFKrYdm823vek7Y8cWCUDTt8dWZzpivTsRMt8LCL8afHbF92VdMGQGqho7WJRLHH2CygZSjNUkydJ8AS1mKFGxa_20_1796467690"
+  },
+  {
+   "time": "2026-12-05T10:48:02Z",
+   "pool": 1,
+   "price": 350.0637643623286,
+   "volume": 0.49995756762463406,
+   "signature": "5t6Ua81iDeeyBwCzGGJErBRecNytyHh7ydR5bBJ6JFJKnq8QCxHyUQN7zDXWCpGY4TpSC4E93hqEm2xwz315c72y",
+   "id": "solana_477748891_5t6Ua81iDeeyBwCzGGJErBRecNytyHh7ydR5bBJ6JFJKnq8QCxHyUQN7zDXWCpGY4TpSC4E93hqEm2xwz315c72y_16_1796467689"
+  },
+  {
+   "time": "2026-12-05T10:48:04Z",
+   "pool": 0,
+   "price": 350.0637643623286,
+   "volume": 360.6057070846534,
+   "signature": "GEHUZ9PY11bbcoLpNxixuanniVHrvn8cKWBRCUP5eQYZHhmWb9kyaajSi9NknXt3F7nttiGhJtQszLceNbnbZLL",
+   "id": "solana_477748898_GEHUZ9PY11bbcoLpNxixuanniVHrvn8cKWBRCUP5eQYZHhmWb9kyaajSi9NknXt3F7nttiGhJtQszLceNbnbZLL_46_1796467691"
+  },
+  {
+   "time": "2026-12-05T10:48:36Z",
+   "pool": 1,
+   "price": 349.4886737847281,
+   "volume": 11.303379370523423,
+   "signature": "wYCC1ZCj759sCtDQtDtPT1B2fghevnwa5FcaJ1popM543Aq5L7h8g8BXxee7UBfW26z1oedGam1E7wUAzBDjMc1",
+   "id": "solana_477749045_wYCC1ZCj759sCtDQtDtPT1B2fghevnwa5FcaJ1popM543Aq5L7h8g8BXxee7UBfW26z1oedGam1E7wUAzBDjMc1_30_1796467755"
+  },
+  {
+   "time": "2026-12-05T10:48:38Z",
+   "pool": 1,
+   "price": 351.35182836076984,
+   "volume": 19.852797763770074,
+   "signature": "4Xmv6gXpiPHj6wvzKbiWVPBrk31XjchXgt9Pzbw1LT6f9frhk1rxzZx2mU6Qq2pAdB8b2jSWgpKJAmZDsL4DpUj2",
+   "id": "solana_477749054_4Xmv6gXpiPHj6wvzKbiWVPBrk31XjchXgt9Pzbw1LT6f9frhk1rxzZx2mU6Qq2pAdB8b2jSWgpKJAmZDsL4DpUj2_20_1796467749"
+  },
+  {
+   "time": "2026-12-05T10:48:39Z",
+   "pool": 1,
+   "price": 349.4451439580359,
+   "volume": 27.849719154669273,
+   "signature": "51YqcSGgqWFqR7ED82etj5E8B88TXDy7GY64M9xZVCKW4nVhk7SydbvPJ12sAn3Uom9uJ3zGU7JYdHik5gQrWF6s",
+   "id": "solana_477749060_51YqcSGgqWFqR7ED82etj5E8B88TXDy7GY64M9xZVCKW4nVhk7SydbvPJ12sAn3Uom9uJ3zGU7JYdHik5gQrWF6s_40_1796467758"
+  },
+  {
+   "time": "2026-12-05T10:48:39Z",
+   "pool": 1,
+   "price": 349.4451439580359,
+   "volume": 16.305064989213243,
+   "signature": "5Sy4wAYAqauEGKqaDdGSL7uMZ9tbYGReBt9K5en24WZoXUz6A4vtSaWQYha19mo42hb6MxXtqXiAjaSx3civQxTg",
+   "id": "solana_477749060_5Sy4wAYAqauEGKqaDdGSL7uMZ9tbYGReBt9K5en24WZoXUz6A4vtSaWQYha19mo42hb6MxXtqXiAjaSx3civQxTg_30_1796467758"
+  },
+  {
+   "time": "2026-12-05T10:48:41Z",
+   "pool": 1,
+   "price": 349.4451439580359,
+   "volume": 0.3625912702737372,
+   "signature": "5nXFxEZiUszcBXKZ5PY5gp33PBDjTwd23XexpbqZSSb9xrg791X8KG1RMwAqugEeYVamgu87VSP6B8KfQpz4mGcM",
+   "id": "solana_477749070_5nXFxEZiUszcBXKZ5PY5gp33PBDjTwd23XexpbqZSSb9xrg791X8KG1RMwAqugEeYVamgu87VSP6B8KfQpz4mGcM_53_1796467754"
+  },
+  {
+   "time": "2026-12-05T10:48:44Z",
+   "pool": 1,
+   "price": 349.3481026673737,
+   "volume": 2.5457170915422855,
+   "signature": "4us1mSp3bcTeQTNX9b3BX6Zdgnk84SWcUHFpkm5mqSRq2JTZGdJgmAxxPUxtTUw2r85BBUmqZnpZ1g5zvYmm1JPh",
+   "id": "solana_477749081_4us1mSp3bcTeQTNX9b3BX6Zdgnk84SWcUHFpkm5mqSRq2JTZGdJgmAxxPUxtTUw2r85BBUmqZnpZ1g5zvYmm1JPh_34_1796467757"
+  },
+  {
+   "time": "2026-12-05T10:48:47Z",
+   "pool": 1,
+   "price": 351.04238110062124,
+   "volume": 24.575199306587287,
+   "signature": "3BxJCcFFLYPDnfQBvAnkiHv17Mw8W9BQekM9jLVSUTqjgB1eM98497XxPvsx2JWqVaqtvGRARHtzT435nqqL5q9h",
+   "id": "solana_477749096_3BxJCcFFLYPDnfQBvAnkiHv17Mw8W9BQekM9jLVSUTqjgB1eM98497XxPvsx2JWqVaqtvGRARHtzT435nqqL5q9h_30_1796467748"
+  },
+  {
+   "time": "2026-12-05T10:48:47Z",
+   "pool": 1,
+   "price": 351.35182836076984,
+   "volume": 80.3371577176154,
+   "signature": "4a1ajTTRrKC1ZgzeHxbHEZVXhoAZLZuck6gWXeQa95jszY1uM8nnq4crrxpmvKESmuBtojDFhPWqzaen6LyhEJbn",
+   "id": "solana_477749096_4a1ajTTRrKC1ZgzeHxbHEZVXhoAZLZuck6gWXeQa95jszY1uM8nnq4crrxpmvKESmuBtojDFhPWqzaen6LyhEJbn_40_1796467749"
+  },
+  {
+   "time": "2026-12-05T10:49:21Z",
+   "pool": 1,
+   "price": 350.3898840376855,
+   "volume": 149.94158273019838,
+   "signature": "27MqnQY5CBykfMaLtCTnYySJhh7CNM94EA1q2oi9QdG6g5Fo5GwtB5UD89pWNW24wsw3tF6PZwpj5X2QowqbJKUL",
+   "id": "solana_477749254_27MqnQY5CBykfMaLtCTnYySJhh7CNM94EA1q2oi9QdG6g5Fo5GwtB5UD89pWNW24wsw3tF6PZwpj5X2QowqbJKUL_31_1796467770"
+  },
+  {
+   "time": "2026-12-05T10:49:46Z",
+   "pool": 1,
+   "price": 350.5212788685323,
+   "volume": 12.767856760021104,
+   "signature": "nArYUUSdctRqCz96DRsYaEs9iPy8wSPGmRJtWvVAsCYrpQdi6HBQsx8dswoY8PBtyP8vkKCo3MZH6webvrLS3Wq",
+   "id": "solana_477749376_nArYUUSdctRqCz96DRsYaEs9iPy8wSPGmRJtWvVAsCYrpQdi6HBQsx8dswoY8PBtyP8vkKCo3MZH6webvrLS3Wq_30_1796467791"
+  },
+  {
+   "time": "2026-12-05T10:49:48Z",
+   "pool": 1,
+   "price": 350.5212788685323,
+   "volume": 61.745161018548465,
+   "signature": "34a1pcFzkyY8bvo471bjdzYXDXm88k9FY4vd4yohuVvJPPjgHhcP4pYEGjKCGxta3SbdmpqCLvXKtK47LjoBcyQX",
+   "id": "solana_477749386_34a1pcFzkyY8bvo471bjdzYXDXm88k9FY4vd4yohuVvJPPjgHhcP4pYEGjKCGxta3SbdmpqCLvXKtK47LjoBcyQX_10_1796467791"
+  },
+  {
+   "time": "2026-12-05T10:52:54Z",
+   "pool": 1,
+   "price": 350.194189225243,
+   "volume": 48.864300668299684,
+   "signature": "2vo4JBDUH3FbZEcjYFzvuR6NJcfRpUEJwvhDfpVwhPkcB1djM4unx7w8FsdY3rN6K1Fry2KH88sRB28MuSy1pG6p",
+   "id": "solana_477750256_2vo4JBDUH3FbZEcjYFzvuR6NJcfRpUEJwvhDfpVwhPkcB1djM4unx7w8FsdY3rN6K1Fry2KH88sRB28MuSy1pG6p_30_1796467977"
+  },
+  {
+   "time": "2026-12-05T10:52:54Z",
+   "pool": 1,
+   "price": 350.44229159929154,
+   "volume": 34.91148512429426,
+   "signature": "4PzifZoXG5Wh2BBCDb1bHbv9dRBttsBz58J53Qijz7ciXWoQkb6GeRWWht8axVRbxgVTZwLXQit2PF6DB4gBa4fH",
+   "id": "solana_477750257_4PzifZoXG5Wh2BBCDb1bHbv9dRBttsBz58J53Qijz7ciXWoQkb6GeRWWht8axVRbxgVTZwLXQit2PF6DB4gBa4fH_40_1796467984"
+  },
+  {
+   "time": "2026-12-05T10:52:55Z",
+   "pool": 1,
+   "price": 350.44229159929154,
+   "volume": 0.6873715284345144,
+   "signature": "2C6rndgnLypLEEApBEfCTZ3ooA386YgvRRJAgxpDKmYpB5Q8WzJ38JyfmmrcwZmP5hMB5QoXrZrn6BkVyjUrXfM6",
+   "id": "solana_477750261_2C6rndgnLypLEEApBEfCTZ3ooA386YgvRRJAgxpDKmYpB5Q8WzJ38JyfmmrcwZmP5hMB5QoXrZrn6BkVyjUrXfM6_3_1796467978"
+  },
+  {
+   "time": "2026-12-05T10:52:56Z",
+   "pool": 1,
+   "price": 350.6461146278818,
+   "volume": 0.406549624683005,
+   "signature": "3E7vLN3Wq2p3wuHpWTmLaLdpPigdD7RE9FQr43NSjiUYNuNM8jC6jP6ogKLTBT3BTXBqus6wAJe1kxHNxi4K7Ff",
+   "id": "solana_477750264_3E7vLN3Wq2p3wuHpWTmLaLdpPigdD7RE9FQr43NSjiUYNuNM8jC6jP6ogKLTBT3BTXBqus6wAJe1kxHNxi4K7Ff_23_1796467984"
+  },
+  {
+   "time": "2026-12-05T10:53:08Z",
+   "pool": 1,
+   "price": 351.38949888737125,
+   "volume": 0.15793903806490675,
+   "signature": "65CidGFkA6k1e4rSDfM93i6xdd87qMeNKQrELfT59fSDCTooJ8fPu1KTE8HGkioce6rvZcVsX5hZgq4a2UDDo4Xc",
+   "id": "solana_477750321_65CidGFkA6k1e4rSDfM93i6xdd87qMeNKQrELfT59fSDCTooJ8fPu1KTE8HGkioce6rvZcVsX5hZgq4a2UDDo4Xc_48_1796467995"
+  },
+  {
+   "time": "2026-12-05T10:53:21Z",
+   "pool": 1,
+   "price": 350.16748471095326,
+   "volume": 27.496432512498092,
+   "signature": "31p4Quo7yYG2fmW1JH4i7SwS2ovcZGUWzVaqC8aCSVUS5ZEvDRdV9uAsGqkfZP3NPjuMWQSDxSSg1Ji2twTPGD7B",
+   "id": "solana_477750384_31p4Quo7yYG2fmW1JH4i7SwS2ovcZGUWzVaqC8aCSVUS5ZEvDRdV9uAsGqkfZP3NPjuMWQSDxSSg1Ji2twTPGD7B_30_1796468008"
+  },
+  {
+   "time": "2026-12-05T10:53:25Z",
+   "pool": 1,
+   "price": 350.16748471095326,
+   "volume": 180.90569698977782,
+   "signature": "3q7mkuQnwmVgeDKgRHqFiGtDrio15yeCtDTt6W8LjoSaWBGQ6PPou35ww1sHULNmJ48T52BpmAaxrzdUAoDQRpk2",
+   "id": "solana_477750398_3q7mkuQnwmVgeDKgRHqFiGtDrio15yeCtDTt6W8LjoSaWBGQ6PPou35ww1sHULNmJ48T52BpmAaxrzdUAoDQRpk2_20_1796468006"
+  },
+  {
+   "time": "2026-12-05T10:53:26Z",
+   "pool": 1,
+   "price": 350.6395605752758,
+   "volume": 13.304713069611141,
+   "signature": "4E3AnokorMEXHPDj5eMNkmjdNv9bCdsyesBfLgzTN7h5FWiSniSVpCRgG7CKeYnPMwt63Hj5QJgKmHAYTEAUNUBb",
+   "id": "solana_477750407_4E3AnokorMEXHPDj5eMNkmjdNv9bCdsyesBfLgzTN7h5FWiSniSVpCRgG7CKeYnPMwt63Hj5QJgKmHAYTEAUNUBb_30_1796468013"
+  },
+  {
+   "time": "2026-12-05T10:53:29Z",
+   "pool": 0,
+   "price": 350.6395605752758,
+   "volume": 23.708592067374237,
+   "signature": "3qtybAkxdYHgDHNddCLSW48hPKRZwhxaKqz76RcXvnMwHjwtoUtoLk5XJaY9XcK1XJMTMH1Z4pHWikKcf2UFVPW4",
+   "id": "solana_477750420_3qtybAkxdYHgDHNddCLSW48hPKRZwhxaKqz76RcXvnMwHjwtoUtoLk5XJaY9XcK1XJMTMH1Z4pHWikKcf2UFVPW4_78_1796468013"
+  },
+  {
+   "time": "2026-12-05T10:53:54Z",
+   "pool": 1,
+   "price": 350.6395605752758,
+   "volume": 52.39670419436811,
+   "signature": "3u5BhJSSf196fRruawm7RfyEptkT6dncFE9S4kh88qLQsLNRvAyZwGxEopHZHb8FV5CJaqUYQJg1QGe8UmSAKSgs",
+   "id": "solana_477750540_3u5BhJSSf196fRruawm7RfyEptkT6dncFE9S4kh88qLQsLNRvAyZwGxEopHZHb8FV5CJaqUYQJg1QGe8UmSAKSgs_40_1796468040"
+  },
+  {
+   "time": "2026-12-05T10:54:05Z",
+   "pool": 1,
+   "price": 350.6395605752758,
+   "volume": 52.39670419436811,
+   "signature": "2e8xFcppvtbzCCXqLM2QWgtqDACwgRYFQEW9mhoSwi89jxhfsVaE8W9RRdjiQtyViMFFvyuAVt58msTU6mpVEokh",
+   "id": "solana_477750591_2e8xFcppvtbzCCXqLM2QWgtqDACwgRYFQEW9mhoSwi89jxhfsVaE8W9RRdjiQtyViMFFvyuAVt58msTU6mpVEokh_40_1796468048"
+  },
+  {
+   "time": "2026-12-05T10:54:05Z",
+   "pool": 1,
+   "price": 350.6395605752758,
+   "volume": 13.456645191208409,
+   "signature": "Q1yWR2h29wSKzPYwEU3HFhNMu9DZQXnhvKqgHsWGUnKRxtgWKXBGxKevcaPDcCeNf1QzCnSeMe182VSCBc8aMtk",
+   "id": "solana_477750591_Q1yWR2h29wSKzPYwEU3HFhNMu9DZQXnhvKqgHsWGUnKRxtgWKXBGxKevcaPDcCeNf1QzCnSeMe182VSCBc8aMtk_30_1796468048"
+  },
+  {
+   "time": "2026-12-05T10:54:27Z",
+   "pool": 1,
+   "price": 349.6158220186191,
+   "volume": 249.93398815315004,
+   "signature": "3Kn58PMkd6X5U6G1U3K7nJEQQQCbokau9m3wabnxqWG7xQNRzFFtD9v49xchWLEwDzveBMGYb1wrfef16GcYW8o4",
+   "id": "solana_477750693_3Kn58PMkd6X5U6G1U3K7nJEQQQCbokau9m3wabnxqWG7xQNRzFFtD9v49xchWLEwDzveBMGYb1wrfef16GcYW8o4_21_1796468072"
+  },
+  {
+   "time": "2026-12-05T10:55:32Z",
+   "pool": 1,
+   "price": 348.7776318573563,
+   "volume": 44.49422517354347,
+   "signature": "uxmxZfBf6Eks8aoc3A883iPw5EeKcaXXMZdRkuiayRPeJTQwfYXXBjMgGmjvzUzm9U7oymxWQucG7z7ToFd3J9A",
+   "id": "solana_477750999_uxmxZfBf6Eks8aoc3A883iPw5EeKcaXXMZdRkuiayRPeJTQwfYXXBjMgGmjvzUzm9U7oymxWQucG7z7ToFd3J9A_30_1796468139"
+  },
+  {
+   "time": "2026-12-05T10:59:22Z",
+   "pool": 1,
+   "price": 348.811860585355,
+   "volume": 15.7334938310886,
+   "signature": "5uZ1W3R2dWX71g5jtA7vSFWVeDyRZF6gaVYgTVpNempP2Poy96qp3RjyrqmYo6iHPCtKD9DizKsauRuEsyqhTLND",
+   "id": "solana_477752071_5uZ1W3R2dWX71g5jtA7vSFWVeDyRZF6gaVYgTVpNempP2Poy96qp3RjyrqmYo6iHPCtKD9DizKsauRuEsyqhTLND_30_1796468366"
+  },
+  {
+   "time": "2026-12-05T10:59:38Z",
+   "pool": 1,
+   "price": 348.7484502960775,
+   "volume": 167.1388107994361,
+   "signature": "35NQznWivdbpKyomaiYxUXy8csRvq1qrSLdk5etb3DdYCCcrAMNT1Mnish66XoMsAJJnHg4TE7mrXoagUCnnPvgT",
+   "id": "solana_477752140_35NQznWivdbpKyomaiYxUXy8csRvq1qrSLdk5etb3DdYCCcrAMNT1Mnish66XoMsAJJnHg4TE7mrXoagUCnnPvgT_20_1796468382"
+  },
+  {
+   "time": "2026-12-05T11:00:10Z",
+   "pool": 1,
+   "price": 347.74212676857735,
+   "volume": 131.2827304219717,
+   "signature": "3JUJGL9P5Ph4EWWCAnue3CrQD74ZS8KbWwbdNsuNXnodK4GGL5su9AoNEeBXosZBtALJUwuDR7jExfufF4ecmVPf",
+   "id": "solana_477752291_3JUJGL9P5Ph4EWWCAnue3CrQD74ZS8KbWwbdNsuNXnodK4GGL5su9AoNEeBXosZBtALJUwuDR7jExfufF4ecmVPf_24_1796468571"
+  },
+  {
+   "time": "2026-12-05T11:03:58Z",
+   "pool": 1,
+   "price": 349.691206401214,
+   "volume": 10.918349089960016,
+   "signature": "gvdE8ccGGwf3bjNz71G55Fn2yuWhRng6Hvmpg43ryXMhpkS1dNj1s88XECm5cihBNmBrMBxYYzk6xXM8Eza8QB8",
+   "id": "solana_477753350_gvdE8ccGGwf3bjNz71G55Fn2yuWhRng6Hvmpg43ryXMhpkS1dNj1s88XECm5cihBNmBrMBxYYzk6xXM8Eza8QB8_30_1796468646"
+  },
+  {
+   "time": "2026-12-05T11:04:08Z",
+   "pool": 1,
+   "price": 349.691206401214,
+   "volume": 4.623047134370418,
+   "signature": "58UM4FQYZUgNn3eEG8Kv9VgALnfA9A6BSYqRAkRSMDhSpeGgaxn5g9koHYNLGpK8oug9peDZbZtPDPgHaibGnUrj",
+   "id": "solana_477753399_58UM4FQYZUgNn3eEG8Kv9VgALnfA9A6BSYqRAkRSMDhSpeGgaxn5g9koHYNLGpK8oug9peDZbZtPDPgHaibGnUrj_30_1796468651"
+  },
+  {
+   "time": "2026-12-05T11:04:13Z",
+   "pool": 1,
+   "price": 349.691206401214,
+   "volume": 4.623022655985969,
+   "signature": "8xLakrTTQmNjYFDRarpMpW5NX6TTiRcBu7RzDkvHfb3SrA3p563QLU24qbhKys7nmsJ2uLGirSnE5efMXmpUiYP",
+   "id": "solana_477753420_8xLakrTTQmNjYFDRarpMpW5NX6TTiRcBu7RzDkvHfb3SrA3p563QLU24qbhKys7nmsJ2uLGirSnE5efMXmpUiYP_30_1796468661"
+  },
+  {
+   "time": "2026-12-05T11:04:15Z",
+   "pool": 1,
+   "price": 349.691206401214,
+   "volume": 8.666166372045062,
+   "signature": "74uciR5GRENZ7HFm5prdwbumUsfVTcCnJ5unKapjbkfyoT9Lxatdv1baWiR29RxxuCuDHuTCF8kHUrMUJaLXiPA",
+   "id": "solana_477753432_74uciR5GRENZ7HFm5prdwbumUsfVTcCnJ5unKapjbkfyoT9Lxatdv1baWiR29RxxuCuDHuTCF8kHUrMUJaLXiPA_30_1796468659"
+  },
+  {
+   "time": "2026-12-05T11:04:19Z",
+   "pool": 1,
+   "price": 349.691206401214,
+   "volume": 26.580084549149294,
+   "signature": "48FFmperoCN1ytfziUStYFETKX2NFor1Z2dUyPWDRnEwKoKmjrk5YUEGoe7f7GCsEf8uwMy5g1nN34cy7vv27w5p",
+   "id": "solana_477753452_48FFmperoCN1ytfziUStYFETKX2NFor1Z2dUyPWDRnEwKoKmjrk5YUEGoe7f7GCsEf8uwMy5g1nN34cy7vv27w5p_30_1796468664"
+  },
+  {
+   "time": "2026-12-05T11:04:28Z",
+   "pool": 1,
+   "price": 349.88446165146473,
+   "volume": 13.298247671596512,
+   "signature": "4t31rCy5KVSYnnnSEcSoiQVcgUChebYvLKDXw9BmciSohTTtFsVfrm8vcBRcNtXcWHvzqoqDEjp256whSD3P54XB",
+   "id": "solana_477753494_4t31rCy5KVSYnnnSEcSoiQVcgUChebYvLKDXw9BmciSohTTtFsVfrm8vcBRcNtXcWHvzqoqDEjp256whSD3P54XB_30_1796468674"
+  },
+  {
+   "time": "2026-12-05T11:04:31Z",
+   "pool": 1,
+   "price": 349.88446165146473,
+   "volume": 4.625843460561714,
+   "signature": "d77ttCTy2d3SmoZqdePVu5PxhEjx45aECgFnTZ7SCWbppG88Xw7QWTC5fEkVbsrtt5RfefHYKTX1UomMJNesNWA",
+   "id": "solana_477753508_d77ttCTy2d3SmoZqdePVu5PxhEjx45aECgFnTZ7SCWbppG88Xw7QWTC5fEkVbsrtt5RfefHYKTX1UomMJNesNWA_30_1796468676"
+  },
+  {
+   "time": "2026-12-05T11:04:33Z",
+   "pool": 1,
+   "price": 349.3701579549679,
+   "volume": 8.660229399806699,
+   "signature": "4WepdwwZ34X7Azx49spRSZSffGYqg33LXzD997WXSpFMhTnbjY9FLs8zoj4BDJTLCj7EDgejKLHp5VqBG56TJW5a",
+   "id": "solana_477753518_4WepdwwZ34X7Azx49spRSZSffGYqg33LXzD997WXSpFMhTnbjY9FLs8zoj4BDJTLCj7EDgejKLHp5VqBG56TJW5a_30_1796468680"
+  },
+  {
+   "time": "2026-12-05T11:04:48Z",
+   "pool": 1,
+   "price": 349.58830442028085,
+   "volume": 26.576839064019115,
+   "signature": "MkVww5ZP13jMHZsAK5P2HSFnKEUXpPY2LMTTPWeGJmmiSy8iR2m4aGrxAQGeMiB8wSCiqkKMZpmFJwg5osHHQeh",
+   "id": "solana_477753587_MkVww5ZP13jMHZsAK5P2HSFnKEUXpPY2LMTTPWeGJmmiSy8iR2m4aGrxAQGeMiB8wSCiqkKMZpmFJwg5osHHQeh_30_1796468691"
+  },
+  {
+   "time": "2026-12-05T11:04:48Z",
+   "pool": 1,
+   "price": 349.58830442028085,
+   "volume": 4.622127213372318,
+   "signature": "3zgua1a3MDw7fRwhVKMajJYucoZQHNeRdqrURVqbthhm6QvrzUJ989Yn3eK3G12fAXWBQpxpnJee7vHSPBxA98wR",
+   "id": "solana_477753588_3zgua1a3MDw7fRwhVKMajJYucoZQHNeRdqrURVqbthhm6QvrzUJ989Yn3eK3G12fAXWBQpxpnJee7vHSPBxA98wR_30_1796468693"
+  },
+  {
+   "time": "2026-12-05T11:04:49Z",
+   "pool": 1,
+   "price": 349.58830442028085,
+   "volume": 13.110152219995001,
+   "signature": "4iRMUK9Qi1mhKji5CQuDwWPoowr6kiuChcu1Nw9he5eBko8T2Ar7evaZMpTWdRyWGzqdf1p2yJ6TMd7SZUAtpDLT",
+   "id": "solana_477753591_4iRMUK9Qi1mhKji5CQuDwWPoowr6kiuChcu1Nw9he5eBko8T2Ar7evaZMpTWdRyWGzqdf1p2yJ6TMd7SZUAtpDLT_30_1796468692"
+  },
+  {
+   "time": "2026-12-05T11:04:56Z",
+   "pool": 1,
+   "price": 349.5995184284503,
+   "volume": 13.29034382861931,
+   "signature": "56nJzY4RJ18Xf2DQok9A6deBpZUq3azn1RWe8RZFPa1qLpWy9ywxH2KxHkFL5xYhhYYwe8Zk7yHwfQ9Bdq5wudTD",
+   "id": "solana_477753621_56nJzY4RJ18Xf2DQok9A6deBpZUq3azn1RWe8RZFPa1qLpWy9ywxH2KxHkFL5xYhhYYwe8Zk7yHwfQ9Bdq5wudTD_30_1796468700"
+  },
+  {
+   "time": "2026-12-05T11:05:01Z",
+   "pool": 1,
+   "price": 349.5995184284503,
+   "volume": 4.622383856689865,
+   "signature": "yQkoC4qu6S2AnZZUzuu8TyQhmN7F4yNuFLjbHmGMwun2bekmY32x2kUdw7cy6Eb25LeWq5wje8KrrpdDWP5DEqu",
+   "id": "solana_477753645_yQkoC4qu6S2AnZZUzuu8TyQhmN7F4yNuFLjbHmGMwun2bekmY32x2kUdw7cy6Eb25LeWq5wje8KrrpdDWP5DEqu_30_1796468708"
+  },
+  {
+   "time": "2026-12-05T11:05:04Z",
+   "pool": 1,
+   "price": 349.5995184284503,
+   "volume": 26.58253354269592,
+   "signature": "4gL3YeVEsmfMeTBp62huKA5WJYdrRUnyBCyZrBUPMajbY6FXbFzC5ievqXD8vUcmM3JTbtXu2WgHdRjqxHNVnYFN",
+   "id": "solana_477753658_4gL3YeVEsmfMeTBp62huKA5WJYdrRUnyBCyZrBUPMajbY6FXbFzC5ievqXD8vUcmM3JTbtXu2WgHdRjqxHNVnYFN_30_1796468708"
+  },
+  {
+   "time": "2026-12-05T11:05:11Z",
+   "pool": 1,
+   "price": 349.5955745749419,
+   "volume": 26.584523514525785,
+   "signature": "JPUGRBXd6UgrwLF6tBGRWmQDNWWpQzTLsYRoWfSU7GzA86L7JJ3e9vSBrajigdrAukCYX5z8JbVfUwReKZuLkHc",
+   "id": "solana_477753690_JPUGRBXd6UgrwLF6tBGRWmQDNWWpQzTLsYRoWfSU7GzA86L7JJ3e9vSBrajigdrAukCYX5z8JbVfUwReKZuLkHc_30_1796468714"
+  },
+  {
+   "time": "2026-12-05T11:06:03Z",
+   "pool": 1,
+   "price": 347.9775075809087,
+   "volume": 4.60117783106455,
+   "signature": "5LgQhzuy9mcFCJ8M3UYfNzLKHzPPeQ4ZYrpjLDfaHP1vWtHdD5nRWhoWbHYYqm4aVS7DEgcNyGGwjuoNgBb4Achy",
+   "id": "solana_477753928_5LgQhzuy9mcFCJ8M3UYfNzLKHzPPeQ4ZYrpjLDfaHP1vWtHdD5nRWhoWbHYYqm4aVS7DEgcNyGGwjuoNgBb4Achy_30_1796468766"
+  },
+  {
+   "time": "2026-12-05T11:06:26Z",
+   "pool": 1,
+   "price": 349.44452181108073,
+   "volume": 6.665839459142925,
+   "signature": "5qn1yvyRtrpynYWJyKSMdyyjutgM9Ka7hNkSceUj3o9j6EQKn8i1kpyA8sUuyZK4yqfzKV1kLjYGRDh9tnQZMzfh",
+   "id": "solana_477754038_5qn1yvyRtrpynYWJyKSMdyyjutgM9Ka7hNkSceUj3o9j6EQKn8i1kpyA8sUuyZK4yqfzKV1kLjYGRDh9tnQZMzfh_30_1796468790"
+  },
+  {
+   "time": "2026-12-05T11:06:27Z",
+   "pool": 1,
+   "price": 349.02088779402044,
+   "volume": 21.278658740289462,
+   "signature": "62m79bMLnKcuzRNp3891Hq4Y34omE4ZyPQQ3KFcAxmYFYjBLfS5HrrSPN8TqtGGcoiyG6RxmQ2b2iGiTreX3jttb",
+   "id": "solana_477754042_62m79bMLnKcuzRNp3891Hq4Y34omE4ZyPQQ3KFcAxmYFYjBLfS5HrrSPN8TqtGGcoiyG6RxmQ2b2iGiTreX3jttb_20_1796468791"
+  },
+  {
+   "time": "2026-12-05T11:06:28Z",
+   "pool": 1,
+   "price": 349.53514219422544,
+   "volume": 3.448083784663329,
+   "signature": "MWgtoiGav9U4io7JeWjGaSsd6Z5m2X24P5QyAsAKQAFaDnFm5Fg5i8z9GH2j6xjWUaLghQVwkuJSNnbfVbjwBda",
+   "id": "solana_477754048_MWgtoiGav9U4io7JeWjGaSsd6Z5m2X24P5QyAsAKQAFaDnFm5Fg5i8z9GH2j6xjWUaLghQVwkuJSNnbfVbjwBda_30_1796468796"
+  },
+  {
+   "time": "2026-12-05T11:06:29Z",
+   "pool": 1,
+   "price": 349.53514219422544,
+   "volume": 29.546002839295397,
+   "signature": "M69DZTWPH4nqN9vGMRYoox7NEHuDQPPqdeNAEkYJ736qAdy8aV3AeM56bZRF7PYKUyacBQdGLy136dF1zLGQUVy",
+   "id": "solana_477754051_M69DZTWPH4nqN9vGMRYoox7NEHuDQPPqdeNAEkYJ736qAdy8aV3AeM56bZRF7PYKUyacBQdGLy136dF1zLGQUVy_30_1796468794"
+  },
+  {
+   "time": "2026-12-05T11:06:29Z",
+   "pool": 1,
+   "price": 349.53514219422544,
+   "volume": 9.917821975864454,
+   "signature": "2mSDWKUhEHToDrzfFxQsMWDSaPbJXz1kb8NTcvhQCgpUpv7svBmNufBrDQQubDP8TQqmEyDiEkDeiYFEt1DoZiQs",
+   "id": "solana_477754055_2mSDWKUhEHToDrzfFxQsMWDSaPbJXz1kb8NTcvhQCgpUpv7svBmNufBrDQQubDP8TQqmEyDiEkDeiYFEt1DoZiQs_30_1796468797"
+  },
+  {
+   "time": "2026-12-05T11:06:30Z",
+   "pool": 1,
+   "price": 349.53514219422544,
+   "volume": 68.08260180135095,
+   "signature": "tCw4c8g3ujjv8zajU1Vpy4AqQYR2qzN1kzVrPH7KzMjXP6bpDJFH75PhfaF4Q1fWqziRdgyigCVmNcpB3fEQyiq",
+   "id": "solana_477754058_tCw4c8g3ujjv8zajU1Vpy4AqQYR2qzN1kzVrPH7KzMjXP6bpDJFH75PhfaF4Q1fWqziRdgyigCVmNcpB3fEQyiq_20_1796468792"
+  },
+  {
+   "time": "2026-12-05T11:07:19Z",
+   "pool": 1,
+   "price": 349.3255792328537,
+   "volume": 6.468674839258085,
+   "signature": "37nH245CcZ32tfYpZucNgLynDZ5mXxAHBSdB4eC8tk4k5jvRp8vmffDxXFcyYtmeTgY4Lyeck8SLkoFqpvSi5bta",
+   "id": "solana_477754292_37nH245CcZ32tfYpZucNgLynDZ5mXxAHBSdB4eC8tk4k5jvRp8vmffDxXFcyYtmeTgY4Lyeck8SLkoFqpvSi5bta_30_1796468846"
+  },
+  {
+   "time": "2026-12-05T11:07:19Z",
+   "pool": 1,
+   "price": 349.3255792328537,
+   "volume": 9.787631140572598,
+   "signature": "5ZZKtjVjEs6sjNiQwfn19iXhSnVLomLpjwno7SyETcmsssfTQJ817vWqqr4bnzKrviLHcMB2X3LNYYHvbzRjHBrd",
+   "id": "solana_477754294_5ZZKtjVjEs6sjNiQwfn19iXhSnVLomLpjwno7SyETcmsssfTQJ817vWqqr4bnzKrviLHcMB2X3LNYYHvbzRjHBrd_30_1796468846"
+  },
+  {
+   "time": "2026-12-05T11:07:20Z",
+   "pool": 1,
+   "price": 349.3255792328537,
+   "volume": 9.916074662800726,
+   "signature": "5ELqbNyQmnavmcdrJHb1zRmaH3UqVjW7pjsxAwif3CeeJvFM6gcHJQhRWR1pvGaBhk725RQx2B2gAKDK5b3Vy8Sf",
+   "id": "solana_477754299_5ELqbNyQmnavmcdrJHb1zRmaH3UqVjW7pjsxAwif3CeeJvFM6gcHJQhRWR1pvGaBhk725RQx2B2gAKDK5b3Vy8Sf_30_1796468847"
+  },
+  {
+   "time": "2026-12-05T11:07:21Z",
+   "pool": 1,
+   "price": 349.3255792328537,
+   "volume": 39.66857439629271,
+   "signature": "3WQTLTooz1SQs3BqtmZoeS4AgJQrFTEhsspxUiJN776cGiK6uXwpkkbztWda8mbRDZEZSdYpHgKK67CZAgQGf1Vs",
+   "id": "solana_477754301_3WQTLTooz1SQs3BqtmZoeS4AgJQrFTEhsspxUiJN776cGiK6uXwpkkbztWda8mbRDZEZSdYpHgKK67CZAgQGf1Vs_30_1796468846"
+  },
+  {
+   "time": "2026-12-05T11:07:22Z",
+   "pool": 1,
+   "price": 349.3255792328537,
+   "volume": 9.198266489569889,
+   "signature": "35cueHoJQS629HC1njMBoXhnBus81DXdr8nM7Pp3djfYnyjdaqDkeUVRgX2181dpArarc8ZUf5RWdfevSKef17jj",
+   "id": "solana_477754304_35cueHoJQS629HC1njMBoXhnBus81DXdr8nM7Pp3djfYnyjdaqDkeUVRgX2181dpArarc8ZUf5RWdfevSKef17jj_30_1796468847"
+  },
+  {
+   "time": "2026-12-05T11:07:22Z",
+   "pool": 0,
+   "price": 349.3255792328537,
+   "volume": 261.00177490683035,
+   "signature": "4KL92hj3L1pqBsJs949y33PziG9CpA647uBW6PnsiVaXhUEKGvYZerrUJ2ptciMAv6ucNFmfX7SFs68t8o1YvSwL",
+   "id": "solana_477754304_4KL92hj3L1pqBsJs949y33PziG9CpA647uBW6PnsiVaXhUEKGvYZerrUJ2ptciMAv6ucNFmfX7SFs68t8o1YvSwL_40_1796468847"
+  },
+  {
+   "time": "2026-12-05T11:07:43Z",
+   "pool": 1,
+   "price": 349.36584991286816,
+   "volume": 16.392518183274706,
+   "signature": "5AECMAkr8WpnmDThCcuVNMVvm2UQ147wn1v3dQfJsJdEQ3zTB6FvVwsJMTnUgeLEuJQpXborFU2yKuCYvAVR1V2d",
+   "id": "solana_477754403_5AECMAkr8WpnmDThCcuVNMVvm2UQ147wn1v3dQfJsJdEQ3zTB6FvVwsJMTnUgeLEuJQpXborFU2yKuCYvAVR1V2d_30_1796468866"
+  },
+  {
+   "time": "2026-12-05T11:07:44Z",
+   "pool": 1,
+   "price": 349.36584991286816,
+   "volume": 9.599284395619438,
+   "signature": "5a45ZmusfEAz7C7tVvqvmKcqXMGtwucmJBAX2JWwYHwh5Yv7AHev5F45CXtk9GY6c6ASQR96sQkqLqHRUsYwaooy",
+   "id": "solana_477754406_5a45ZmusfEAz7C7tVvqvmKcqXMGtwucmJBAX2JWwYHwh5Yv7AHev5F45CXtk9GY6c6ASQR96sQkqLqHRUsYwaooy_30_1796468866"
+  },
+  {
+   "time": "2026-12-05T11:07:44Z",
+   "pool": 1,
+   "price": 349.36584991286816,
+   "volume": 3.447507270355192,
+   "signature": "32RgkUZkjivYrXW8rbhtxNxzsCuQb9gz9rVtnX6kc2iBxduLwehSSKdsvwmx7vTNBZ6Uw2MoP7joBU7KLpiMac4g",
+   "id": "solana_477754408_32RgkUZkjivYrXW8rbhtxNxzsCuQb9gz9rVtnX6kc2iBxduLwehSSKdsvwmx7vTNBZ6Uw2MoP7joBU7KLpiMac4g_30_1796468866"
+  },
+  {
+   "time": "2026-12-05T11:07:46Z",
+   "pool": 1,
+   "price": 349.36584991286816,
+   "volume": 6.497292963511075,
+   "signature": "3c1jzFXvVUpQSysFFF7CFHMB678Jvy4XAAYs8PbzqckNoxLmyM9JWVZ3AKjX336YbNpmY7pFiUgPDdDmJc29B4MZ",
+   "id": "solana_477754416_3c1jzFXvVUpQSysFFF7CFHMB678Jvy4XAAYs8PbzqckNoxLmyM9JWVZ3AKjX336YbNpmY7pFiUgPDdDmJc29B4MZ_30_1796468868"
+  },
+  {
+   "time": "2026-12-05T11:07:49Z",
+   "pool": 1,
+   "price": 349.3533571695633,
+   "volume": 9.921076378244125,
+   "signature": "2EPC9gYpHiaHFFFVeSBAWn39LGt51zD8YKk5RcLeT7Dqcds9ZNEWZVWxzvHizhf5ESwKFyTTAjEyqmRydjkDnPpX",
+   "id": "solana_477754430_2EPC9gYpHiaHFFFVeSBAWn39LGt51zD8YKk5RcLeT7Dqcds9ZNEWZVWxzvHizhf5ESwKFyTTAjEyqmRydjkDnPpX_30_1796468870"
+  },
+  {
+   "time": "2026-12-05T11:07:49Z",
+   "pool": 1,
+   "price": 349.3533571695633,
+   "volume": 9.725770383918482,
+   "signature": "zvmspuNbZPZ8nHpUGPcVuVqx8jsGx2sPaaTJMwTmztxbmr4sWL8t8vRwv81XWcUgv9AvLU6mZfREqft5t4aFKMM",
+   "id": "solana_477754431_zvmspuNbZPZ8nHpUGPcVuVqx8jsGx2sPaaTJMwTmztxbmr4sWL8t8vRwv81XWcUgv9AvLU6mZfREqft5t4aFKMM_30_1796468871"
+  },
+  {
+   "time": "2026-12-05T11:07:50Z",
+   "pool": 0,
+   "price": 349.3533571695633,
+   "volume": 10.409011225135712,
+   "signature": "2P11MxVj5u9XciWkH7dHAAYK3KZci3H7SQpv5txsyexQ93Seoufoaw7WEeXJ8h6N1u5QuAvpQBPwSrYxht7gvK29",
+   "id": "solana_477754438_2P11MxVj5u9XciWkH7dHAAYK3KZci3H7SQpv5txsyexQ93Seoufoaw7WEeXJ8h6N1u5QuAvpQBPwSrYxht7gvK29_30_1796468873"
+  },
+  {
+   "time": "2026-12-05T11:07:50Z",
+   "pool": 1,
+   "price": 349.3533571695633,
+   "volume": 9.92192880043562,
+   "signature": "4HLEHcfEcDMYcdSt9yXU97kN6FhEyuLmC5EkaP4DpkUcZazk5b9zee3wE2hL9BCXhsyMsCCwkTdTaS6DN5vxG2GR",
+   "id": "solana_477754438_4HLEHcfEcDMYcdSt9yXU97kN6FhEyuLmC5EkaP4DpkUcZazk5b9zee3wE2hL9BCXhsyMsCCwkTdTaS6DN5vxG2GR_30_1796468873"
+  },
+  {
+   "time": "2026-12-05T11:07:51Z",
+   "pool": 0,
+   "price": 349.3533571695633,
+   "volume": 61.77666769772892,
+   "signature": "21Ddtkc1q3cAP9PsuZHEDEn1iWvmNefDRXL3dFpP1L5uBrTfVDdBt1xRBoBpJ5TyPiN7zdR7LCYGuULLvUeVuJQn",
+   "id": "solana_477754439_21Ddtkc1q3cAP9PsuZHEDEn1iWvmNefDRXL3dFpP1L5uBrTfVDdBt1xRBoBpJ5TyPiN7zdR7LCYGuULLvUeVuJQn_30_1796468874"
+  },
+  {
+   "time": "2026-12-05T11:07:51Z",
+   "pool": 0,
+   "price": 349.3533571695633,
+   "volume": 104.40901247638222,
+   "signature": "4zRBZUT1LCcVivrwi1BxkVSaeNgJ4193SHUPH9NzgFvbup5wSxvLfginZYja8WpinhxW3PhbxzrScgLzdQAb5Nkw",
+   "id": "solana_477754439_4zRBZUT1LCcVivrwi1BxkVSaeNgJ4193SHUPH9NzgFvbup5wSxvLfginZYja8WpinhxW3PhbxzrScgLzdQAb5Nkw_40_1796468873"
+  },
+  {
+   "time": "2026-12-05T11:07:51Z",
+   "pool": 1,
+   "price": 349.3533571695633,
+   "volume": 19.84513972769205,
+   "signature": "5gmH4JXpb71HKKPE8mKEdpzqxRkQqk6ycMadG9cEyoTigaAikwNUY7NR2j6oAQrS85ueRMgstAzv47gAM4NcFvdf",
+   "id": "solana_477754439_5gmH4JXpb71HKKPE8mKEdpzqxRkQqk6ycMadG9cEyoTigaAikwNUY7NR2j6oAQrS85ueRMgstAzv47gAM4NcFvdf_30_1796468873"
+  },
+  {
+   "time": "2026-12-05T11:08:06Z",
+   "pool": 1,
+   "price": 349.37412847074506,
+   "volume": 9.547804488828348,
+   "signature": "2bBzL31CsYCkckCkZgqJCmYd1kTscZ652M9e8RHR9B93ouQYUUz98niGks71RegaWfgeBaifNqkaH4LBJ5p8cshp",
+   "id": "solana_477754511_2bBzL31CsYCkckCkZgqJCmYd1kTscZ652M9e8RHR9B93ouQYUUz98niGks71RegaWfgeBaifNqkaH4LBJ5p8cshp_30_1796468889"
+  },
+  {
+   "time": "2026-12-05T11:08:06Z",
+   "pool": 0,
+   "price": 349.37412847074506,
+   "volume": 82.7052097444371,
+   "signature": "3pcpKmvCah9hctpSZBYq6KNmkZx4qQWoayMv7aAoonHAh1R9qRGndLNrHBE6EWhUDtCgzCKQEU7yT41F8Bnxcxrc",
+   "id": "solana_477754511_3pcpKmvCah9hctpSZBYq6KNmkZx4qQWoayMv7aAoonHAh1R9qRGndLNrHBE6EWhUDtCgzCKQEU7yT41F8Bnxcxrc_30_1796468889"
+  },
+  {
+   "time": "2026-12-05T11:08:15Z",
+   "pool": 0,
+   "price": 349.4459572903327,
+   "volume": 219.31704224935106,
+   "signature": "2PD5ZcMoBSrqN5UeB7jdhrNUAZPLfqMATsKfdoAWxEuE1aiMFnZ36LuuRdk5Jk5xKXXhxXdkgPj9QrB3BwbJgLsS",
+   "id": "solana_477754550_2PD5ZcMoBSrqN5UeB7jdhrNUAZPLfqMATsKfdoAWxEuE1aiMFnZ36LuuRdk5Jk5xKXXhxXdkgPj9QrB3BwbJgLsS_40_1796468898"
+  },
+  {
+   "time": "2026-12-05T11:08:15Z",
+   "pool": 1,
+   "price": 349.4459572903327,
+   "volume": 19.85295435991019,
+   "signature": "45mPzdsZnXxThawX1U63D71EZMU6KpKFCLqFeFWJdSg63j5Wy9pEiMWzRLfi1cixuRCQtwbhLwx4NPFgcQZ2YdDM",
+   "id": "solana_477754550_45mPzdsZnXxThawX1U63D71EZMU6KpKFCLqFeFWJdSg63j5Wy9pEiMWzRLfi1cixuRCQtwbhLwx4NPFgcQZ2YdDM_30_1796468897"
+  },
+  {
+   "time": "2026-12-05T11:08:16Z",
+   "pool": 1,
+   "price": 349.4459572903327,
+   "volume": 19.854670139560486,
+   "signature": "3AvjAKkrTdbaSYu7a1p55ETLkTPcEn71hPzvvABk5FqJEXy5Xqz8WSYRLs3rRBUrPEMseR4Lgzw79ia3RSM4K8Un",
+   "id": "solana_477754555_3AvjAKkrTdbaSYu7a1p55ETLkTPcEn71hPzvvABk5FqJEXy5Xqz8WSYRLs3rRBUrPEMseR4Lgzw79ia3RSM4K8Un_30_1796468900"
+  },
+  {
+   "time": "2026-12-05T11:08:16Z",
+   "pool": 0,
+   "price": 349.4459572903327,
+   "volume": 115.91831778613633,
+   "signature": "3H8QDKghaqSg6Hgdf5d6CTca5XBPDnZ3DEirQ7dMSC9ssL8cT1mE5UPqyAWcqRJCjy7aKRvED9oHUmmm8LvwaASr",
+   "id": "solana_477754555_3H8QDKghaqSg6Hgdf5d6CTca5XBPDnZ3DEirQ7dMSC9ssL8cT1mE5UPqyAWcqRJCjy7aKRvED9oHUmmm8LvwaASr_30_1796468900"
+  },
+  {
+   "time": "2026-12-05T11:08:32Z",
+   "pool": 0,
+   "price": 348.22271839039774,
+   "volume": 28.779925158438335,
+   "signature": "5jMyGq7KLGH2pMN1mfRpVGYdhjqFf5Vm6xekQSoTxk9SM8ArKyobJQvcaf34BNcnmmXqSY6aoo1FmGAz2EZdmfX8",
+   "id": "solana_477754628_5jMyGq7KLGH2pMN1mfRpVGYdhjqFf5Vm6xekQSoTxk9SM8ArKyobJQvcaf34BNcnmmXqSY6aoo1FmGAz2EZdmfX8_30_1796468916"
+  },
+  {
+   "time": "2026-12-05T11:08:32Z",
+   "pool": 1,
+   "price": 348.22271839039774,
+   "volume": 3.4367667080181112,
+   "signature": "GJC3wbZ9NcPavudmffjnyUWQpvdvADr25gzuP1QdmoknSeSEi4M6x7PWpBsNndguZRUVJhnnV79NE8EkbPzzNkV",
+   "id": "solana_477754628_GJC3wbZ9NcPavudmffjnyUWQpvdvADr25gzuP1QdmoknSeSEi4M6x7PWpBsNndguZRUVJhnnV79NE8EkbPzzNkV_30_1796468916"
+  },
+  {
+   "time": "2026-12-05T11:10:54Z",
+   "pool": 0,
+   "price": 349.3174208370857,
+   "volume": 128.10804563960951,
+   "signature": "4UdPxSwbuRecV7tYhsPvmzPuMqrc3bkoRR6aonftNt8RoLfozCEU99viBKm9bSweJBRngSJHwiyJfdRQP1U5r58K",
+   "id": "solana_477755293_4UdPxSwbuRecV7tYhsPvmzPuMqrc3bkoRR6aonftNt8RoLfozCEU99viBKm9bSweJBRngSJHwiyJfdRQP1U5r58K_21_1796469060"
+  },
+  {
+   "time": "2026-12-05T11:16:47Z",
+   "pool": 0,
+   "price": 349.3489163472137,
+   "volume": 88.26019844332527,
+   "signature": "4qkEAMRHnw5AyE78iHhzmFxkEofQdGzmgcbNUy5RfGgEp3QU1HbgeZ7uE833EjMmAKy5wpqEjQrGgtZ6Dy2d27r7",
+   "id": "solana_477756942_4qkEAMRHnw5AyE78iHhzmFxkEofQdGzmgcbNUy5RfGgEp3QU1HbgeZ7uE833EjMmAKy5wpqEjQrGgtZ6Dy2d27r7_23_1796469421"
+  },
+  {
+   "time": "2026-12-05T11:18:38Z",
+   "pool": 0,
+   "price": 348.3140015318683,
+   "volume": 56.442124401429766,
+   "signature": "21RszB6GTbSmzYSy7pq68bg5McE2hE89hq1DLet4aypVptADpck1Xkv4qcLtY5LSoxDmRXRpgP4Z1eh6cJfXd62R",
+   "id": "solana_477757459_21RszB6GTbSmzYSy7pq68bg5McE2hE89hq1DLet4aypVptADpck1Xkv4qcLtY5LSoxDmRXRpgP4Z1eh6cJfXd62R_30_1796469524"
+  },
+  {
+   "time": "2026-12-05T11:18:38Z",
+   "pool": 1,
+   "price": 348.3140015318683,
+   "volume": 28.02275659022274,
+   "signature": "3ji4kv31AR7GZZJaCwz8p3sMV5MHKpUciRDextF85GnfsTnqZD4HaNRKptoJZRuNn2hMgpZnPmAHzzwZ4gWxudTX",
+   "id": "solana_477757459_3ji4kv31AR7GZZJaCwz8p3sMV5MHKpUciRDextF85GnfsTnqZD4HaNRKptoJZRuNn2hMgpZnPmAHzzwZ4gWxudTX_30_1796469524"
+  },
+  {
+   "time": "2026-12-05T11:18:40Z",
+   "pool": 0,
+   "price": 348.3140015318683,
+   "volume": 28.79213345564642,
+   "signature": "4KcJYgZKA6NpGvqJViKLbtMbHB1RVuEz9CMaF9i6qmqgD77Tg2qsBKwSe3Pe5fF6MdyBW2sv8CAZ4K1HQ3ng8H64",
+   "id": "solana_477757469_4KcJYgZKA6NpGvqJViKLbtMbHB1RVuEz9CMaF9i6qmqgD77Tg2qsBKwSe3Pe5fF6MdyBW2sv8CAZ4K1HQ3ng8H64_30_1796469522"
+  },
+  {
+   "time": "2026-12-05T11:18:40Z",
+   "pool": 1,
+   "price": 348.3140015318683,
+   "volume": 3.4382005428410416,
+   "signature": "qw7wqyBt6R443EAZAMh4jy1Pd2xf9qDNNp5dNzwWsn26goYtmQiUfRJcHrqr6PPu41LPWs4sUYvUh1cg33i1A9V",
+   "id": "solana_477757469_qw7wqyBt6R443EAZAMh4jy1Pd2xf9qDNNp5dNzwWsn26goYtmQiUfRJcHrqr6PPu41LPWs4sUYvUh1cg33i1A9V_30_1796469522"
+  },
+  {
+   "time": "2026-12-05T11:19:05Z",
+   "pool": 0,
+   "price": 348.294678901764,
+   "volume": 57.77936008246684,
+   "signature": "2XeQ9pgtPcib953s1fqkowWikm9uDdphSwfEmpRTRLhvanq7gKP79fnAwVdBTUiT9HaW7dN3kraGbbqANFHr2AaH",
+   "id": "solana_477757584_2XeQ9pgtPcib953s1fqkowWikm9uDdphSwfEmpRTRLhvanq7gKP79fnAwVdBTUiT9HaW7dN3kraGbbqANFHr2AaH_30_1796469547"
+  },
+  {
+   "time": "2026-12-05T11:19:05Z",
+   "pool": 1,
+   "price": 348.294678901764,
+   "volume": 6.899700174309999,
+   "signature": "5p5eX1Z49TW3AwyqLQJSuhWQaioqi4R2aW8KDEiqhybp9mUbLHNPLY8ZNNAGDS6JV5HNSsUUGsTGRpLoLP6vTxX1",
+   "id": "solana_477757584_5p5eX1Z49TW3AwyqLQJSuhWQaioqi4R2aW8KDEiqhybp9mUbLHNPLY8ZNNAGDS6JV5HNSsUUGsTGRpLoLP6vTxX1_30_1796469547"
+  },
+  {
+   "time": "2026-12-05T11:19:20Z",
+   "pool": 1,
+   "price": 348.29616233282087,
+   "volume": 6.459862854633322,
+   "signature": "2KiiYbWMT7SbMEDDVqyimLCsvWNu3ouA2XrQLCRZywXa9APhdW9KmYmwDJnynxZan95RK11Qb6o9yYWY25SmXPwh",
+   "id": "solana_477757659_2KiiYbWMT7SbMEDDVqyimLCsvWNu3ouA2XrQLCRZywXa9APhdW9KmYmwDJnynxZan95RK11Qb6o9yYWY25SmXPwh_30_1796469562"
+  },
+  {
+   "time": "2026-12-05T11:19:20Z",
+   "pool": 0,
+   "price": 348.29616233282087,
+   "volume": 54.09610606734933,
+   "signature": "4WuohsXifFyaoAgqoPp6fWXx7mfyVCUwGiy3aDdp4HHPaBQeWfM29FQTyTTJT7MT2QPJNqkV9AJ7JXxEgb4YToCt",
+   "id": "solana_477757659_4WuohsXifFyaoAgqoPp6fWXx7mfyVCUwGiy3aDdp4HHPaBQeWfM29FQTyTTJT7MT2QPJNqkV9AJ7JXxEgb4YToCt_30_1796469562"
+  },
+  {
+   "time": "2026-12-05T11:19:26Z",
+   "pool": 1,
+   "price": 348.29616233282087,
+   "volume": 9.898280881760785,
+   "signature": "41384NnfQthtnqz3mwrM1brjdC1iQGJ9PCGcQzhKWHLAC9MNCCpYKTmETWMZ97DRGt25LhW9ZVmsDUs35ykiYtt9",
+   "id": "solana_477757685_41384NnfQthtnqz3mwrM1brjdC1iQGJ9PCGcQzhKWHLAC9MNCCpYKTmETWMZ97DRGt25LhW9ZVmsDUs35ykiYtt9_30_1796469574"
+  },
+  {
+   "time": "2026-12-05T11:19:26Z",
+   "pool": 0,
+   "price": 348.29616233282087,
+   "volume": 82.89005630802649,
+   "signature": "Btumbt8yupa9CwEd5h9qTzHiT6sDATWsLXYyM5Cq1GorQAMF9B5nqMWqELt2E4Bsrw1HCFBbzNVmYREYje1LDKe",
+   "id": "solana_477757685_Btumbt8yupa9CwEd5h9qTzHiT6sDATWsLXYyM5Cq1GorQAMF9B5nqMWqELt2E4Bsrw1HCFBbzNVmYREYje1LDKe_30_1796469574"
+  },
+  {
+   "time": "2026-12-05T11:19:39Z",
+   "pool": 1,
+   "price": 348.2975927202258,
+   "volume": 3.4381047483321114,
+   "signature": "3sax1R7P36ZwBZfTUUx2QDohDF1Wzcm3vWnbYQ7UYBNRFJUdpCFsRCrXob5LzqDThUjkmFSznJWuksd3jSkNLP3U",
+   "id": "solana_477757747_3sax1R7P36ZwBZfTUUx2QDohDF1Wzcm3vWnbYQ7UYBNRFJUdpCFsRCrXob5LzqDThUjkmFSznJWuksd3jSkNLP3U_30_1796469581"
+  },
+  {
+   "time": "2026-12-05T11:19:39Z",
+   "pool": 0,
+   "price": 348.2975927202258,
+   "volume": 28.791320424056103,
+   "signature": "3vK19e1CX5Zrwv6GEyRA3TBTUxFE7y6oySCJ3Z7M6rpR7KBezscHXN4anREbm7DqpqmTMcnZqRP9mbg1cKdnvTk6",
+   "id": "solana_477757747_3vK19e1CX5Zrwv6GEyRA3TBTUxFE7y6oySCJ3Z7M6rpR7KBezscHXN4anREbm7DqpqmTMcnZqRP9mbg1cKdnvTk6_30_1796469581"
+  },
+  {
+   "time": "2026-12-05T11:20:04Z",
+   "pool": 0,
+   "price": 348.29330612826595,
+   "volume": 25.310464107541904,
+   "signature": "3uuvLAsmZk36y8mSRNk9wdqWV8SvP9HtPpw3uGLczVewmRUhHR19rrhcJb2dzEhJnnNZYqBLZa4rvVjn8cwAE8eH",
+   "id": "solana_477757864_3uuvLAsmZk36y8mSRNk9wdqWV8SvP9HtPpw3uGLczVewmRUhHR19rrhcJb2dzEhJnnNZYqBLZa4rvVjn8cwAE8eH_30_1796469607"
+  },
+  {
+   "time": "2026-12-05T11:20:04Z",
+   "pool": 1,
+   "price": 348.29330612826595,
+   "volume": 3.0224405495182345,
+   "signature": "42K9pQZpgne2j9T77dMFVbWMng4VYnU55shKfmgjMu9fy38qTd7XeDF8fGZWJJ7PAbGMQhQcd7EctgjD4SWgHs1x",
+   "id": "solana_477757864_42K9pQZpgne2j9T77dMFVbWMng4VYnU55shKfmgjMu9fy38qTd7XeDF8fGZWJJ7PAbGMQhQcd7EctgjD4SWgHs1x_30_1796469607"
+  },
+  {
+   "time": "2026-12-05T11:20:07Z",
+   "pool": 1,
+   "price": 348.29330612826595,
+   "volume": 3.438128610382319,
+   "signature": "44zp1PTNq52rY4Mcyg7Ut1NKw6qgb7gRxwCtbHfLnsMo2H9XLYRPVa4SkhzXhbVR9ybFv7d8E1Lk2B8qfsJG2tWD",
+   "id": "solana_477757879_44zp1PTNq52rY4Mcyg7Ut1NKw6qgb7gRxwCtbHfLnsMo2H9XLYRPVa4SkhzXhbVR9ybFv7d8E1Lk2B8qfsJG2tWD_30_1796469610"
+  },
+  {
+   "time": "2026-12-05T11:20:07Z",
+   "pool": 0,
+   "price": 348.29330612826595,
+   "volume": 28.791523350837593,
+   "signature": "4tMCexJsX3LtLhB13qaL7eKvGhZ8Ekqu5rgMrzyv6JoCLjtjBmnVXTFkqt2hwfucjzckF72DHxQNbwjBjWGMwpvK",
+   "id": "solana_477757879_4tMCexJsX3LtLhB13qaL7eKvGhZ8Ekqu5rgMrzyv6JoCLjtjBmnVXTFkqt2hwfucjzckF72DHxQNbwjBjWGMwpvK_30_1796469610"
+  },
+  {
+   "time": "2026-12-05T11:20:14Z",
+   "pool": 1,
+   "price": 349.4933110740179,
+   "volume": 3.4499568165380636,
+   "signature": "35YoeqFMz3antSiniUkS85X4TSEhFWkfaExB94Jg3F3bZyvPkNi7Ef5K5d9n2uDPh7og9KDg67w6zdTV7QUstMVm",
+   "id": "solana_477757914_35YoeqFMz3antSiniUkS85X4TSEhFWkfaExB94Jg3F3bZyvPkNi7Ef5K5d9n2uDPh7og9KDg67w6zdTV7QUstMVm_30_1796469616"
+  },
+  {
+   "time": "2026-12-05T11:20:14Z",
+   "pool": 0,
+   "price": 349.4933110740179,
+   "volume": 28.890577975418612,
+   "signature": "41waBVUTednXwbr65FWBUmTw4LrXVmyNMHv2iWAnmkhYrB2agZbLFnJRUB8bkxsUt9TMShs77KHQjapHyQcYAbUj",
+   "id": "solana_477757914_41waBVUTednXwbr65FWBUmTw4LrXVmyNMHv2iWAnmkhYrB2agZbLFnJRUB8bkxsUt9TMShs77KHQjapHyQcYAbUj_30_1796469616"
+  },
+  {
+   "time": "2026-12-05T11:20:26Z",
+   "pool": 0,
+   "price": 349.3274629105584,
+   "volume": 28.87672504872193,
+   "signature": "Pjoj5qcnQbUKkmRUtnDRLANcFzpwd6AGQVTbXTnCvS7cLeWYeSbbyvsSSLwwyzQYuinSverJPnE3oosM8bg3Fne",
+   "id": "solana_477757971_Pjoj5qcnQbUKkmRUtnDRLANcFzpwd6AGQVTbXTnCvS7cLeWYeSbbyvsSSLwwyzQYuinSverJPnE3oosM8bg3Fne_30_1796469627"
+  },
+  {
+   "time": "2026-12-05T11:20:26Z",
+   "pool": 1,
+   "price": 349.3274629105584,
+   "volume": 3.448305704805108,
+   "signature": "Sr6PySHZgUoCUfa7PgU1wBCbQ75hL7GuhCZW3pm8rk8Ma3kmaoY4NTYJr4sf9irUobXmQhyzdy6FpuSk96qR5hF",
+   "id": "solana_477757971_Sr6PySHZgUoCUfa7PgU1wBCbQ75hL7GuhCZW3pm8rk8Ma3kmaoY4NTYJr4sf9irUobXmQhyzdy6FpuSk96qR5hF_30_1796469627"
+  },
+  {
+   "time": "2026-12-05T11:20:35Z",
+   "pool": 0,
+   "price": 349.2273843928512,
+   "volume": 220.5000751413399,
+   "signature": "3VaLY29g5grVrimnxRnzwyiHVW3ekHjeYht5btwiX7hdbzAMDtnhLuxP9HMeqjEw1Cv8wugKEQYU8HgQV2hzE8Yj",
+   "id": "solana_477758012_3VaLY29g5grVrimnxRnzwyiHVW3ekHjeYht5btwiX7hdbzAMDtnhLuxP9HMeqjEw1Cv8wugKEQYU8HgQV2hzE8Yj_20_1796469636"
+  },
+  {
+   "time": "2026-12-05T11:20:36Z",
+   "pool": 1,
+   "price": 349.33889263592226,
+   "volume": 26.33932806496192,
+   "signature": "5ryN7kV5CgYTa7rC8Zkcf9EypgpELJ5tYf75yQKhUtWXkYKSWFet7dJK1vmWQQLK6xsGGtk9C57t6NHwWLRCkVwu",
+   "id": "solana_477758016_5ryN7kV5CgYTa7rC8Zkcf9EypgpELJ5tYf75yQKhUtWXkYKSWFet7dJK1vmWQQLK6xsGGtk9C57t6NHwWLRCkVwu_30_1796469639"
+  },
+  {
+   "time": "2026-12-05T11:47:55Z",
+   "pool": 1,
+   "price": 348.6752058327653,
+   "volume": 15.136939081760207,
+   "signature": "2ueJ8Z3W1hBAs4ztkUUhosxpvDtxDez1djywQgoEaCFuJWz4hFKw1589xFnvwie22QFYrPGoMUjh6e5RDxE13DU8",
+   "id": "solana_477765695_2ueJ8Z3W1hBAs4ztkUUhosxpvDtxDez1djywQgoEaCFuJWz4hFKw1589xFnvwie22QFYrPGoMUjh6e5RDxE13DU8_30_1796471299"
+  },
+  {
+   "time": "2026-12-05T11:47:55Z",
+   "pool": 0,
+   "price": 348.6752058327653,
+   "volume": 126.75956703523201,
+   "signature": "32iSuJTeapwKjBwzAZrNRNUBJFiS4PQUC4umfeByRx2QXS4P5mr6uZk3okr81B36Wanng8XengHXAmEAFxW1dMb8",
+   "id": "solana_477765695_32iSuJTeapwKjBwzAZrNRNUBJFiS4PQUC4umfeByRx2QXS4P5mr6uZk3okr81B36Wanng8XengHXAmEAFxW1dMb8_30_1796471299"
+  },
+  {
+   "time": "2026-12-05T11:48:02Z",
+   "pool": 0,
+   "price": 347.8027798572046,
+   "volume": 28.755429551366046,
+   "signature": "32afCLUviy2MBTooxPaobVQRXYwwpggcLaVooBUUqaz2Q5HDXqJZGVApJwBsZLT4aaEsB84fLx7WPUk8tbbCgYar",
+   "id": "solana_477765725_32afCLUviy2MBTooxPaobVQRXYwwpggcLaVooBUUqaz2Q5HDXqJZGVApJwBsZLT4aaEsB84fLx7WPUk8tbbCgYar_30_1796471298"
+  },
+  {
+   "time": "2026-12-05T11:48:02Z",
+   "pool": 1,
+   "price": 347.8027798572046,
+   "volume": 3.4338185872243967,
+   "signature": "56mtq7C2bgQEaXxbjB3YLMEwdQfXrJpwzMnRhXZcxiGGRWopKkL4VydGC5EimLdoStqWYCefNgksBnTDBGkqesWE",
+   "id": "solana_477765725_56mtq7C2bgQEaXxbjB3YLMEwdQfXrJpwzMnRhXZcxiGGRWopKkL4VydGC5EimLdoStqWYCefNgksBnTDBGkqesWE_30_1796471298"
+  },
+  {
+   "time": "2026-12-05T11:48:07Z",
+   "pool": 1,
+   "price": 349.86332010762897,
+   "volume": 6.492501097067298,
+   "signature": "3ejTJKf3d5tH6m4iqV3bieZBEGDPDQHyZbxwTaQqoTJxJDhpNWqgxTQFLCNF4xvJ1dPvFJaNtmX84XjF7jDGSugC",
+   "id": "solana_477765752_3ejTJKf3d5tH6m4iqV3bieZBEGDPDQHyZbxwTaQqoTJxJDhpNWqgxTQFLCNF4xvJ1dPvFJaNtmX84XjF7jDGSugC_30_1796471316"
+  },
+  {
+   "time": "2026-12-05T11:48:07Z",
+   "pool": 0,
+   "price": 349.86332010762897,
+   "volume": 54.36941069050094,
+   "signature": "59j6WA1xAZ28YWswNRM3cg3yAYEQoSkifnDufoRerBeMe9CrdoQ5iu7omYerKgpfxrExH6MXApKj8QZwuSwHvaci",
+   "id": "solana_477765752_59j6WA1xAZ28YWswNRM3cg3yAYEQoSkifnDufoRerBeMe9CrdoQ5iu7omYerKgpfxrExH6MXApKj8QZwuSwHvaci_30_1796471317"
+  },
+  {
+   "time": "2026-12-05T11:48:08Z",
+   "pool": 1,
+   "price": 350.010198859762,
+   "volume": 3.455661193648396,
+   "signature": "48jkgb7F5oPXFEYnRTpfHVdgcDquYL92FsdpLGZ9CK88JkU2YhNAvzvwZJ6vEWiNpxitz3T9NhMtxAf87mPDgpSh",
+   "id": "solana_477765756_48jkgb7F5oPXFEYnRTpfHVdgcDquYL92FsdpLGZ9CK88JkU2YhNAvzvwZJ6vEWiNpxitz3T9NhMtxAf87mPDgpSh_30_1796471312"
+  },
+  {
+   "time": "2026-12-05T11:48:08Z",
+   "pool": 0,
+   "price": 349.86332010762897,
+   "volume": 28.926205999217412,
+   "signature": "5SdLxaYcFRJpCUvwKEySfhUTvJ5HwjSTY8aq9RGrnLVFCejFohQcXr1rAyc1apG9vDHqqLGgu9HkG6Nssi3ghpQ4",
+   "id": "solana_477765756_5SdLxaYcFRJpCUvwKEySfhUTvJ5HwjSTY8aq9RGrnLVFCejFohQcXr1rAyc1apG9vDHqqLGgu9HkG6Nssi3ghpQ4_30_1796471311"
+  },
+  {
+   "time": "2026-12-05T11:48:09Z",
+   "pool": 1,
+   "price": 348.25800111489997,
+   "volume": 6.4868241751866735,
+   "signature": "465zzPhnYNEuPcyHPsbQF36ACRFf8K3fUYwASbA6kZS9oT8zPXfVsbSGb1XkH3uozY8NyPxCrT83Xq498qUDnvsR",
+   "id": "solana_477765760_465zzPhnYNEuPcyHPsbQF36ACRFf8K3fUYwASbA6kZS9oT8zPXfVsbSGb1XkH3uozY8NyPxCrT83Xq498qUDnvsR_30_1796471315"
+  },
+  {
+   "time": "2026-12-05T11:48:09Z",
+   "pool": 0,
+   "price": 348.2611810979439,
+   "volume": 54.32235017599429,
+   "signature": "MpS31STh1SKMHbAd74NdjoswgGUt8NFp2iaXcncxRVUC5DQiAAaFzxb4K7RiqNKUxEUuQ4dyLVj72ijoBBmrsJ4",
+   "id": "solana_477765760_MpS31STh1SKMHbAd74NdjoswgGUt8NFp2iaXcncxRVUC5DQiAAaFzxb4K7RiqNKUxEUuQ4dyLVj72ijoBBmrsJ4_20_1796471315"
+  },
+  {
+   "time": "2026-12-05T11:48:13Z",
+   "pool": 0,
+   "price": 348.98798111916716,
+   "volume": 28.85424950157689,
+   "signature": "rTTCZrkh8JL3N6w5fxez31SteS17XiGaFXyvVfcc7hzqcZmCuUyGUmtNufjUyu7NYd1Dgh6yo34bUK3wTsr4NHf",
+   "id": "solana_477765779_rTTCZrkh8JL3N6w5fxez31SteS17XiGaFXyvVfcc7hzqcZmCuUyGUmtNufjUyu7NYd1Dgh6yo34bUK3wTsr4NHf_30_1796471307"
+  },
+  {
+   "time": "2026-12-05T11:48:13Z",
+   "pool": 1,
+   "price": 348.98798111916716,
+   "volume": 3.4456176655463278,
+   "signature": "yU9Lro74npmw6gonY8pfPPjRut1TSgt8m3qbQzJx4bs9kjDrsWVysF5pQ1LayP5jwfgagYjVc4sivbnyHQ8nRDV",
+   "id": "solana_477765779_yU9Lro74npmw6gonY8pfPPjRut1TSgt8m3qbQzJx4bs9kjDrsWVysF5pQ1LayP5jwfgagYjVc4sivbnyHQ8nRDV_30_1796471307"
+  },
+  {
+   "time": "2026-12-05T11:48:32Z",
+   "pool": 0,
+   "price": 349.5877936715833,
+   "volume": 499.477073565601,
+   "signature": "3twzggq2vYszuA5DZ34NyoFLdL2yBbooqni9QbXYdmruUByUKGB1kWbP3CQ7WzdT6iXBvGuGeE3Bq1jhSrzyiAeZ",
+   "id": "solana_477765870_3twzggq2vYszuA5DZ34NyoFLdL2yBbooqni9QbXYdmruUByUKGB1kWbP3CQ7WzdT6iXBvGuGeE3Bq1jhSrzyiAeZ_30_1796471318"
+  },
+  {
+   "time": "2026-12-05T11:48:32Z",
+   "pool": 1,
+   "price": 349.6333172508163,
+   "volume": 59.65260451075188,
+   "signature": "3o2J9mS3VHVCNof2iUTkvodN41SKVtLVdza1b3qV4qch659ndA73Zk6WYneocWeNmWdzTnVKnxqozrUesvBUHHYM",
+   "id": "solana_477765871_3o2J9mS3VHVCNof2iUTkvodN41SKVtLVdza1b3qV4qch659ndA73Zk6WYneocWeNmWdzTnVKnxqozrUesvBUHHYM_30_1796471319"
+  },
+  {
+   "time": "2026-12-05T11:48:33Z",
+   "pool": 1,
+   "price": 350.477139386532,
+   "volume": 3.2393200084939604,
+   "signature": "361Ms7dx1zPmftRe6jyK1cYhXm18ebf7GNkqgof7NRYR5ve1i3FJgQZAqNC6ktWXGkcK6KZF6y5crYqhJm7xXCqx",
+   "id": "solana_477765873_361Ms7dx1zPmftRe6jyK1cYhXm18ebf7GNkqgof7NRYR5ve1i3FJgQZAqNC6ktWXGkcK6KZF6y5crYqhJm7xXCqx_36_1796471319"
+  },
+  {
+   "time": "2026-12-05T11:49:02Z",
+   "pool": 0,
+   "price": 348.4833548735014,
+   "volume": 264.46313286577885,
+   "signature": "5857tiKaPJPEMGDgFjPQCX1bD3qmYwfiHLFSP1rvs4qa9f1ckPwHq4bCRhcuv9PGbYSEmZyEUfbsiS3gkp2UYgAL",
+   "id": "solana_477766007_5857tiKaPJPEMGDgFjPQCX1bD3qmYwfiHLFSP1rvs4qa9f1ckPwHq4bCRhcuv9PGbYSEmZyEUfbsiS3gkp2UYgAL_30_1796471345"
+  },
+  {
+   "time": "2026-12-05T11:49:03Z",
+   "pool": 1,
+   "price": 349.8391508873527,
+   "volume": 54.98412139000297,
+   "signature": "3uFSsuQdZ69mQEB67HauUyrRLmSHPXcGYkXDc2j3VN5o25MkMdwToKkCYMFyd1tBnPGgLiPjxvCG1VKhWEcR9i9G",
+   "id": "solana_477766013_3uFSsuQdZ69mQEB67HauUyrRLmSHPXcGYkXDc2j3VN5o25MkMdwToKkCYMFyd1tBnPGgLiPjxvCG1VKhWEcR9i9G_30_1796471348"
+  },
+  {
+   "time": "2026-12-05T11:49:03Z",
+   "pool": 0,
+   "price": 349.8391508873527,
+   "volume": 306.19180507247694,
+   "signature": "cUZuok1dC7V31EQ8LbYzoSbaPms8jWstKyyY3Q3Fhr6FY3F72fAzt3Hvrj6CWP9AwanK25q5jNtxJUWXug7t3cS",
+   "id": "solana_477766013_cUZuok1dC7V31EQ8LbYzoSbaPms8jWstKyyY3Q3Fhr6FY3F72fAzt3Hvrj6CWP9AwanK25q5jNtxJUWXug7t3cS_30_1796471348"
+  },
+  {
+   "time": "2026-12-05T11:49:04Z",
+   "pool": 1,
+   "price": 349.8391508873527,
+   "volume": 8.913369809100397,
+   "signature": "3GFLbbf5tGFKemLgej1vNfwGcuCEDeFDoYwWHvoQYZ9yvNVHhD3rJVMEbTH2zQFS1CxEBQuwVUhduNwJmeNhxJrG",
+   "id": "solana_477766018_3GFLbbf5tGFKemLgej1vNfwGcuCEDeFDoYwWHvoQYZ9yvNVHhD3rJVMEbTH2zQFS1CxEBQuwVUhduNwJmeNhxJrG_30_1796471349"
+  },
+  {
+   "time": "2026-12-05T11:49:04Z",
+   "pool": 0,
+   "price": 349.8391508873527,
+   "volume": 28.930120003813563,
+   "signature": "38kQXHthvAR8TBmJFw4iooBwNR1618B3BDc1rpe3trtyAfDjA8nucMt3StsUoh6N8RjBAaXtPg6iDEGEVapXv6ek",
+   "id": "solana_477766020_38kQXHthvAR8TBmJFw4iooBwNR1618B3BDc1rpe3trtyAfDjA8nucMt3StsUoh6N8RjBAaXtPg6iDEGEVapXv6ek_30_1796471350"
+  },
+  {
+   "time": "2026-12-05T11:49:05Z",
+   "pool": 1,
+   "price": 349.8391508873527,
+   "volume": 3.454672110187134,
+   "signature": "hfD6sgZ9aJtGLXjt2waESRkZTXWcyMyTLrv8PcbBYCqKpbXds4avqjnTEprodogLN1op5Ea6CEGgeHD1pNxTHV9",
+   "id": "solana_477766021_hfD6sgZ9aJtGLXjt2waESRkZTXWcyMyTLrv8PcbBYCqKpbXds4avqjnTEprodogLN1op5Ea6CEGgeHD1pNxTHV9_30_1796471350"
+  },
+  {
+   "time": "2026-12-05T11:49:11Z",
+   "pool": 0,
+   "price": 348.91292828455744,
+   "volume": 469.938087784588,
+   "signature": "2qnUPy2UikcJtVjjuToNfsfuzngqJsiSZLJ2NhnnjryMSFSDP9WooRFNp56wpGxWHdFmMFNwqs1Q7cnMMo7wVpZh",
+   "id": "solana_477766049_2qnUPy2UikcJtVjjuToNfsfuzngqJsiSZLJ2NhnnjryMSFSDP9WooRFNp56wpGxWHdFmMFNwqs1Q7cnMMo7wVpZh_20_1796471354"
+  },
+  {
+   "time": "2026-12-05T11:49:11Z",
+   "pool": 1,
+   "price": 348.91292828455744,
+   "volume": 56.11735848370755,
+   "signature": "3GUuBu3f6H6RMuhquyy9vUdMnJqJHPYoTx8m9R1FWHJBiBUcqLDwHKessQ86v1TwaAFywdMguDvEkPEGH2T58ezS",
+   "id": "solana_477766049_3GUuBu3f6H6RMuhquyy9vUdMnJqJHPYoTx8m9R1FWHJBiBUcqLDwHKessQ86v1TwaAFywdMguDvEkPEGH2T58ezS_20_1796471354"
+  },
+  {
+   "time": "2026-12-05T11:49:12Z",
+   "pool": 0,
+   "price": 348.91292828455744,
+   "volume": 83.14449584329908,
+   "signature": "3hPoJeMiPRCeH2RhchSxdRAffR795ZpM2iyhDxyTcTr5emMSf91ZpTmZgQdm3XVqqcpiZe6vtruWPTP6u9Bmmmgi",
+   "id": "solana_477766055_3hPoJeMiPRCeH2RhchSxdRAffR795ZpM2iyhDxyTcTr5emMSf91ZpTmZgQdm3XVqqcpiZe6vtruWPTP6u9Bmmmgi_20_1796471355"
+  },
+  {
+   "time": "2026-12-05T11:49:13Z",
+   "pool": 1,
+   "price": 348.91292828455744,
+   "volume": 9.928648841618951,
+   "signature": "3rKMCCa9qxaiJ7iRphHa8g8NdUgmVvH45LtMySPP6r32dxZbHdBoPyJrDZjNmtRWG3pGPRHxeEjyg8UKhEN8vXjq",
+   "id": "solana_477766058_3rKMCCa9qxaiJ7iRphHa8g8NdUgmVvH45LtMySPP6r32dxZbHdBoPyJrDZjNmtRWG3pGPRHxeEjyg8UKhEN8vXjq_30_1796471356"
+  },
+  {
+   "time": "2026-12-05T11:49:18Z",
+   "pool": 0,
+   "price": 349.2511937310284,
+   "volume": 166.46098406909096,
+   "signature": "2qBLF65qp92n9yas4e3AFRDT1oiSNcD9nvhDavQHjstga4XSjL6eDw58KSksf74XqWpP1vUoD66JD1fGMZwDZNW5",
+   "id": "solana_477766082_2qBLF65qp92n9yas4e3AFRDT1oiSNcD9nvhDavQHjstga4XSjL6eDw58KSksf74XqWpP1vUoD66JD1fGMZwDZNW5_20_1796471361"
+  },
+  {
+   "time": "2026-12-05T11:49:18Z",
+   "pool": 1,
+   "price": 349.2511937310284,
+   "volume": 22.032881762787284,
+   "signature": "2ufUH8ckk1DSr9UN1o1AQKPmqGGrMb6tGNTAPfmGPNqzpX1GvVfRbA3KHZC2eL3MonNo1AmJfQaKmKMP3d7WCej",
+   "id": "solana_477766082_2ufUH8ckk1DSr9UN1o1AQKPmqGGrMb6tGNTAPfmGPNqzpX1GvVfRbA3KHZC2eL3MonNo1AmJfQaKmKMP3d7WCej_20_1796471361"
+  },
+  {
+   "time": "2026-12-05T11:49:19Z",
+   "pool": 0,
+   "price": 349.2511937310284,
+   "volume": 198.66405011579,
+   "signature": "4C7uCmLsGxSNRkwxnJmgPBfTvv1axBMLrTqyKBzA6azDevvt7PB7Hn2GxZmQpV8EByKN7mJJXEkCpV6v9kgpAQZF",
+   "id": "solana_477766087_4C7uCmLsGxSNRkwxnJmgPBfTvv1axBMLrTqyKBzA6azDevvt7PB7Hn2GxZmQpV8EByKN7mJJXEkCpV6v9kgpAQZF_20_1796471362"
+  },
+  {
+   "time": "2026-12-05T11:49:19Z",
+   "pool": 0,
+   "price": 349.2511937310284,
+   "volume": 93.54808127728333,
+   "signature": "rBtXdRn41MDBBHyMxWhWa1DQqxD22HGZ8HC7Dm2vUphozKTgLqoHboX6xU8BfFHoi6TFKfHJTHV39cEMNMHWspK",
+   "id": "solana_477766087_rBtXdRn41MDBBHyMxWhWa1DQqxD22HGZ8HC7Dm2vUphozKTgLqoHboX6xU8BfFHoi6TFKfHJTHV39cEMNMHWspK_24_1796471362"
+  },
+  {
+   "time": "2026-12-05T11:49:20Z",
+   "pool": 1,
+   "price": 349.49161828827556,
+   "volume": 44.980015128056294,
+   "signature": "4ScLsWUpwaByq5Bs3nqMmnywjRk43H3gmF4rCvCaVRSR7qL6K5wdruu8k5WFSLy2qL6vSwQncEMRaPf6vtE46JFY",
+   "id": "solana_477766092_4ScLsWUpwaByq5Bs3nqMmnywjRk43H3gmF4rCvCaVRSR7qL6K5wdruu8k5WFSLy2qL6vSwQncEMRaPf6vtE46JFY_20_1796471365"
+  },
+  {
+   "time": "2026-12-05T11:49:21Z",
+   "pool": 1,
+   "price": 349.49161828827556,
+   "volume": 4.145585698147135,
+   "signature": "5pVkixEeTamXvuy145KHeZSYHMtWj3JiuprCkvi6QWXpomVXXWBkns9jk79HzhBUKMJmkaPcH2m9br9N5bjLiPMM",
+   "id": "solana_477766094_5pVkixEeTamXvuy145KHeZSYHMtWj3JiuprCkvi6QWXpomVXXWBkns9jk79HzhBUKMJmkaPcH2m9br9N5bjLiPMM_30_1796471366"
+  },
+  {
+   "time": "2026-12-05T11:49:21Z",
+   "pool": 0,
+   "price": 349.49161828827556,
+   "volume": 28.90687113856522,
+   "signature": "3TrDz9JeUg5romViQg7PpL7RGM6GiHv56GBxQT5hqkr4f3w5CKVr9h82ckJA3xRi9yvJEr6Fec3GgdWzZ2Tn2HwE",
+   "id": "solana_477766095_3TrDz9JeUg5romViQg7PpL7RGM6GiHv56GBxQT5hqkr4f3w5CKVr9h82ckJA3xRi9yvJEr6Fec3GgdWzZ2Tn2HwE_30_1796471364"
+  },
+  {
+   "time": "2026-12-05T11:49:22Z",
+   "pool": 0,
+   "price": 349.49161828827556,
+   "volume": 0.36512088345812727,
+   "signature": "o3TaLPj1FmMBwQ9bu3PqTaUV3Fsk1gDqFsL71MByn7sZ8vMZt8ejKZumvG27peYRfKxsk1WCBwiokN1TtSznQpj",
+   "id": "solana_477766100_o3TaLPj1FmMBwQ9bu3PqTaUV3Fsk1gDqFsL71MByn7sZ8vMZt8ejKZumvG27peYRfKxsk1WCBwiokN1TtSznQpj_23_1796471367"
+  },
+  {
+   "time": "2026-12-05T11:49:31Z",
+   "pool": 1,
+   "price": 349.49161828827556,
+   "volume": 21.211390731062398,
+   "signature": "2K8eaEKJac2wH9SjZfJYa9s2nMA9WPpAkM2UaWYQMHVF2ej1ZzwFV3U7NgeYeb4GaGyqcK9Jeb1WayPYaghvtct8",
+   "id": "solana_477766143_2K8eaEKJac2wH9SjZfJYa9s2nMA9WPpAkM2UaWYQMHVF2ej1ZzwFV3U7NgeYeb4GaGyqcK9Jeb1WayPYaghvtct8_30_1796471373"
+  },
+  {
+   "time": "2026-12-05T11:49:31Z",
+   "pool": 0,
+   "price": 349.49161828827556,
+   "volume": 54.23454269558128,
+   "signature": "5qXtua1nFoPCL4sgzZUuWH3jjLxmeujAaigEiwGnurQuzaHPRFPBsUdJPHrdhu2CE5r75WkkMq6u2uFdahyRGR2W",
+   "id": "solana_477766143_5qXtua1nFoPCL4sgzZUuWH3jjLxmeujAaigEiwGnurQuzaHPRFPBsUdJPHrdhu2CE5r75WkkMq6u2uFdahyRGR2W_30_1796471373"
+  },
+  {
+   "time": "2026-12-05T11:50:32Z",
+   "pool": 0,
+   "price": 348.9558639062458,
+   "volume": 471.3593356203925,
+   "signature": "2ZDsBgEsmLxYyt1h76rywNn9i3gEZGaoF1wrSwB6qviDHv6dddMhTUQkhs7Zwj2khc2NyfhJe5V1zH9vkRzBjYZS",
+   "id": "solana_477766428_2ZDsBgEsmLxYyt1h76rywNn9i3gEZGaoF1wrSwB6qviDHv6dddMhTUQkhs7Zwj2khc2NyfhJe5V1zH9vkRzBjYZS_30_1796471434"
+  },
+  {
+   "time": "2026-12-05T11:50:32Z",
+   "pool": 1,
+   "price": 348.9558639062458,
+   "volume": 60.37543977737113,
+   "signature": "3414YvtBA8nT5hnHUcnhkH1LKyRCpukE5N5ZeNYuogTQyB8y5HDx8ipuJKifSqtkEzkUMv5USZNhRQ1NZirF5mse",
+   "id": "solana_477766429_3414YvtBA8nT5hnHUcnhkH1LKyRCpukE5N5ZeNYuogTQyB8y5HDx8ipuJKifSqtkEzkUMv5USZNhRQ1NZirF5mse_30_1796471434"
+  },
+  {
+   "time": "2026-12-05T11:50:43Z",
+   "pool": 1,
+   "price": 347.5483909674682,
+   "volume": 32.30914106950875,
+   "signature": "2wfhHWQfpiA6Nfbf2hi9Jgp9YzqgevHg85LVk5GCFhb9wcXY7oxN4MgKhYitTnv7KKE4kS72QB3QKfBnhizvgaYH",
+   "id": "solana_477766482_2wfhHWQfpiA6Nfbf2hi9Jgp9YzqgevHg85LVk5GCFhb9wcXY7oxN4MgKhYitTnv7KKE4kS72QB3QKfBnhizvgaYH_20_1796471471"
+  },
+  {
+   "time": "2026-12-05T11:50:43Z",
+   "pool": 0,
+   "price": 347.5483909674682,
+   "volume": 218.51088155487594,
+   "signature": "5WcEgaJMfkZXVRNG1rHYipWw5axrmpWczqTMGr5exsFJKEWUXVmtXMQQVmxpxeGjjZwaN3zGUka9sb7mjFLsNNnR",
+   "id": "solana_477766482_5WcEgaJMfkZXVRNG1rHYipWw5axrmpWczqTMGr5exsFJKEWUXVmtXMQQVmxpxeGjjZwaN3zGUka9sb7mjFLsNNnR_30_1796471470"
+  },
+  {
+   "time": "2026-12-05T11:50:45Z",
+   "pool": 0,
+   "price": 349.9980935591463,
+   "volume": 28.522835636013394,
+   "signature": "v6sVGhCrL94rJLKdgNxhdT2oSxqcvHqqKKZkZmSXrWMRDSCxiLCy9UFvQWZHza3UhqsMKcJQPFvszcTVdHxLpv2",
+   "id": "solana_477766490_v6sVGhCrL94rJLKdgNxhdT2oSxqcvHqqKKZkZmSXrWMRDSCxiLCy9UFvQWZHza3UhqsMKcJQPFvszcTVdHxLpv2_30_1796471468"
+  },
+  {
+   "time": "2026-12-05T11:50:47Z",
+   "pool": 1,
+   "price": 348.7765481412319,
+   "volume": 8.793016018485043,
+   "signature": "3rV4yWjhdM5qHdgCmbjMpEtNJUa8T9XEtCKueFmPkDJ4zB9jRSsF32bcgTyNf7k6GUWYGe87gK23Wyuufd3V35zw",
+   "id": "solana_477766500_3rV4yWjhdM5qHdgCmbjMpEtNJUa8T9XEtCKueFmPkDJ4zB9jRSsF32bcgTyNf7k6GUWYGe87gK23Wyuufd3V35zw_30_1796471462"
+  },
+  {
+   "time": "2026-12-05T11:50:47Z",
+   "pool": 0,
+   "price": 348.7765481412319,
+   "volume": 29.221957089243638,
+   "signature": "65yKaqVBSj72VVirr44NCKEyNnC4wENHRQB1JiVnxXF9gNZihBADvP4SpBPPrGdr5MPxKsVXNK4AGUdvejpHd9Du",
+   "id": "solana_477766500_65yKaqVBSj72VVirr44NCKEyNnC4wENHRQB1JiVnxXF9gNZihBADvP4SpBPPrGdr5MPxKsVXNK4AGUdvejpHd9Du_30_1796471462"
+  },
+  {
+   "time": "2026-12-05T11:50:48Z",
+   "pool": 0,
+   "price": 349.2586035150068,
+   "volume": 219.43665544877533,
+   "signature": "58gRG8mTCBzqG5RG6MxkgBUL9aeN1TbWA5wr5k6ve3Pb58JpQA1kpJk9ss1JrPg4e5ELuq5VKseE9qdnJZTdzftz",
+   "id": "solana_477766503_58gRG8mTCBzqG5RG6MxkgBUL9aeN1TbWA5wr5k6ve3Pb58JpQA1kpJk9ss1JrPg4e5ELuq5VKseE9qdnJZTdzftz_30_1796471464"
+  },
+  {
+   "time": "2026-12-05T11:50:48Z",
+   "pool": 1,
+   "price": 349.2586035150068,
+   "volume": 33.52865829331097,
+   "signature": "5F23PbhTRvenwhQnerh3fQm1BU4gZZA6FKZFL43Z2oz8rqkwha8u5oPcUomhdx6zPwB87rAxHCPZtDV9cLCB4SR",
+   "id": "solana_477766503_5F23PbhTRvenwhQnerh3fQm1BU4gZZA6FKZFL43Z2oz8rqkwha8u5oPcUomhdx6zPwB87rAxHCPZtDV9cLCB4SR_30_1796471464"
+  },
+  {
+   "time": "2026-12-05T11:50:48Z",
+   "pool": 0,
+   "price": 348.7765481412319,
+   "volume": 28.853840881507978,
+   "signature": "5zZdCnVmGTSpEtwuAmAZij8EMM7YxttSWDFyaSfB9JykdZhDaCp7Y851UPaJgkSnKYgM4Pq2UF3rRtAhiKB7xG8P",
+   "id": "solana_477766507_5zZdCnVmGTSpEtwuAmAZij8EMM7YxttSWDFyaSfB9JykdZhDaCp7Y851UPaJgkSnKYgM4Pq2UF3rRtAhiKB7xG8P_30_1796471460"
+  },
+  {
+   "time": "2026-12-05T11:50:48Z",
+   "pool": 1,
+   "price": 348.7765481412319,
+   "volume": 4.4383175979509515,
+   "signature": "AeHicco5HvsfvAaNbydBx51XwUvgvxpvRM3MgqQuDFKuura4KXZfwHTxCjAbJbaBVWUKjGEp5MSrmVevdiiLU7u",
+   "id": "solana_477766507_AeHicco5HvsfvAaNbydBx51XwUvgvxpvRM3MgqQuDFKuura4KXZfwHTxCjAbJbaBVWUKjGEp5MSrmVevdiiLU7u_30_1796471460"
+  },
+  {
+   "time": "2026-12-05T11:51:19Z",
+   "pool": 0,
+   "price": 347.1369793478225,
+   "volume": 223.02551515734055,
+   "signature": "2g5F7cA5ZgvC5n8h36fkyREgJjRVBE3VeDPv3KL4LrhFzRMqG8wetjUtZ9JqnVuitdmkanQhqJjxgVg8Q3Pji4pv",
+   "id": "solana_477766647_2g5F7cA5ZgvC5n8h36fkyREgJjRVBE3VeDPv3KL4LrhFzRMqG8wetjUtZ9JqnVuitdmkanQhqJjxgVg8Q3Pji4pv_30_1796471485"
+  },
+  {
+   "time": "2026-12-05T11:51:19Z",
+   "pool": 1,
+   "price": 347.1369793478225,
+   "volume": 34.30592653925174,
+   "signature": "3bMnZcy7acQ6tPfgF6XVLk3Dh4cv8XkKudfS3jaYLgWNerhYvL96Vq95BnfWH2cM48a6JP3j97H7usgEH8kTSbAG",
+   "id": "solana_477766647_3bMnZcy7acQ6tPfgF6XVLk3Dh4cv8XkKudfS3jaYLgWNerhYvL96Vq95BnfWH2cM48a6JP3j97H7usgEH8kTSbAG_30_1796471485"
+  },
+  {
+   "time": "2026-12-05T11:51:19Z",
+   "pool": 1,
+   "price": 347.1369793478225,
+   "volume": 12.069498022480843,
+   "signature": "2Ea6FmZNZ1bJwXsbvptoV2JmpBg69r7HjPHLo4woFb3cGsY2zLjmFYhbRyYHDETpt8tpkUVmuuzMEJLsctBqAE6r",
+   "id": "solana_477766649_2Ea6FmZNZ1bJwXsbvptoV2JmpBg69r7HjPHLo4woFb3cGsY2zLjmFYhbRyYHDETpt8tpkUVmuuzMEJLsctBqAE6r_30_1796471485"
+  },
+  {
+   "time": "2026-12-05T11:51:19Z",
+   "pool": 0,
+   "price": 347.1369793478225,
+   "volume": 78.46461419237438,
+   "signature": "3SDxq5QHaPm9HbfxvSxdtBkpSBdTQPzeT4YUqm1aQujhc2EDHqG73uEaAQKhvyDx8D1rAwgk8G5k4X8T9dQGJrYe",
+   "id": "solana_477766649_3SDxq5QHaPm9HbfxvSxdtBkpSBdTQPzeT4YUqm1aQujhc2EDHqG73uEaAQKhvyDx8D1rAwgk8G5k4X8T9dQGJrYe_30_1796471485"
+  },
+  {
+   "time": "2026-12-05T11:51:47Z",
+   "pool": 0,
+   "price": 348.8835719668897,
+   "volume": 90.69125183741995,
+   "signature": "fXnbewAVG64Cy5FUB4mZQn6myCgAgFC3HSbK15TBeR2JVPyExE6TFHv4NsSehSc87o4ssW1KHUx1zsgQMbwvewm",
+   "id": "solana_477766776_fXnbewAVG64Cy5FUB4mZQn6myCgAgFC3HSbK15TBeR2JVPyExE6TFHv4NsSehSc87o4ssW1KHUx1zsgQMbwvewm_21_1796471512"
+  },
+  {
+   "time": "2026-12-05T11:55:08Z",
+   "pool": 0,
+   "price": 346.8219348241822,
+   "volume": 206.6855944766835,
+   "signature": "4UNqb1VGTXM1qFSZPnFrTbVhMEqM3ccnsp914Gi1nPYEqHnu4a3387AGTK7WA68dMnDVbaLmVR1KZG3bbbk19HUE",
+   "id": "solana_477767722_4UNqb1VGTXM1qFSZPnFrTbVhMEqM3ccnsp914Gi1nPYEqHnu4a3387AGTK7WA68dMnDVbaLmVR1KZG3bbbk19HUE_24_1796471861"
+  },
+  {
+   "time": "2026-12-05T11:58:48Z",
+   "pool": 1,
+   "price": 347.5785160602391,
+   "volume": 30.632379634772043,
+   "signature": "5xuzRniMnSiYrUoYVfMg2m87e2cP7oHdLahSwX6NtBB8ZPTu5DKTQmEui49gbPj2x1o4emWF2Jc6HhqZkSmRwYLj",
+   "id": "solana_477768748_5xuzRniMnSiYrUoYVfMg2m87e2cP7oHdLahSwX6NtBB8ZPTu5DKTQmEui49gbPj2x1o4emWF2Jc6HhqZkSmRwYLj_30_1796471934"
+  }
+ ]
+}

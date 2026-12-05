@@ -54,6 +54,7 @@ function App() {
           {!sidebarCollapsed && <span>CoinGecko Lab</span>}
         </div>
         <nav className="primary-nav" aria-label={t("app.navigation")}>
+          <a className="nav-item" href="/hand/" aria-label="Market Hand で遊ぶ"><span aria-hidden="true">♠</span>{!sidebarCollapsed && "Market Hand"}</a>
           {sections.map(({ id, labelKey, icon: Icon }) => {
             const label = t(labelKey);
             return (
