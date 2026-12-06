@@ -279,3 +279,116 @@ aside {
     font-size: 0.74rem;
   }
 }
+.price-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: #f3edd8;
+  color: #153e32;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+.price-strip strong,
+.price-strip small {
+  display: block;
+}
+.price-strip small {
+  color: #49584f;
+}
+.price-strip strong {
+  font:
+    bold 2rem Georgia,
+    serif;
+}
+.price-strip svg {
+  width: 46%;
+  max-height: 65px;
+}
+.reading h2 {
+  font-size: 1.2rem;
+  margin: 20px 0 4px;
+}
+.reading h3 {
+  font-size: 1rem;
+}
+.reading h3 ~ div {
+  display: inline-block;
+  vertical-align: top;
+  margin: 3px;
+}
+.clue-deck {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.clue {
+  min-height: 100px;
+  font-size: clamp(0.78rem, 2.8vw, 1rem);
+  padding: 8px 1px;
+}
+.clue span {
+  display: block;
+  font: 2rem Georgia;
+  margin: 4px;
+}
+.clue.back {
+  background: repeating-linear-gradient(45deg, #20483c 0 6px, #264f42 6px 7px);
+  box-shadow: inset 0 0 0 4px #174237;
+}
+.clue.back:enabled:hover {
+  border-color: #edcb7a;
+}
+.clue.face:disabled {
+  background: #f3edd8;
+  color: #153e32;
+  opacity: 1;
+  border-color: #edcb7a;
+}
+.readout {
+  border-left: 3px solid #edcb7a;
+  padding: 6px 12px;
+  line-height: 1.6;
+}
+
+.race-course {
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid #e0be6f;
+  border-radius: 12px;
+  background: #10342d;
+}
+.race-course h2 {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  font-size: 1.15rem;
+}
+.race-course h2 span {
+  color: #f1ce76;
+  font-variant-numeric: tabular-nums;
+}
+.race-lanes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.race-lanes button {
+  background: #245443;
+  padding: 8px 2px;
+}
+.race-lanes b {
+  display: block;
+  font-size: 1.6rem;
+}
+.race-lanes .blocked {
+  color: #ffd5aa;
+  background: repeating-linear-gradient(
+    -45deg,
+    #5e4437 0 8px,
+    #4b382f 8px 16px
+  );
+}
+aside {
+  flex-wrap: wrap;
+}

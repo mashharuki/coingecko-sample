@@ -27,6 +27,72 @@ export function windowAt(index: number, trades = hand.trades) {
   };
 }
 
+export const clues = ["venues", "age", "size"] as const;
+export type Clue = (typeof clues)[number];
+export const clueName = {
+  venues: "取引の偏り",
+  age: "価格の鮮度",
+  size: "取引の大きさ",
+};
+export function isClue(value: unknown): value is Clue {
+  return clues.some((clue) => value === clue);
+}
+
+// The private card is dealt once, using only observations through the flop.
+export function flopClues(trades = hand.trades) {
+  const cutoff = hand.cuts[1];
+  const visible = trades.filter((t) => t.time <= cutoff);
+  const rows = visible.filter((t) => t.time > hand.cuts[0]);
+  const counts = hand.pools.map(
+    (_, i) =>
+      new Set(rows.filter((t) => t.pool === i).map((t) => t.signature)).size,
+  );
+  const ages = hand.pools.map((_, i) => {
+    const last = visible.filter((t) => t.pool === i).at(-1);
+    return last ? (Date.parse(cutoff) - Date.parse(last.time)) / 1000 : null;
+  });
+  const amounts = rows.map((t) => t.volume).sort((a, b) => a - b);
+  const mid = Math.floor(amounts.length / 2);
+  const median = amounts.length
+    ? (amounts[mid] + amounts[Math.floor((amounts.length - 1) / 2)]) / 2
+    : null;
+  return { counts, ages, median };
+}
+export function clueText(clue: Clue) {
+  const { counts, ages, median } = flopClues();
+  switch (clue) {
+    case "venues":
+      return (
+        "プールA " +
+        counts[0] +
+        "件 ／ B " +
+        counts[1] +
+        "件。各プールで観測した取引署名の数。"
+      );
+    case "age":
+      return (
+        ages
+          .map(
+            (age, i) =>
+              "プール" +
+              (i === 0 ? "A" : "B") +
+              " " +
+              (age === null ? "観測なし" : age + "秒前"),
+          )
+          .join(" ／ ") + "。最後に約定した時刻を比較。"
+      );
+    case "size":
+      return median === null
+        ? "この区間の約定なし。"
+        : "中央値 " +
+            median.toLocaleString("ja-JP", {
+              style: "currency",
+              currency: "USD",
+            }) +
+            "。各プールで成立した売買を金額順に並べた中央の値。";
+  }
+}
+
 export function nextFill(index: number): Trade {
   const fill = hand.trades.find(
     (t) => t.pool === 0 && t.time > hand.cuts[index],
@@ -46,7 +112,9 @@ export function botAction(
   previous: number,
   current: number,
   book: Book,
+  ages: (number | null)[],
 ): Action {
+  if (!ages.every((age) => age !== null && age <= 120)) return "wait";
   if (book.units === 0 && current > previous) return "buy";
   if (book.units > 0 && current < previous) return "sell";
   return "wait";
@@ -68,7 +136,7 @@ export function play(actions: Action[]) {
   for (const [index, action] of actions.entries()) {
     const previous = windowAt(index).last.price;
     const current = windowAt(index + 1).last.price;
-    const opponent = botAction(previous, current, bot);
+    const opponent = botAction(previous, current, bot, flopClues().ages);
     const fill = nextFill(index + 1);
     player = apply(player, action, fill.price);
     bot = apply(bot, opponent, fill.price);

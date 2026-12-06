@@ -1,5 +1,13 @@
 import { expect, test } from "bun:test";
-import { hand, windowAt, play, nextFill, score } from "../src/hand/engine";
+import {
+  flopClues,
+  botAction,
+  hand,
+  windowAt,
+  play,
+  nextFill,
+  score,
+} from "../src/hand/engine";
 
 test("future trades never affect information or the bot's first decision", () => {
   const first = windowAt(1);
@@ -38,4 +46,15 @@ test("all legal paths settle deterministically, matching the bot ties", () => {
   expect(() => play(["sell"])).toThrow();
   expect(() => play(["buy", "buy"])).toThrow();
   expect(() => play(["wait", "wait", "wait"])).toThrow();
+});
+
+test("private clues use only flop observations and freshness gates the bot", () => {
+  const info = flopClues();
+  expect(info.counts).toEqual([27, 66]);
+  expect(info.ages).toEqual([116, 12]);
+  expect(info.median).toBeGreaterThan(0);
+  expect(flopClues(hand.trades.filter((t) => t.time <= hand.cuts[1]))).toEqual(
+    info,
+  );
+  expect(botAction(100, 102, { cash: 100, units: 0 }, [121, 2])).toBe("wait");
 });
