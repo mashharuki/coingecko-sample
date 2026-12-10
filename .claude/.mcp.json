@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "coingecko-docs": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://docs.coingecko.com/mcp"
+      ]
+    }
+  }
+}
